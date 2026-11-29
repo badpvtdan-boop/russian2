@@ -4991,12 +4991,13 @@
       "lastReviewed": "2026-10-22"
     },
     "945": {
-      "box": 5,
-      "due": "2026-11-18",
+      "box": 6,
+      "due": "2027-02-14",
       "lapses": 0,
-      "reps": 5,
+      "reps": 6,
       "introduced": true,
-      "lastReviewed": "2026-10-11"
+      "lastReviewed": "2026-11-28",
+      "listenOwed": true
     },
     "946": {
       "box": 8,
@@ -6800,7 +6801,7 @@
     },
     "2026-11-28": {
       "newDone": 0,
-      "reviewDone": 23,
+      "reviewDone": 24,
       "studied": true
     }
   },
