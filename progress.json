@@ -3662,12 +3662,12 @@
       "lastReviewed": "2026-11-20"
     },
     "782": {
-      "box": 2,
-      "due": "2026-11-19",
-      "lapses": 2,
-      "reps": 7,
+      "box": 0,
+      "due": "2026-11-29",
+      "lapses": 3,
+      "reps": 8,
       "introduced": true,
-      "lastReviewed": "2026-11-15",
+      "lastReviewed": "2026-11-29",
       "listenOwed": true
     },
     "783": {
