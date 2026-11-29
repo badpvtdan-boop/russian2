@@ -725,11 +725,11 @@
     },
     "91": {
       "box": 8,
-      "due": "2027-11-26",
+      "due": "2027-11-29",
       "lapses": 0,
-      "reps": 8,
+      "reps": 9,
       "introduced": true,
-      "lastReviewed": "2026-11-26"
+      "lastReviewed": "2026-11-29"
     },
     "92": {
       "box": 8,
@@ -3754,12 +3754,12 @@
       "lastReviewed": "2026-11-28"
     },
     "793": {
-      "box": 3,
-      "due": "2026-12-05",
+      "box": 4,
+      "due": "2026-12-15",
       "lapses": 5,
-      "reps": 16,
+      "reps": 17,
       "introduced": true,
-      "lastReviewed": "2026-11-28",
+      "lastReviewed": "2026-11-29",
       "listenOwed": true
     },
     "794": {
@@ -5460,12 +5460,12 @@
       "lastReviewed": "2026-10-16"
     },
     "1040": {
-      "box": 6,
-      "due": "2026-11-28",
-      "lapses": 2,
-      "reps": 8,
+      "box": 5,
+      "due": "2026-11-29",
+      "lapses": 3,
+      "reps": 9,
       "introduced": true,
-      "lastReviewed": "2026-09-12"
+      "lastReviewed": "2026-11-29"
     },
     "1041": {
       "box": 7,
@@ -7522,10 +7522,11 @@
     },
     "meaning-prefixes#4": {
       "box": 0,
-      "due": "2026-10-23",
-      "lapses": 0,
-      "reps": 0,
-      "introduced": true
+      "due": "2026-11-29",
+      "lapses": 1,
+      "reps": 1,
+      "introduced": true,
+      "lastReviewed": "2026-11-29"
     },
     "meaning-prefixes#5": {
       "box": 0,
