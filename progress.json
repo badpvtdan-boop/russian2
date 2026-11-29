@@ -2493,12 +2493,12 @@
       "lastReviewed": "2026-11-27"
     },
     "639": {
-      "box": 1,
-      "due": "2026-11-19",
-      "lapses": 32,
-      "reps": 60,
+      "box": 0,
+      "due": "2026-11-28",
+      "lapses": 33,
+      "reps": 61,
       "introduced": true,
-      "lastReviewed": "2026-11-18",
+      "lastReviewed": "2026-11-28",
       "listenOwed": true
     },
     "640": {
