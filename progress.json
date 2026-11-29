@@ -885,11 +885,11 @@
     },
     "111": {
       "box": 8,
-      "due": "2027-11-06",
+      "due": "2027-11-29",
       "lapses": 0,
-      "reps": 8,
+      "reps": 9,
       "introduced": true,
-      "lastReviewed": "2026-11-06"
+      "lastReviewed": "2026-11-29"
     },
     "112": {
       "box": 7,
@@ -1533,11 +1533,11 @@
     },
     "519": {
       "box": 8,
-      "due": "2027-10-05",
+      "due": "2027-11-29",
       "lapses": 0,
-      "reps": 6,
+      "reps": 7,
       "introduced": true,
-      "lastReviewed": "2026-10-05"
+      "lastReviewed": "2026-11-29"
     },
     "520": {
       "box": 7,
@@ -8026,12 +8026,12 @@
       "lastReviewed": "2026-10-31"
     },
     "prep-case#9": {
-      "box": 3,
-      "due": "2026-09-01",
-      "lapses": 2,
-      "reps": 5,
+      "box": 2,
+      "due": "2026-11-29",
+      "lapses": 3,
+      "reps": 6,
       "introduced": true,
-      "lastReviewed": "2026-08-25"
+      "lastReviewed": "2026-11-29"
     },
     "present-conj#0": {
       "box": 3,
