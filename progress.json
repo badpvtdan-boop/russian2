@@ -6991,12 +6991,12 @@
       "lastReviewed": "2026-09-01"
     },
     "accusative#8": {
-      "box": 1,
-      "due": "2026-11-29",
+      "box": 2,
+      "due": "2026-12-04",
       "lapses": 1,
-      "reps": 3,
+      "reps": 4,
       "introduced": true,
-      "lastReviewed": "2026-11-28"
+      "lastReviewed": "2026-12-01"
     },
     "accusative#9": {
       "box": 2,
@@ -7307,12 +7307,12 @@
       "lastReviewed": "2026-11-06"
     },
     "genitive#10": {
-      "box": 2,
-      "due": "2026-10-13",
-      "lapses": 3,
-      "reps": 5,
+      "box": 1,
+      "due": "2026-12-01",
+      "lapses": 4,
+      "reps": 6,
       "introduced": true,
-      "lastReviewed": "2026-10-10"
+      "lastReviewed": "2026-12-01"
     },
     "genitive#11": {
       "box": 4,
