@@ -91,6 +91,27 @@ this repo — not from a local clone.** Two things follow, and both have already
   conversation only — nothing new in the saved state, and the drill's scheduling is untouched.
   The Talk page also has a **🧩 Your current words** conversation (`TALK_VOCAB`, 2026-11-20.11) — no grammar point, every question built round one learning word — with the words listed on its card.
 
+- **🔥 Immersion** (2026-12-03) — a 15–20 minute session on the words the drill keeps losing.
+  Some words never stick: заявле́ние had been shown 63 times and lost 33, because the drill card
+  only ever gives one way in. The list is `immCandidates()`: introduced words with at least
+  `IMM_MIN_LAPSES` lapses, most lapses first, top `IMM_N` (10), shown as a card on Home. A session
+  goes group by group (3–4 related words, `immChunks()`): a **deep dive** per word (what it's
+  built from, forms, the grammar it brings, a "don't mix up" line, phrases, five sentences with
+  audio), one trap question straight after, then a practice round (matching with a spare word,
+  gap-fills, listening). It ends with a **final round** (`immBlitzNext()`) that only finishes
+  when every word has been right `IMM_STREAK` (3) times running, each in a different format
+  (gap-fill, listening, pick the Russian, trap sentence, read a sentence, meaning), or at
+  `IMM_BLITZ_CAP` questions. Wrong options come from the same group first, because those are the
+  words that get mixed up. Content lives in `IMM_PROFILES`, written by hand for the current ten.
+  A word that climbs onto the list without one gets a plain deep dive built from its deck entry
+  and still gets every exercise.
+  **The drill's schedule is never touched**: nothing in the section calls `resolve()` or writes
+  box/due/reps/lapses, and the test suite checks that. A finished session saves per word the
+  card's lapses and reps at that moment (`S.immersion[id]`, merged by `immMergeWord()`), and the
+  word **graduates** off the list only after `IMM_GRAD_REVIEWS` (3) drill reviews since then with
+  no new lapse. Cramming feels like knowing; the drill afterwards is the honest test.
+  The first answer of a session counts toward the streak (`creditStudyDay()`), like Talk.
+
 ## Data & sync
 
 - **`progress.json`** holds all learning state (words, scheduling, streak, lesson scores).
@@ -145,8 +166,9 @@ use the app. So:
     node tests/sync-invariants.mjs
     node tests/ladder-invariants.mjs
     node tests/talk-invariants.mjs
+    node tests/immersion-invariants.mjs
 
-All six read the real code out of `russian-trainer.html` and run it in a Node vm, so they
+All seven read the real code out of `russian-trainer.html` and run it in a Node vm, so they
 exercise what ships rather than a copy that can drift. Run the first two after touching the
 SRS engine, the daily caps, or `mergeStates`; the third after touching lesson content or the
 lesson runner; the fourth after touching `save`/`load`, `saveGuard`, the sync scheduler, or

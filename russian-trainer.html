@@ -251,6 +251,21 @@
   .mic-btn.live{background:var(--bad);border-color:var(--bad);color:#fff;animation:talkpulse 1.2s infinite}
   @keyframes talkpulse{50%{opacity:.72}}
   #talk-heard{font-family:var(--serif);font-size:19px;min-height:26px;text-align:center}
+  /* 🔥 Immersion */
+  .imm-sec{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);font-weight:700;margin:20px 0 6px}
+  .imm-parts{display:flex;flex-wrap:wrap;gap:6px}
+  .imm-part{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:5px 10px;font-size:14px;color:var(--muted)}
+  .imm-part b{font-family:var(--serif);font-size:18px;color:var(--accent);margin-right:2px}
+  .imm-hook{margin:8px 0 0;font-size:15px}
+  .imm-list{margin:4px 0;padding-left:20px;font-size:15px}
+  .imm-list li{margin:3px 0}
+  .imm-phrase{padding:6px 0;border-bottom:1px solid var(--line);cursor:pointer}
+  .imm-phrase:last-child{border-bottom:0}
+  .imm-gap{display:inline-block;min-width:70px;border-bottom:2px solid var(--accent);color:var(--accent);text-align:center}
+  .imm-row{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid var(--line)}
+  .imm-row .say{flex:none;font-size:16px;padding:5px 9px;line-height:1}
+  .imm-score{font-size:13px;color:var(--bad);white-space:nowrap}
+  .imm-score.ok{color:var(--good)}
 </style>
 </head>
 <body>
@@ -279,6 +294,13 @@
       <h2 id="exam-nudge-title" style="margin:0 0 6px"></h2>
       <p id="exam-nudge-sub" class="muted" style="margin-top:0"></p>
       <div class="row"><button class="primary" id="exam-nudge-cta">Take the exam →</button></div>
+    </div>
+    <div class="card hide" id="imm-card">
+      <div class="stage-dots">🔥 Tough words</div>
+      <h2 id="imm-card-title" style="margin:0 0 6px"></h2>
+      <p id="imm-card-sub" class="muted" style="margin-top:0"></p>
+      <div id="imm-card-words"></div>
+      <div class="row"><button id="imm-card-cta">Immerse me →</button></div>
     </div>
     <div class="stats-grid" id="home-stats"></div>
     <div id="backup-line" class="muted" style="margin:8px 0 2px;font-size:13px;line-height:1.35"></div>
@@ -444,7 +466,7 @@
         </div>
         <pre id="diag-out" class="tag" style="display:none;white-space:pre-wrap;font-family:ui-monospace,Menlo,monospace;font-size:11px;line-height:1.5;overflow-x:auto"></pre>
         <div class="tag">Use a fine-grained token scoped to just this one repo, with <b>Contents: Read and write</b>. It's stored only in this browser and is never written into progress.json.</div>
-        <div class="tag" style="margin-top:14px">App version: <b>2026-11-20.11</b> · Talk has a “Your current words” conversation of its own, with the words it will use shown right on the Talk page — tap one to hear it. · <br>Before that (2026-11-20.10): · Talk brings in the words you're learning right now: each conversation picks about 10 words you've met in the drill but don't know yet, the partner builds its questions around them so you get to say them, and they sit at the top of the screen — 👂 once you've heard one, ✓ once you've said it. The end of the conversation shows which ones you said. · <br>Before that (2026-11-20.9): · Talk: a correction always has a Skip button — while it listens too — and skipping works from any point. A partner reply with nothing to say is now asked again instead of leaving an empty bubble with no question. · <br>Before that (2026-11-20.8): · Talk: choose how hard the partner talks — Simple (A1), A2 or B1, set per conversation (default Simple). Each level has a word limit the app enforces: a reply that runs long is cut to its reaction and its question before it is spoken. It now uses ты unless the role-play calls for вы, and never breaks character. · <br>Before that (2026-11-20.7): · Talk hears you better: it now considers every guess the listener makes about what you said, the partner sees those guesses too, and when you say a correction back only the corrected words are graded strictly — a stray or misheard word elsewhere no longer fails you. · <br>Before that (2026-11-20.6): · Talk: when you get something wrong, you now say the corrected sentence back before the conversation moves on — it plays the right version, listens, and only continues once you've said it (or after three tries, if the mic keeps mishearing you). · <br>Before that (2026-11-20.5): · Talk now counts for your daily streak — your first answer in a conversation counts the day, just like a drill answer. · <br>Before that (2026-11-20.4): · Talk: stopping to think no longer sends your answer. It keeps listening through pauses and sends after 5 seconds of quiet (change it in Talk settings: 3, 5, 8 seconds, or only when you tap Done). · <br>Before that (2026-11-20.3): · Talk: the partner no longer thinks privately before answering — it was running out of room and sending back nothing; replies also start sooner. The microphone is opened once when a conversation starts and kept until it ends, so the phone stops asking for it before every answer. If the partner sends back an empty reply it now asks again by itself, and if that fails too it says so with a Try again button, instead of leaving an empty bubble and getting stuck. · <br>Before that (2026-11-20.1): · new 🗣 <b>Talk</b> tab: spoken conversations with an AI partner — it speaks Russian to you, listens to your answer, and gently fixes one thing at a time. A conversation for every grammar lesson (Instrumental first), everyday situations (café, market, introductions…) and free talk. Help (easier question, word bank, first words, a full answer) fades as you need it less, and the corrections become sentences to keep. Needs your own Anthropic key, kept on this phone only. · <br>Before that (2026-11-05.1): · on the iPhone the listening card no longer shows the word by itself when you take a while to answer — it now only does that when the sound actually reports an error. · <br>Before that (2026-11-04.1): · the “Listen — what does it mean?” card has a 👁 Show word button next to Play again: it shows the Russian so you can answer by reading. It isn't a miss, but it doesn't count as hearing the word, so that word comes back as a listening card. If the sound fails to play the word is shown for you, and on a phone tapping Play again reminds you to check the silent switch. · <br>Before that (2026-10-28.1): · when clearing your reviews frees up the day’s new words, the drill now offers them (“Learn today’s 5 new words →”) instead of saying “Done for today”, and Home points to them before the next lesson. · <br>Before that (2026-10-27.1): · the letter-tile and typing exercises are gone from the daily drill — once a word is past matching it gets “hear it, pick the meaning” or look-alike multiple choice, however well you know it. (Typing is still there if you pick “Type it only” in Settings.) · <br>Before that (2026-10-26.2): · the daily drill now changes format as you learn each word (Answer mode “Mixed”, the new default): new words are shown first and then matched (one Russian word has no partner, so the last pair is never free); shaky words alternate between hearing the word and picking its meaning, and multiple choice where the wrong answers look like the right one; middling words are spelled from letter tiles; strong words are typed — Latin letters are fine (koshka). A missed word comes back later the same day in an easier format. “Multiple choice only” and “Type it only” are still here. · <br>Before that (2026-10-23.1): · each idea in a lesson now shows only the common questions that belong to it (some have none); the full list is on the summary page before the test. Prefixes are now three short lessons — “How Much of It” (по-, за-, до-) split off from “One Root, Many Verbs.” · <br>Before that (2026-10-22.1): · the drill card no longer shows the word's gender, aspect or partner verb before you answer — it's shown, spelled out, once you've picked; and a word's partner (or a word with the same meaning) is never offered as a wrong choice. “Prefixes That Change Meaning” is rebuilt like the Instrumental: just the everyday direction prefixes (arrive, leave, in, out, across, up to), five sentences to keep and a test that explains every answer; the rest is two short follow-on lessons, “Prefixes: One Root, Many Verbs” (sign, rewrite, describe, and the every-day form) and “Prefixes: How Much of It” (по-, за-, до-). · <br>Before that (2026-10-06.1): · the Instrumental lesson is rebuilt: just the two everyday uses (with someone → с, using something → no с) and the common endings, one idea at a time; the rest (jobs, above/under/behind, the verbs that take it, “with me”) is a second lesson. Each comes with five sentences to keep (with audio), a Common questions section, and a test that explains every answer. New 📝 My sentences page on the Lessons tab, ↻ Refresh on any passed lesson, and lesson sentences now come back in grammar review. · <br>Before that (2026-10-05.1): · “I know this” on a review word now counts as finishing that review, so the home card’s “Review N due today” clears instead of handing you the next word forever; the home card’s number and the words the review serves now come from one list, so they always match. · <br>Before that (2026-09-22.1): · the Talk tab (conversation prompt for a Claude chat) has been removed. · progress now reaches the GitHub backup as soon as it is made — on the first answer of a new day, a few seconds after any answer, and the moment the app is closed or backgrounded — instead of only when a session reaches its finish screen. The home screen says when this device last backed up, and says so in orange if it never has, if sync is not set up here, or if pushes are failing. A blank state can no longer overwrite a populated save, and a save that cannot be read is copied aside instead of being written over. · <br>Previously: · the study streak is rebuilt from evidence (day log + card review stamps) on every load, so one uncredited day no longer resets it; date math no longer drifts across daylight saving; and if this device’s save comes back empty, the GitHub backup is pulled in automatically before anything overwrites it. <b>🩺 Streak check</b> above shows exactly what the streak is being computed from.</div>
+        <div class="tag" style="margin-top:14px">App version: <b>2026-12-03.1</b> · new 🔥 <b>Immersion</b> for the words that keep slipping: Home shows your toughest words (the ones the drill keeps losing) and a 15–20 minute session drills just those — a deep dive on each word (what it's built from, its forms, the grammar it brings, phrases, five sentences), a practice round per group, then a final round that ends only when every word comes up right three times running in different formats. It doesn't change your drill schedule; a word leaves the list after three drill reviews in a row without a slip. · <br>Before that (2026-11-20.11): · Talk has a “Your current words” conversation of its own, with the words it will use shown right on the Talk page — tap one to hear it. · <br>Before that (2026-11-20.10): · Talk brings in the words you're learning right now: each conversation picks about 10 words you've met in the drill but don't know yet, the partner builds its questions around them so you get to say them, and they sit at the top of the screen — 👂 once you've heard one, ✓ once you've said it. The end of the conversation shows which ones you said. · <br>Before that (2026-11-20.9): · Talk: a correction always has a Skip button — while it listens too — and skipping works from any point. A partner reply with nothing to say is now asked again instead of leaving an empty bubble with no question. · <br>Before that (2026-11-20.8): · Talk: choose how hard the partner talks — Simple (A1), A2 or B1, set per conversation (default Simple). Each level has a word limit the app enforces: a reply that runs long is cut to its reaction and its question before it is spoken. It now uses ты unless the role-play calls for вы, and never breaks character. · <br>Before that (2026-11-20.7): · Talk hears you better: it now considers every guess the listener makes about what you said, the partner sees those guesses too, and when you say a correction back only the corrected words are graded strictly — a stray or misheard word elsewhere no longer fails you. · <br>Before that (2026-11-20.6): · Talk: when you get something wrong, you now say the corrected sentence back before the conversation moves on — it plays the right version, listens, and only continues once you've said it (or after three tries, if the mic keeps mishearing you). · <br>Before that (2026-11-20.5): · Talk now counts for your daily streak — your first answer in a conversation counts the day, just like a drill answer. · <br>Before that (2026-11-20.4): · Talk: stopping to think no longer sends your answer. It keeps listening through pauses and sends after 5 seconds of quiet (change it in Talk settings: 3, 5, 8 seconds, or only when you tap Done). · <br>Before that (2026-11-20.3): · Talk: the partner no longer thinks privately before answering — it was running out of room and sending back nothing; replies also start sooner. The microphone is opened once when a conversation starts and kept until it ends, so the phone stops asking for it before every answer. If the partner sends back an empty reply it now asks again by itself, and if that fails too it says so with a Try again button, instead of leaving an empty bubble and getting stuck. · <br>Before that (2026-11-20.1): · new 🗣 <b>Talk</b> tab: spoken conversations with an AI partner — it speaks Russian to you, listens to your answer, and gently fixes one thing at a time. A conversation for every grammar lesson (Instrumental first), everyday situations (café, market, introductions…) and free talk. Help (easier question, word bank, first words, a full answer) fades as you need it less, and the corrections become sentences to keep. Needs your own Anthropic key, kept on this phone only. · <br>Before that (2026-11-05.1): · on the iPhone the listening card no longer shows the word by itself when you take a while to answer — it now only does that when the sound actually reports an error. · <br>Before that (2026-11-04.1): · the “Listen — what does it mean?” card has a 👁 Show word button next to Play again: it shows the Russian so you can answer by reading. It isn't a miss, but it doesn't count as hearing the word, so that word comes back as a listening card. If the sound fails to play the word is shown for you, and on a phone tapping Play again reminds you to check the silent switch. · <br>Before that (2026-10-28.1): · when clearing your reviews frees up the day’s new words, the drill now offers them (“Learn today’s 5 new words →”) instead of saying “Done for today”, and Home points to them before the next lesson. · <br>Before that (2026-10-27.1): · the letter-tile and typing exercises are gone from the daily drill — once a word is past matching it gets “hear it, pick the meaning” or look-alike multiple choice, however well you know it. (Typing is still there if you pick “Type it only” in Settings.) · <br>Before that (2026-10-26.2): · the daily drill now changes format as you learn each word (Answer mode “Mixed”, the new default): new words are shown first and then matched (one Russian word has no partner, so the last pair is never free); shaky words alternate between hearing the word and picking its meaning, and multiple choice where the wrong answers look like the right one; middling words are spelled from letter tiles; strong words are typed — Latin letters are fine (koshka). A missed word comes back later the same day in an easier format. “Multiple choice only” and “Type it only” are still here. · <br>Before that (2026-10-23.1): · each idea in a lesson now shows only the common questions that belong to it (some have none); the full list is on the summary page before the test. Prefixes are now three short lessons — “How Much of It” (по-, за-, до-) split off from “One Root, Many Verbs.” · <br>Before that (2026-10-22.1): · the drill card no longer shows the word's gender, aspect or partner verb before you answer — it's shown, spelled out, once you've picked; and a word's partner (or a word with the same meaning) is never offered as a wrong choice. “Prefixes That Change Meaning” is rebuilt like the Instrumental: just the everyday direction prefixes (arrive, leave, in, out, across, up to), five sentences to keep and a test that explains every answer; the rest is two short follow-on lessons, “Prefixes: One Root, Many Verbs” (sign, rewrite, describe, and the every-day form) and “Prefixes: How Much of It” (по-, за-, до-). · <br>Before that (2026-10-06.1): · the Instrumental lesson is rebuilt: just the two everyday uses (with someone → с, using something → no с) and the common endings, one idea at a time; the rest (jobs, above/under/behind, the verbs that take it, “with me”) is a second lesson. Each comes with five sentences to keep (with audio), a Common questions section, and a test that explains every answer. New 📝 My sentences page on the Lessons tab, ↻ Refresh on any passed lesson, and lesson sentences now come back in grammar review. · <br>Before that (2026-10-05.1): · “I know this” on a review word now counts as finishing that review, so the home card’s “Review N due today” clears instead of handing you the next word forever; the home card’s number and the words the review serves now come from one list, so they always match. · <br>Before that (2026-09-22.1): · the Talk tab (conversation prompt for a Claude chat) has been removed. · progress now reaches the GitHub backup as soon as it is made — on the first answer of a new day, a few seconds after any answer, and the moment the app is closed or backgrounded — instead of only when a session reaches its finish screen. The home screen says when this device last backed up, and says so in orange if it never has, if sync is not set up here, or if pushes are failing. A blank state can no longer overwrite a populated save, and a save that cannot be read is copied aside instead of being written over. · <br>Previously: · the study streak is rebuilt from evidence (day log + card review stamps) on every load, so one uncredited day no longer resets it; date math no longer drifts across daylight saving; and if this device’s save comes back empty, the GitHub backup is pulled in automatically before anything overwrites it. <b>🩺 Streak check</b> above shows exactly what the streak is being computed from.</div>
       </div>
     </div>
   </div>
@@ -463,6 +485,10 @@
   <div id="view-exam" class="hide">
     <div id="exam-list"></div>
     <div id="exam-runner" class="card hide"></div>
+  </div>
+
+  <div id="view-immerse" class="hide">
+    <div id="imm-root" class="card"></div>
   </div>
 </main>
 
@@ -2585,7 +2611,7 @@ function today(){const d=new Date();return d.getFullYear()+"-"+String(d.getMonth
 /* INVARIANT: any new field added here MUST also be added to mergeStates() in the same
    change. Merge is the only safety layer now (the wipe/stale guards are gone) — mergeStates
    rebuilds state from blank(), so a field it doesn't handle is silently reset on every sync. */
-function blank(){return {cards:{},streak:0,lastCompleted:null,dailyLog:{},duoLevel:null,direction:"en-ru",answerMode:"choice",drillMode:"ladder",voiceName:null,lessons:{},exams:{},gcards:{},activeThemes:A1_THEME_KEYS.slice(),lastPopQuiz:null,talk:{},migv:MIG_VERSION};}
+function blank(){return {cards:{},streak:0,lastCompleted:null,dailyLog:{},duoLevel:null,direction:"en-ru",answerMode:"choice",drillMode:"ladder",voiceName:null,lessons:{},exams:{},gcards:{},activeThemes:A1_THEME_KEYS.slice(),lastPopQuiz:null,talk:{},immersion:{},migv:MIG_VERSION};}
 function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
 /* One-time upgrades applied to an existing save. Keyed by migv so each runs once and
    never touches cards / lessons / streak — only the specific fields it names. */
@@ -5996,17 +6022,20 @@ function renderHome(){
     $("exam-nudge-cta").onclick=()=>{ showView("exam"); openExam(nextExam.level); };
   } else nudge.classList.add("hide");
 
+  renderImmCard();
   refreshBackupLine();
   renderPath();
 }
 
 function showView(v){
   if(v!=="talk" && typeof talkPause==="function"){ talkPause(); talkMicRelease(); }
-  ["home","drill","lessons","talk","exam"].forEach(x=>{
+  if(v!=="immerse") IMM=null;   // leaving abandons a session in progress; nothing of it was saved
+  ["home","drill","lessons","talk","exam","immerse"].forEach(x=>{
     $("view-"+x).classList.toggle("hide", x!==v);
-    $("tab-"+x).classList.toggle("active", x===v);
+    const tb=$("tab-"+x); if(tb) tb.classList.toggle("active", x===v);   // immerse has no tab
   });
   if(v==="home") renderHome();
+  if(v==="immerse"){ immRenderStart(); window.scrollTo(0,0); }
   if(v==="lessons") renderLessons();
   if(v==="exam") renderExams();
   if(v==="talk") renderTalk();
@@ -7010,6 +7039,621 @@ $("view-talk").addEventListener("click",e=>{
   if(a==="back"){ talkPause(); talkMicRelease(); T=null; TALK_PAGE=""; return renderTalk(); }
 });
 
+/* ---------------- 🔥 Immersion: the words that keep slipping (2026-12-03) ----------------
+   Some words never stick in the drill: заявле́ние had been shown 63 times and lost 33. More of
+   the same card can't fix that — it only ever offers one way in (one gloss, one example). An
+   immersion session comes at each word from every side instead, about 15–20 minutes:
+
+     1. per group of 3–4 related words: a deep dive on each (what it's built from, its forms,
+        the grammar it drags along, set phrases, five sentences), each followed straight away by
+        one trap question; then a mixed round on the group (matching, gap-fill, listening)
+     2. a final round across all of them that only ends when every word has been answered right
+        IMM_STREAK times in a row, each time in a different format (or at IMM_BLITZ_CAP questions)
+
+   THE DRILL'S SCHEDULE IS NOT TOUCHED. Nothing here calls resolve() or writes a card's box, due,
+   reps or lapses — tests/immersion-invariants.mjs checks that statically. Cramming feels like
+   knowing; the honest test is whether the word stops slipping in the drill afterwards. So a
+   finished session records, per word, the card's lapses and reps at that moment (S.immersion),
+   and the list and the start screen measure from there: a word leaves the list ("graduates")
+   only after IMM_GRAD_REVIEWS drill reviews since its last immersion with no new slip.
+
+   Which words: introduced words with at least IMM_MIN_LAPSES lapses, most lapses first (then the
+   higher lapse rate), graduates left out, top IMM_N. Words with a written profile in IMM_PROFILES
+   get the full deep dive; any other word that climbs onto the list gets a plain one built from
+   its deck entry, and still gets every exercise. */
+const IMM_N = 10;              // words per session
+const IMM_MIN_LAPSES = 5;      // slipped at least this often to count as a tough word
+const IMM_GRAD_REVIEWS = 3;    // clean drill reviews after an immersion that take a word off the list
+const IMM_STREAK = 3;          // right in a row (each in a different format) to clear a word in the final round
+const IMM_BLITZ_CAP = 60;      // the final round stops here even if a word is still shaky
+const IMM_CHUNK = 4;           // most words taught together before a practice round
+
+/* Hand-written profiles. sentences: [ru, en] with the word's form in [brackets] — the gap in a
+   gap-fill. Stress marks are for the eye; speech strips them. trap: one English sentence, the
+   right Russian and near-misses that break the rule the word is known for. */
+const IMM_PROFILES = {
+  639:{ group:"Getting a job", stress:"заявле́ние", gloss:"a written application or request; also an official statement",
+    parts:[["за-",""],["яв","make known, show — as in я́вный, 'obvious'"],["-ле́ние","turns a verb into a noun, like '-tion'"]],
+    hook:"It comes from заяви́ть, to declare. A заявле́ние is you declaring, on paper, what you want.",
+    forms:["заявле́ние — the application (nominative / accusative)","заявле́ния — of an application · applications","заявле́нием — instrumental"],
+    grammar:["заявле́ние на + accusative — what it's for: на о́тпуск, на рабо́ту, на ви́зу.","заявле́ние об / о + prepositional — what it's about: об ухо́де (a resignation).","You пода́ть or написа́ть an application — never дать."],
+    phrases:[["пода́ть заявле́ние","to hand in an application"],["написа́ть заявле́ние","to write an application"],["заявле́ние на о́тпуск","a leave request"],["заявле́ние об ухо́де","a resignation letter"]],
+    sentences:[["Я написа́л [заявле́ние] на о́тпуск.","I wrote a leave request."],
+               ["Она́ подала́ [заявле́ние] на но́вую рабо́ту.","She handed in an application for a new job."],
+               ["Где мо́жно взять бланк [заявле́ния]?","Where can I get an application form?"],
+               ["Он написа́л [заявле́ние] об ухо́де.","He wrote a resignation letter."],
+               ["Мини́стр сде́лал [заявле́ние] для пре́ссы.","The minister made a statement to the press."]],
+    confuse:"заявле́ние is the paper; пода́ть / подава́ть is what you do with it.",
+    trap:{en:"I handed in an application.", right:"Я по́дал заявле́ние.", wrong:["Я дал заявле́ние.","Я по́дал заявле́нием."],
+          why:"Hand in = пода́ть (дать is just 'give'). The application is the direct object, so it stays заявле́ние."} },
+  646:{ group:"Getting a job", stress:"подава́ть", gloss:"to hand in, submit (documents); also to serve food",
+    parts:[["по(д)-","up to, under"],["дава́ть","to give"]],
+    hook:"To give something up to someone: hand in a form, serve a dish, give a hand.",
+    forms:["the present drops -ва-: я подаю́ · ты подаёшь · они́ подаю́т","perfective пода́ть: я пода́м · ты пода́шь · они́ пода́дут","past: по́дал, подала́"],
+    grammar:["подава́ть / пода́ть + accusative: пода́ть заявле́ние, докуме́нты.","пода́ть на + accusative = apply for: пода́ть на ви́зу.","Also: to serve food (подава́ть суп) and to offer a hand (пода́ть ру́ку)."],
+    phrases:[["пода́ть заявле́ние","to hand in an application"],["подава́ть докуме́нты","to submit documents"],["пода́ть на ви́зу","to apply for a visa"],["пода́ть ру́ку","to give someone a hand"]],
+    sentences:[["Я бу́ду [подава́ть] докуме́нты на э́ту рабо́ту.","I'm going to submit documents for this job."],
+               ["Где [подаю́т] заявле́ния на ви́зу?","Where do they take visa applications?"],
+               ["Она́ [подала́] заявле́ние в понеде́льник.","She handed in the application on Monday."],
+               ["Официа́нт [подаёт] суп.","The waiter is serving the soup."],
+               ["Ты уже́ [по́дал] на ви́зу?","Have you applied for the visa yet?"]],
+    confuse:"подава́ть is the handing in; заявле́ние is the thing handed in.",
+    trap:{en:"I'm submitting the documents today.", right:"Я подаю́ докуме́нты сего́дня.", wrong:["Я подава́ю докуме́нты сего́дня.","Я даю́ докуме́нты сего́дня."],
+          why:"-дава́ть verbs drop -ва- in the present: подава́ть → подаю́. And даю́ is just 'I give'."} },
+  648:{ group:"Getting a job", stress:"устра́иваться", gloss:"to get a job; to settle in, make yourself comfortable",
+    parts:[["у-","into place"],["стро","build, arrange — стро́ить"],["-ива-","ongoing"],["-ся","yourself"]],
+    hook:"Arranging yourself into a place: a new job, a new flat, a comfy chair.",
+    forms:["я устра́иваюсь · ты устра́иваешься · они́ устра́иваются","perfective устро́иться: я устро́юсь · past устро́ился, устро́илась","without -ся: устро́ить — to arrange, organise (устро́ить пра́здник)"],
+    grammar:["устро́иться на рабо́ту — to get a job (на + accusative).","устро́иться + where — to settle in: устро́иться в но́вой кварти́ре.","Imperfective устра́иваться: in the middle of getting hired or settling in."],
+    phrases:[["устро́иться на рабо́ту","to get a job"],["Как ты устро́ился?","How have you settled in?"],["Устра́ивайся поудо́бнее!","Make yourself comfortable!"]],
+    sentences:[["Она́ [устра́ивается] на но́вую рабо́ту.","She's in the middle of getting a new job."],
+               ["Я [устро́ился] на рабо́ту в банк.","I got a job at a bank."],
+               ["Как вы [устро́ились] на но́вом ме́сте?","How have you settled into the new place?"],
+               ["[Устра́ивайся] поудо́бнее!","Make yourself comfortable!"],
+               ["Легко́ ли [устро́иться] на рабо́ту в Москве́?","Is it easy to get a job in Moscow?"]],
+    confuse:"Keep the -ся: устро́ить without it means to arrange something else.",
+    trap:{en:"I got a job at a bank.", right:"Я устро́ился на рабо́ту в банк.", wrong:["Я устро́ил на рабо́ту в банк.","Я устро́ился в рабо́ту в ба́нке."],
+          why:"Get a job = устро́иться (-ся: you place yourself) на рабо́ту. Without -ся, устро́ить is to arrange something."} },
+  644:{ group:"At work", stress:"руководи́ть", gloss:"to manage, run, be in charge of",
+    parts:[["руко","hand — рука́"],["води́ть","to lead"]],
+    hook:"To lead by the hand: you're the one in charge. The boss is руководи́тель.",
+    forms:["я руковожу́ · ты руководи́шь · они́ руководя́т","past: руководи́л, руководи́ла","no everyday perfective — it's an ongoing role","руководи́тель — manager, boss · руково́дство — management; also a manual"],
+    grammar:["Takes the instrumental: руководи́ть отде́лом, компа́нией, прое́ктом.","Not the accusative — 'руководи́ть отде́л' is wrong."],
+    phrases:[["руководи́ть отде́лом","to run a department"],["руководи́ть прое́ктом","to lead a project"],["мой руководи́тель","my manager"],["нау́чный руководи́тель","academic supervisor"]],
+    sentences:[["Она́ [руководи́т] больши́м отде́лом.","She runs a big department."],
+               ["Кто [руководи́т] э́тим прое́ктом?","Who's in charge of this project?"],
+               ["Я [руковожу́] кома́ндой из пяти́ челове́к.","I lead a team of five people."],
+               ["Ра́ньше он [руководи́л] шко́лой.","He used to run a school."],
+               ["Мой [руководи́тель] сего́дня в о́тпуске.","My manager is on leave today."]],
+    confuse:"Note the я form: руковожу́ (д → ж), like води́ть → вожу́.",
+    trap:{en:"She runs the department.", right:"Она́ руководи́т отде́лом.", wrong:["Она́ руководи́т отде́л.","Она́ руководи́т в отде́ле."],
+          why:"руководи́ть takes the instrumental: отде́л → отде́лом."} },
+  643:{ group:"At work", stress:"зараба́тывать", gloss:"to earn (money)",
+    parts:[["за-","gaining something by doing it"],["рабо́т","work — рабо́та"],["-ывать","ongoing, regular"]],
+    hook:"What your work gets you. рабо́тать is to work; зараба́тывать is to earn by it.",
+    forms:["я зараба́тываю · ты зараба́тываешь · они́ зараба́тывают","perfective зарабо́тать: я зарабо́таю · past зарабо́тал","за́работок — earnings"],
+    grammar:["Takes the accusative: зараба́тывать де́ньги, мно́го, ты́сячу рубле́й.","зарабо́тать на + accusative = earn enough for: зарабо́тать на маши́ну.","How you earn it: instrumental — зараба́тывать уро́ками."],
+    phrases:[["зараба́тывать де́ньги","to earn money"],["хорошо́ зараба́тывать","to earn well"],["зарабо́тать на маши́ну","to earn enough for a car"]],
+    sentences:[["Он хорошо́ [зараба́тывает].","He earns well."],
+               ["Ско́лько ты [зараба́тываешь] в ме́сяц?","How much do you earn a month?"],
+               ["Ле́том я [зарабо́тал] на но́вый велосипе́д.","Over the summer I earned enough for a new bike."],
+               ["Мы [зараба́тываем] ме́ньше, чем ра́ньше.","We earn less than we used to."],
+               ["Она́ [зараба́тывает] уро́ками англи́йского.","She makes money giving English lessons."]],
+    confuse:"Not рабо́тать (to work): за- adds what the work brings in.",
+    trap:{en:"How much do you earn?", right:"Ско́лько ты зараба́тываешь?", wrong:["Ско́лько ты рабо́таешь?","Ско́лько ты зарабо́таешь?"],
+          why:"рабо́таешь asks how much you work. зарабо́таешь is perfective — what you'll earn, once. A regular income is imperfective: зараба́тываешь."} },
+  26:{ group:"At work", stress:"отноше́ние", gloss:"attitude (to something); relations, a relationship (plural)",
+    parts:[["от-",""],["нош","carry — носи́ть"],["-е́ние","noun ending"]],
+    hook:"From относи́ться к, to relate to: how you carry yourself toward something. Between people, it's relations.",
+    forms:["отноше́ние — attitude (usually singular)","отноше́ния — relations, a relationship (plural)","отноше́ния is also the genitive singular: не име́ет отноше́ния"],
+    grammar:["отноше́ние к + dative = attitude to: к рабо́те, к спо́рту.","отноше́ния ме́жду + instrumental = relations between: ме́жду ни́ми.","име́ть отноше́ние к = to have to do with."],
+    phrases:[["отноше́ние к рабо́те","attitude to work"],["хоро́шие отноше́ния","good relations"],["в э́том отноше́нии","in this respect"],["не име́ет отноше́ния к …","has nothing to do with …"]],
+    sentences:[["У них хоро́шие [отноше́ния].","They have a good relationship."],
+               ["Мне нра́вится его́ [отноше́ние] к рабо́те.","I like his attitude to work."],
+               ["Како́е у тебя́ [отноше́ние] к спо́рту?","How do you feel about sport?"],
+               ["Э́то не име́ет [отноше́ния] к де́лу.","That has nothing to do with it."],
+               ["Ме́жду ни́ми сло́жные [отноше́ния].","They have a complicated relationship."]],
+    confuse:"Singular отноше́ние к … = attitude; plural отноше́ния = relations between people.",
+    trap:{en:"I like his attitude to work.", right:"Мне нра́вится его́ отноше́ние к рабо́те.", wrong:["Мне нра́вится его́ отноше́ние на рабо́ту.","Мне нра́вятся его́ отноше́ния к рабо́те."],
+          why:"Attitude = singular отноше́ние + к + dative. The plural отноше́ния means relations between people."} },
+  894:{ group:"Home & health", stress:"вы́здороветь", gloss:"to recover, get well",
+    parts:[["вы-","out, all the way"],["здоров","healthy — здоро́вый, здра́вствуйте"],["-еть","to become"]],
+    hook:"To come out the other side healthy. Здра́вствуйте literally wishes someone health — same root.",
+    forms:["perfective: я вы́здоровею · ты вы́здоровеешь · они́ вы́здоровеют","past: вы́здоровел, вы́здоровела","imperfective partner: выздора́вливать — to be recovering","Выздора́вливай(те)! — Get well soon!"],
+    grammar:["Perfective: one finished recovery — 'has recovered', 'will get better'.","In progress ('is getting better') is the imperfective выздора́вливать."],
+    phrases:[["Выздора́вливай!","Get well soon!"],["по́лностью вы́здороветь","to fully recover"],["бы́стро вы́здороветь","to get well quickly"]],
+    sentences:[["Я хочу́ бы́стро [вы́здороветь].","I want to get well quickly."],
+               ["Он уже́ [вы́здоровел] и вы́шел на рабо́ту.","He's already recovered and gone back to work."],
+               ["Ба́бушка [выздора́вливает] ме́дленно.","Grandma is recovering slowly."],
+               ["Когда́ ты [вы́здоровеешь], мы пое́дем на мо́ре.","When you get better, we'll go to the seaside."],
+               ["[Выздора́вливай]! Мы по тебе́ скуча́ем.","Get well soon! We miss you."]],
+    confuse:"Not здоро́вый (healthy, an adjective): вы́здороветь is becoming healthy again.",
+    trap:{en:"He has recovered.", right:"Он вы́здоровел.", wrong:["Он выздора́вливает.","Он выздора́вливал."],
+          why:"A finished recovery is perfective: вы́здоровел. выздора́вливает / выздора́вливал = is / was still getting better."} },
+  1073:{ group:"Home & health", stress:"обставля́ть", gloss:"to furnish (a room, a flat)",
+    parts:[["об-","around"],["став","put, stand — ста́вить"],["-ля́ть","ongoing"]],
+    hook:"Put things all around a room: that's furnishing it. The furnishings are обстано́вка.",
+    forms:["я обставля́ю · ты обставля́ешь · они́ обставля́ют","perfective обста́вить: я обста́влю · ты обста́вишь","обста́влен(а) — furnished · обстано́вка — furnishings"],
+    grammar:["обста́вить + accusative (the room) + instrumental (what with): обста́вить кварти́ру ме́белью.","No с before the furniture — it's the plain instrumental."],
+    phrases:[["обста́вить кварти́ру","to furnish a flat"],["обста́вить ме́белью","to furnish with furniture"],["хорошо́ обста́вленная ко́мната","a well-furnished room"]],
+    sentences:[["Мы [обставля́ем] кварти́ру но́вой ме́белью.","We're furnishing the flat with new furniture."],
+               ["Они́ [обста́вили] ко́мнату за оди́н день.","They furnished the room in a single day."],
+               ["Кварти́ра уже́ [обста́влена].","The flat is already furnished."],
+               ["Я хочу́ [обста́вить] ку́хню про́сто и удо́бно.","I want to furnish the kitchen simply and comfortably."],
+               ["Ско́лько сто́ит [обста́вить] спа́льню?","How much does it cost to furnish a bedroom?"]],
+    confuse:"Not поста́вить (to put): об- means all around.",
+    trap:{en:"We furnished the flat with new furniture.", right:"Мы обста́вили кварти́ру но́вой ме́белью.", wrong:["Мы обста́вили кварти́ру с но́вой ме́белью.","Мы поста́вили кварти́ру но́вой ме́белью."],
+          why:"What you furnish with is the plain instrumental — no с. And it's об-ста́вить (put all around); поста́вить just means put."} },
+  939:{ group:"Home & health", stress:"согре́ться", gloss:"to warm up, get warm (yourself)",
+    parts:[["с(о)-","finished"],["гре","warm — греть"],["-ться","to … yourself"]],
+    hook:"греть is to warm; с- finishes it; -ся turns it back on you: get yourself warm.",
+    forms:["perfective: я согре́юсь · ты согре́ешься · они́ согре́ются","past: согре́лся, согре́лась","imperfective partner: согрева́ться","without -ся: согре́ть — to warm something (ру́ки, суп)"],
+    grammar:["Nothing comes after it — the -ся means you're the one getting warm.","What warms you up: instrumental — согре́ться ча́ем."],
+    phrases:[["согре́ться ча́ем","to warm up with tea"],["согре́ть ру́ки","to warm your hands"],["ника́к не могу́ согре́ться","I just can't get warm"]],
+    sentences:[["Я хочу́ [согре́ться] до́ма.","I want to warm up at home."],
+               ["Вы́пей ча́ю, что́бы [согре́ться].","Have some tea to warm up."],
+               ["Мы до́лго не могли́ [согре́ться].","For a long time we couldn't get warm."],
+               ["Ты уже́ [согре́лся]?","Have you warmed up yet?"],
+               ["Зимо́й я [согрева́юсь] горя́чим ча́ем.","In winter I warm up with hot tea."]],
+    confuse:"With -ся: get warm yourself. Without it: согре́ть ру́ки — warm something up.",
+    trap:{en:"I want to warm my hands.", right:"Я хочу́ согре́ть ру́ки.", wrong:["Я хочу́ согре́ться ру́ки.","Я хочу́ согре́ться рука́ми."],
+          why:"With -ся you warm yourself and nothing follows. To warm something else, drop the -ся: согре́ть ру́ки."} },
+  1076:{ group:"Home & health", stress:"ую́тный", gloss:"cosy, comfortable, homely",
+    parts:[["ую́т","cosiness — the lived-in feeling of a home"],["-ный","makes an adjective"]],
+    hook:"ую́т is the warm, lived-in feeling of a home. Make ую́т and you get an ую́тный дом.",
+    forms:["ую́тный (m) · ую́тная (f) · ую́тное (n) · ую́тные (pl)","ую́тно — it's cosy (Здесь ую́тно.)","ую́т — cosiness (the noun)"],
+    grammar:["An adjective, so it agrees with its noun: ую́тный дом, ую́тная ко́мната, ую́тное кафе́.","'It's cosy (here)' takes the -о form: Здесь ую́тно. Мне ую́тно."],
+    phrases:[["ую́тная кварти́ра","a cosy flat"],["ую́тное кафе́","a cosy café"],["Здесь ую́тно.","It's cosy here."],["создава́ть ую́т","to make a place cosy"]],
+    sentences:[["У них о́чень [ую́тная] кварти́ра.","They have a very cosy flat."],
+               ["Мы нашли́ [ую́тное] кафе́ у мо́ря.","We found a cosy café by the sea."],
+               ["Здесь так [ую́тно]!","It's so cosy here!"],
+               ["Она́ уме́ет создава́ть [ую́т].","She knows how to make a place cosy."],
+               ["Э́то са́мый [ую́тный] рестора́н в го́роде.","This is the cosiest restaurant in town."]],
+    confuse:"ую́тный needs a noun (ую́тный дом). For 'it's cosy here', say ую́тно.",
+    trap:{en:"It's cosy here.", right:"Здесь ую́тно.", wrong:["Здесь ую́тный.","Здесь ую́тная."],
+          why:"With здесь or тут ('it's … here') Russian uses the -о form: ую́тно. ую́тный needs a noun: ую́тный дом."} },
+};
+
+/* ---- Pure pieces (covered by tests/immersion-invariants.mjs) ---- */
+/* A word graduates when the drill has reviewed it IMM_GRAD_REVIEWS times since its last
+   immersion and it hasn't slipped once in that time. A lapse also counts as a rep, so "no new
+   lapse" is what makes those reviews clean. */
+function immGraduated(c, rec){
+  if(!c || !rec) return false;
+  return (c.lapses||0)===(rec.lapsesAt||0) && ((c.reps||0)-(rec.repsAt||0))>=IMM_GRAD_REVIEWS;
+}
+function immSince(c, rec){
+  if(!c || !rec) return null;
+  return {reviews:Math.max(0,(c.reps||0)-(rec.repsAt||0)), slips:Math.max(0,(c.lapses||0)-(rec.lapsesAt||0))};
+}
+function immLapseRate(c){ return (c.lapses||0)/Math.max(1,c.reps||0); }
+function immCandidates(cards, recs){
+  cards=cards||{}; recs=recs||{};
+  return Object.keys(cards).filter(id=>{
+      const c=cards[id];
+      return c && c.introduced && (c.lapses||0)>=IMM_MIN_LAPSES && DECK_BY_ID[id] && !immGraduated(c, recs[id]);
+    })
+    .sort((a,b)=>(cards[b].lapses||0)-(cards[a].lapses||0) || immLapseRate(cards[b])-immLapseRate(cards[a]) || (+a)-(+b))
+    .slice(0,IMM_N).map(Number);
+}
+function immGraduates(cards, recs){
+  cards=cards||{}; recs=recs||{};
+  return Object.keys(recs).filter(id=>DECK_BY_ID[id] && immGraduated(cards[id], recs[id])).map(Number);
+}
+/* What a finished session leaves behind for one word: the baseline the drill is measured from. */
+function immRecord(prev, c, date){
+  prev=prev||{};
+  return {first:prev.first||date, last:date, n:(prev.n||0)+1, lapsesAt:(c&&c.lapses)||0, repsAt:(c&&c.reps)||0};
+}
+/* Two devices: the more recent immersion's baseline wins (later day, then the later baseline);
+   the count is the max, the first date the earliest. */
+function immMergeWord(x,y){
+  if(!x) return Object.assign({},y||{});
+  if(!y) return Object.assign({},x);
+  const lx=String(x.last||""), ly=String(y.last||"");
+  const nx = lx!==ly ? (lx>ly?x:y) : ((x.repsAt||0)>=(y.repsAt||0)?x:y);
+  const out=Object.assign({},nx);
+  out.n=Math.max(x.n||0,y.n||0);
+  const f=[x.first,y.first].filter(Boolean).sort(); if(f.length) out.first=f[0];
+  return out;
+}
+function immCloze(ru){
+  const s=String(ru||""), m=/^(.*?)\[([^\]]+)\](.*)$/.exec(s);
+  return m ? {before:m[1], target:m[2], after:m[3], plain:m[1]+m[2]+m[3]}
+           : {before:s, target:null, after:"", plain:s};
+}
+/* Groups in the order they first appear in the ranked list, packed into chunks of at most
+   IMM_CHUNK; a group never splits unless it is bigger than a chunk. */
+function immChunks(ids, groupOf){
+  const order=[], by={};
+  ids.forEach(id=>{ const g=groupOf(id); if(!by[g]){ by[g]=[]; order.push(g); } by[g].push(id); });
+  const out=[]; let cur=[];
+  order.forEach(g=>{
+    let grp=by[g];
+    while(grp.length>IMM_CHUNK){ if(cur.length){ out.push(cur); cur=[]; } out.push(grp.slice(0,IMM_CHUNK)); grp=grp.slice(IMM_CHUNK); }
+    if(cur.length+grp.length>IMM_CHUNK){ out.push(cur); cur=[]; }
+    cur=cur.concat(grp);
+  });
+  if(cur.length) out.push(cur);
+  return out;
+}
+/* Exercise formats a word can take, in the order the final round rotates through them. */
+function immFormats(p, tts){
+  const hasS=(p.sentences||[]).some(s=>immCloze(s[0]).target);
+  const f=[];
+  if(hasS) f.push("cloze");
+  if(tts) f.push("listen");
+  f.push("pick");
+  if(p.trap) f.push("trap");
+  if((p.sentences||[]).length) f.push("sent");
+  f.push("mean");
+  return f;
+}
+/* Final round: round-robin over the words not yet cleared, least recently asked first, never the
+   same word twice running while another is open. st[id] = {streak, at}. */
+function immBlitzNext(st, ids, lastId){
+  const open=ids.filter(id=>(st[id].streak||0)<IMM_STREAK);
+  if(!open.length) return null;
+  const pool=open.length>1 ? open.filter(id=>id!==lastId) : open;
+  return pool.slice().sort((a,b)=>(st[a].at||0)-(st[b].at||0) || ids.indexOf(a)-ids.indexOf(b))[0];
+}
+/* A deck word with no written profile still gets a deep dive, built from its entry: the
+   example sentence with the word's form found by stem and turned into the gap. */
+function immBracket(ex, w){
+  const st=talkStem(w.ru, w.pos);
+  const toks=String(ex||"").split(" ");
+  for(let i=0;i<toks.length;i++){
+    const core=talkWords(toks[i])[0];
+    if(core && talkTokenHas(core, st)){
+      const m=/^([^\p{L}]*)(.*?)([^\p{L}]*)$/u.exec(toks[i]);
+      toks[i]=m[1]+"["+m[2]+"]"+m[3];
+      return toks.join(" ");
+    }
+  }
+  return null;
+}
+function immProfile(id){
+  const p=IMM_PROFILES[id]; if(p) return p;
+  const w=DECK_BY_ID[id]||{ru:"?",en:"?"};
+  const th=THEMES.find(t=>t.key===w.theme);
+  const s=w.ex ? immBracket(w.ex, w) : null;
+  return {group:th?th.label:"More words", stress:w.ru, gloss:w.en, lean:true,
+          forms:w.note?[noteLabel(w.note)]:[], grammar:[], phrases:[], parts:[],
+          sentences:s?[[s,""]]:[]};
+}
+
+/* ---- Session ---- */
+let IMM=null;
+function immEsc(s){ return String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+function immSay(text){ speak(stripStress(text)); }
+function immRu(id){ return immProfile(id).stress || DECK_BY_ID[id].ru; }
+function immTts(){ return ttsReady(); }
+
+function immStart(){
+  const ids=immCandidates(S.cards, S.immersion);
+  if(!ids.length) return immRenderStart();
+  const chunks=immChunks(ids, id=>immProfile(id).group);
+  const order=[].concat.apply([], chunks);
+  IMM={ids:order, chunks, ci:0, wi:0, log:{}, blitz:{}, fi:{}, asked:0, credited:false, lastId:null, t0:Date.now()};
+  order.forEach(id=>{ IMM.log[id]={miss:0,right:0}; IMM.blitz[id]={streak:0,at:0}; IMM.fi[id]=Math.floor(Math.random()*6); });
+  immDive();
+}
+function immQuit(){ IMM=null; try{ speechSynthesis.cancel(); }catch(e){} immRenderStart(); }
+function immHeader(label){
+  const total=IMM.ids.length;
+  let pct;
+  if(IMM.stage==="blitz"){ const cleared=IMM.ids.filter(id=>IMM.blitz[id].streak>=IMM_STREAK).length; pct=60+Math.round(cleared/total*40); }
+  else { const before=IMM.chunks.slice(0,IMM.ci).reduce((n,c)=>n+c.length,0); pct=Math.round((before+IMM.wi)/total*60); }
+  return `<div class="foot"><span class="stage-dots" style="margin:0">${immEsc(label)}</span><a class="link" id="imm-quit">End</a></div>
+    <div class="bar" style="margin-top:6px"><div style="width:${pct}%"></div></div>`;
+}
+function immWire(){ const q=$("imm-quit"); if(q) q.onclick=()=>{ if(confirm("End this immersion session? Nothing from it is saved until the end.")) immQuit(); }; }
+
+/* Deep dive: everything about one word on one screen. */
+function immDive(){
+  IMM.stage="dive";
+  const chunk=IMM.chunks[IMM.ci], id=chunk[IMM.wi], p=immProfile(id), w=DECK_BY_ID[id], c=S.cards[id]||{};
+  const n=IMM.chunks.slice(0,IMM.ci).reduce((k,x)=>k+x.length,0)+IMM.wi+1;
+  const sec=(t,body)=>body?`<div class="imm-sec">${t}</div>${body}`:"";
+  const parts=(p.parts||[]).length ? `<div class="imm-parts">${p.parts.map(x=>`<span class="imm-part"><b>${immEsc(x[0])}</b>${x[1]?" "+immEsc(x[1]):""}</span>`).join("")}</div>${p.hook?`<p class="imm-hook">${immEsc(p.hook)}</p>`:""}` : "";
+  const list=a=>(a&&a.length)?`<ul class="imm-list">${a.map(x=>`<li>${immEsc(x)}</li>`).join("")}</ul>`:"";
+  const phrases=(p.phrases||[]).length ? p.phrases.map(x=>`<div class="imm-phrase" data-say="${immEsc(x[0])}"><span class="fru">${immEsc(x[0])}</span> <span class="muted">— ${immEsc(x[1])}</span></div>`).join("") : "";
+  const sents=(p.sentences||[]).map(s=>{ const z=immCloze(s[0]);
+    const ru=z.target? immEsc(z.before)+"<b>"+immEsc(z.target)+"</b>"+immEsc(z.after) : immEsc(z.plain);
+    return `<div class="sent"><button class="ghost say" data-say="${immEsc(z.plain)}">🔊</button><div><div class="s-ru">${ru}</div>${s[1]?`<div class="s-en">${immEsc(s[1])}</div>`:""}</div></div>`; }).join("");
+  $("imm-root").innerHTML = immHeader(`Word ${n} of ${IMM.ids.length} · ${p.group}`)+`
+    <div style="display:flex;align-items:center;gap:12px;margin-top:16px">
+      <div class="prompt">${immEsc(immRu(id))}</div>
+      <button class="audio-btn ghost" id="imm-hear" title="Hear it">🔊</button>
+    </div>
+    <div class="prompt-sub">${immEsc(p.gloss||w.en)} · ${immEsc(w.pos)} · slipped ${c.lapses||0}× in the drill</div>
+    ${sec("🧩 Built from", parts)}
+    ${sec("📐 Forms", list(p.forms))}
+    ${sec("⚠️ Grammar", list(p.grammar))}
+    ${p.confuse?sec("🔀 Don't mix up", `<p class="imm-hook">${immEsc(p.confuse)}</p>`):""}
+    ${sec("🔗 Phrases", phrases)}
+    ${sec("💬 In sentences", sents)}
+    ${p.lean?`<div class="step-note">No full write-up for this word yet — just its deck entry. The exercises still cover it.</div>`:""}
+    <div class="row"><button class="primary" id="imm-go">Check it →</button></div>`;
+  immWire();
+  $("imm-hear").onclick=()=>immSay(immRu(id));
+  $("imm-root").querySelectorAll("[data-say]").forEach(el=>el.onclick=()=>immSay(el.dataset.say));
+  $("imm-go").onclick=()=>immAsk(immBuildQ(id, p.trap?"trap":(immFormats(p,false).includes("cloze")?"cloze":"mean")), immAfterCheck);
+  immSay(immRu(id));
+  window.scrollTo(0,0);
+}
+function immAfterCheck(){
+  IMM.wi++;
+  if(IMM.wi<IMM.chunks[IMM.ci].length) return immDive();
+  immRoundStart();
+}
+
+/* Practice round on the group just taught: a matching grid, then two exercises a word.
+   A miss comes back once at the end of the round in another format. */
+function immRoundStart(){
+  IMM.stage="round";
+  const chunk=IMM.chunks[IMM.ci];
+  const q=[];
+  chunk.forEach(id=>{
+    const f=immFormats(immProfile(id), immTts());
+    q.push({id, fmt:f.includes("cloze")?"cloze":"pick"});
+    q.push({id, fmt:immTts()?"listen":"mean"});
+  });
+  IMM.round=(chunk.length>=2?[{fmt:"match", ids:chunk.slice()}]:[]).concat(shuffle(q));
+  immRoundNext();
+}
+function immRoundNext(){
+  const it=IMM.round.shift();
+  if(!it){
+    IMM.ci++; IMM.wi=0;
+    if(IMM.ci<IMM.chunks.length) return immDive();
+    return immBlitzStart();
+  }
+  if(it.fmt==="match") return immMatch(it.ids, immRoundNext);
+  immAsk(immBuildQ(it.id, it.fmt), ok=>{
+    if(!ok && !it.retry) IMM.round.push({id:it.id, fmt:it.fmt==="listen"?"mean":"pick", retry:true});
+    immRoundNext();
+  });
+}
+
+/* Final round: every word must come up right IMM_STREAK times in a row, each in the next format
+   of its rotation. A miss sets its run back to zero. */
+function immBlitzStart(){ IMM.stage="blitz"; IMM.lastId=null; immBlitzNextQ(); }
+function immBlitzNextQ(){
+  if(IMM.asked>=IMM_BLITZ_CAP) return immFinish();
+  const id=immBlitzNext(IMM.blitz, IMM.ids, IMM.lastId);
+  if(id==null) return immFinish();
+  const f=immFormats(immProfile(id), immTts());
+  const prev=IMM.blitz[id].fmt;
+  let fmt=f[IMM.fi[id]++ % f.length];
+  if(fmt===prev && f.length>1) fmt=f[IMM.fi[id]++ % f.length];
+  IMM.lastId=id; IMM.asked++;
+  IMM.blitz[id].at=IMM.asked; IMM.blitz[id].fmt=fmt;
+  immAsk(immBuildQ(id, fmt), ok=>{
+    IMM.blitz[id].streak = ok ? IMM.blitz[id].streak+1 : 0;
+    immBlitzNextQ();
+  });
+}
+
+/* ---- Building one question ---- */
+/* Wrong options come from the words most likely to be confused with this one: the same group
+   first (the job words get mixed up with each other), then the same part of speech. */
+function immConfusables(id){
+  const g=immProfile(id).group, pos=DECK_BY_ID[id].pos;
+  const rank=x=>(immProfile(x).group===g?2:0)+(DECK_BY_ID[x].pos===pos?1:0);
+  return shuffle(IMM.ids.filter(x=>x!==id)).sort((a,b)=>rank(b)-rank(a));
+}
+function immWordPool(id, n){   // other session words, most confusable first, then look-alikes from the deck
+  const w=DECK_BY_ID[id];
+  const others=immConfusables(id).map(x=>DECK_BY_ID[x]).filter(x=>!choiceClash(w,x));
+  const near=others.filter(x=>x.pos===w.pos || immProfile(x.id).group===immProfile(id).group);
+  const cand=near.concat(smartDistractors(w, n+3, IMM.ids), others);
+  const seen={}; seen[String(w.en).toLowerCase()]=1;
+  const out=[];
+  cand.forEach(x=>{ const k=String(x.en).toLowerCase(); if(out.length<n && !seen[k]){ seen[k]=1; out.push(x); } });
+  return out;
+}
+function immSentencesOf(ids){ const out=[]; ids.forEach(x=>(immProfile(x).sentences||[]).forEach(s=>out.push({id:x, s}))); return out; }
+function immBuildQ(id, fmt){
+  const p=immProfile(id), w=DECK_BY_ID[id];
+  const tts=immTts();
+  if(fmt==="listen" && !tts) fmt="mean";
+  const sents=(p.sentences||[]).filter(s=>immCloze(s[0]).target);
+  if(fmt==="cloze" && !sents.length) fmt="pick";
+  if(fmt==="sent" && !(p.sentences||[]).length) fmt="mean";
+  if(fmt==="trap" && !p.trap) fmt="pick";
+  const wordAfter={ru:immRu(id), en:p.gloss||w.en};
+  if(fmt==="mean"||fmt==="listen"){
+    const opts=[{label:w.en, ok:true}].concat(immWordPool(id,3).map(x=>({label:x.en, ok:false})));
+    return {id, fmt, label: fmt==="listen"?"Listen — what does it mean?":"What does it mean?",
+            prompt: fmt==="listen"?null:immRu(id), say:immRu(id), autoSay:fmt==="listen", opts:shuffle(opts), after:wordAfter};
+  }
+  if(fmt==="pick"){
+    const opts=[{label:immRu(id), ok:true}].concat(immWordPool(id,3).map(x=>({label:IMM_PROFILES[x.id]?IMM_PROFILES[x.id].stress:x.ru, ok:false})));
+    return {id, fmt, label:"Pick the Russian", prompt:p.gloss||w.en, promptEn:true, opts:shuffle(opts), after:wordAfter, sayAfter:immRu(id)};
+  }
+  if(fmt==="cloze"){
+    const s=sents[Math.floor(Math.random()*sents.length)], z=immCloze(s[0]);
+    const key=t=>norm(stripStress(t));
+    const near=immConfusables(id);
+    const pool=shuffle(immSentencesOf(near).map(o=>({id:o.id, t:immCloze(o.s[0]).target})).filter(o=>o.t));
+    pool.sort((a,b)=>near.indexOf(a.id)-near.indexOf(b.id));
+    const used={}, opts=[{label:z.target, ok:true}]; used[key(z.target)]=1;
+    const byWord={};
+    pool.forEach(o=>{ if(opts.length<4 && !used[key(o.t)] && !byWord[o.id]){ used[key(o.t)]=1; byWord[o.id]=1; opts.push({label:o.t, ok:false}); } });
+    return {id, fmt, label:"Fill the gap", cloze:z, promptSub:s[1], opts:shuffle(opts), after:{ru:z.plain, en:s[1]}, sayAfter:z.plain};
+  }
+  if(fmt==="sent"){
+    const all=p.sentences, s=all[Math.floor(Math.random()*all.length)], z=immCloze(s[0]);
+    const others=shuffle(immSentencesOf(IMM.ids.filter(x=>x!==id)).map(o=>o.s[1]).filter(Boolean));
+    const opts=[{label:s[1]||w.en, ok:true}];
+    others.forEach(e=>{ if(opts.length<4 && !opts.some(o=>o.label===e)) opts.push({label:e, ok:false}); });
+    return {id, fmt, label:"What does this sentence say?", prompt:z.plain, say:z.plain, autoSay:tts, opts:shuffle(opts), after:{ru:z.plain, en:s[1]}};
+  }
+  // trap
+  const t=p.trap;
+  return {id, fmt:"trap", label:"Which is right?", prompt:t.en, promptEn:true,
+          opts:shuffle([{label:t.right, ok:true}].concat(t.wrong.map(x=>({label:x, ok:false})))),
+          after:{ru:t.right, en:t.en}, why:t.why, sayAfter:t.right};
+}
+
+/* ---- Asking it ---- */
+function immCredit(){ if(!IMM.credited){ IMM.credited=true; creditStudyDay(); save(); } }
+function immAsk(q, done){
+  const lab = IMM.stage==="blitz"
+    ? `Final round · ${IMM.ids.filter(id=>IMM.blitz[id].streak>=IMM_STREAK).length} of ${IMM.ids.length} words cleared`
+    : IMM.stage==="round" ? `Practice · ${immProfile(IMM.chunks[IMM.ci][0]).group}` : `Quick check · ${immProfile(q.id).group}`;
+  let prompt="";
+  if(q.cloze) prompt=`<div class="qtext">${immEsc(q.cloze.before)}<span class="imm-gap">____</span>${immEsc(q.cloze.after)}</div>${q.promptSub?`<div class="muted" style="margin-top:-8px">${immEsc(q.promptSub)}</div>`:""}`;
+  else if(q.fmt==="listen") prompt=`<div class="row" style="margin-top:6px"><button class="listen-big" id="imm-play">🔊 Play again</button></div>`;
+  else if(q.fmt==="sent") prompt=`<div class="qtext" style="display:flex;gap:10px;align-items:center"><span>${immEsc(q.prompt)}</span><button class="ghost audio-btn" id="imm-play">🔊</button></div>`;
+  else if(q.promptEn) prompt=`<div class="qtext">${immEsc(q.prompt)}</div>`;
+  else prompt=`<div style="display:flex;align-items:center;gap:12px"><div class="prompt">${immEsc(q.prompt)}</div><button class="audio-btn ghost" id="imm-play">🔊</button></div>`;
+  $("imm-root").innerHTML = immHeader(lab)+`
+    <div class="prompt-label" style="margin-top:16px">${immEsc(q.label)}</div>
+    ${prompt}
+    <div id="imm-opts" style="margin-top:12px"></div>
+    <div id="imm-fb"></div>`;
+  immWire();
+  const play=$("imm-play"); if(play) play.onclick=()=>immSay(q.say);
+  if(q.autoSay) immSay(q.say);
+  const box=$("imm-opts");
+  q.opts.forEach(o=>{
+    const b=document.createElement("button"); b.className="lopt"+(q.promptEn||q.cloze?" fru":"");
+    b.textContent=o.label;
+    b.onclick=()=>{
+      if(box.dataset.done) return; box.dataset.done="1";
+      immCredit();
+      [...box.children].forEach((x,i)=>{ x.disabled=true; if(q.opts[i].ok) x.classList.add("correct"); else if(x===b) x.classList.add("wrong"); });
+      const L=IMM.log[q.id]; if(o.ok) L.right++; else L.miss++;
+      immFeedback(q, o.ok, done);
+    };
+    box.appendChild(b);
+  });
+}
+function immFeedback(q, ok, done){
+  const a=q.after||{};
+  $("imm-fb").innerHTML=`<div class="feedback ${ok?"correct":"wrong"}" style="display:block">
+    <div class="verdict">${ok?"✓ Right":"✗ Not this time — it'll come round again"}</div>
+    <div class="answer" style="font-size:22px">${immEsc(a.ru)}</div>
+    ${a.en?`<div class="muted">${immEsc(a.en)}</div>`:""}
+    ${q.why?`<div style="margin-top:8px;font-size:15px">${immEsc(q.why)}</div>`:""}
+    <div class="row"><button class="primary" id="imm-next">Next →</button></div></div>`;
+  if(q.sayAfter) immSay(q.sayAfter); else if(!ok && q.say) immSay(q.say);
+  const nx=$("imm-next"); nx.onclick=()=>done(ok); nx.focus();
+  $("imm-fb").scrollIntoView({block:"nearest"});
+}
+
+/* Matching grid: English on the left, Russian on the right plus one spare Russian word from
+   another group, so the last pair is never free. */
+function immMatch(ids, done){
+  const spareFrom=IMM.ids.filter(x=>!ids.includes(x));
+  const spare=spareFrom.length ? spareFrom[Math.floor(Math.random()*spareFrom.length)] : null;
+  const M={left:shuffle(ids), right:shuffle(ids.concat(spare!=null?[spare]:[])), matched:{}, missed:{}, sel:null};
+  $("imm-root").innerHTML = immHeader(`Practice · ${immProfile(ids[0]).group}`)+`
+    <div class="prompt-label" style="margin-top:16px">Match the pairs</div>
+    <div class="muted" style="font-size:14px">One Russian word has no partner.</div>
+    <div class="match-grid"><div class="match-col" id="imm-ml"></div><div class="match-col" id="imm-mr"></div></div>
+    <div id="imm-fb"></div>`;
+  immWire();
+  const mk=(side,id)=>{
+    const b=document.createElement("button"); b.className="match-btn"+(side==="ru"?" ru":"");
+    b.textContent= side==="en" ? DECK_BY_ID[id].en : immRu(id);
+    b.onclick=()=>{
+      if(b.disabled) return;
+      if(side==="ru") immSay(immRu(id));
+      const sel=M.sel;
+      if(!sel || sel.side===side){ $("imm-root").querySelectorAll(".match-btn.sel").forEach(x=>x.classList.remove("sel")); M.sel={side,id,b}; b.classList.add("sel"); return; }
+      sel.b.classList.remove("sel"); M.sel=null;
+      const en= side==="en"?id:sel.id, ru= side==="ru"?id:sel.id;
+      if(en===ru){
+        M.matched[en]=true; [b,sel.b].forEach(x=>{ x.classList.add("done"); x.disabled=true; });
+        if(ids.every(x=>M.matched[x])){
+          immCredit();
+          ids.forEach(x=>{ const L=IMM.log[x]; if(M.missed[x]) L.miss++; else L.right++; });
+          const bad=ids.filter(x=>M.missed[x]);
+          $("imm-fb").innerHTML=`<div class="feedback ${bad.length?"wrong":"correct"}" style="display:block">
+            <div class="verdict">${bad.length?"✓ Done — "+(ids.length-bad.length)+" of "+ids.length+" first try":"✓ All matched first try"}</div>
+            ${bad.length?`<div class="muted">Mixed up: ${bad.map(x=>immEsc(immRu(x))+" ("+immEsc(DECK_BY_ID[x].en)+")").join(", ")}</div>`:""}
+            <div class="row"><button class="primary" id="imm-next">Next →</button></div></div>`;
+          $("imm-next").onclick=()=>done(); $("imm-next").focus();
+        }
+      } else {
+        M.missed[ids.includes(sel.id)?sel.id:en]=true;
+        [b,sel.b].forEach(x=>{ x.classList.add("flash"); setTimeout(()=>x.classList.remove("flash"),550); });
+      }
+    };
+    return b;
+  };
+  M.left.forEach(id=>$("imm-ml").appendChild(mk("en",id)));
+  M.right.forEach(id=>$("imm-mr").appendChild(mk("ru",id)));
+}
+
+/* ---- End: record the baseline the drill is measured from, and say how it went ---- */
+function immFinish(){
+  const t=today();
+  if(!S.immersion) S.immersion={};
+  IMM.ids.forEach(id=>{ S.immersion[id]=immRecord(S.immersion[id], S.cards[id], t); });
+  save();
+  const mins=Math.max(1,Math.round((Date.now()-IMM.t0)/60000));
+  const shaky=IMM.ids.filter(id=>IMM.blitz[id].streak<IMM_STREAK);
+  const rows=IMM.ids.slice().sort((a,b)=>IMM.log[b].miss-IMM.log[a].miss).map(id=>{
+    const L=IMM.log[id];
+    return `<div class="imm-row"><span class="fru">${immEsc(immRu(id))}</span><span class="muted" style="flex:1">${immEsc(DECK_BY_ID[id].en)}</span><span class="imm-score ${L.miss?"":"ok"}">${L.right} ✓ · ${L.miss} ✗</span></div>`;
+  }).join("");
+  $("imm-root").innerHTML=`<div class="done" style="padding:6px 0 0">
+      <h2 style="margin:.2em 0">Immersion done ✅</h2>
+      <p class="muted">${mins} minute${mins===1?"":"s"} · ${IMM.ids.length} words${shaky.length?` · still shaky: ${shaky.map(x=>immEsc(immRu(x))).join(", ")}`:" · every word cleared the final round"}</p>
+    </div>
+    ${rows}
+    <div class="step-note">Your drill schedule wasn't touched. The real test is the next few times these come up there: a word leaves this list after ${IMM_GRAD_REVIEWS} drill reviews in a row without a slip.</div>
+    <div class="row"><button class="primary" id="imm-home">Back to Home</button><button class="ghost" id="imm-again">Start page</button></div>`;
+  IMM=null;
+  $("imm-home").onclick=()=>showView("home");
+  $("imm-again").onclick=()=>immRenderStart();
+  refreshBadges();
+}
+
+/* ---- Start page & the Home card ---- */
+function immStatus(id){
+  const rec=(S.immersion||{})[id], c=S.cards[id]||{};
+  if(!rec) return "not immersed yet";
+  const s=immSince(c, rec);
+  const ago=rec.last===today()?"today":(rec.last===daysAdd(today(),-1)?"yesterday":rec.last);
+  if(s.slips) return `immersed ${ago} · slipped ${s.slips}× since`;
+  return `immersed ${ago} · ${s.reviews} of ${IMM_GRAD_REVIEWS} clean reviews`;
+}
+function immRenderStart(){
+  const ids=immCandidates(S.cards, S.immersion), grads=immGraduates(S.cards, S.immersion);
+  const rows=ids.map(id=>{ const c=S.cards[id];
+    return `<div class="imm-row"><button class="ghost say" data-say="${immEsc(immRu(id))}">🔊</button>
+      <div style="flex:1;min-width:0"><span class="fru">${immEsc(immRu(id))}</span> <span class="muted">— ${immEsc(DECK_BY_ID[id].en)}</span>
+      <div class="tag" style="margin:0">slipped ${c.lapses}× in ${c.reps} reviews · ${immEsc(immStatus(id))}</div></div></div>`; }).join("");
+  const gradRows=grads.length?`<div class="imm-sec">🎓 Graduated</div>`+grads.map(id=>`<div class="imm-row"><span class="fru">${immEsc(immRu(id))}</span><span class="muted" style="flex:1">— ${immEsc(DECK_BY_ID[id].en)}</span><span class="imm-score ok">✓ stuck</span></div>`).join(""):"";
+  $("imm-root").innerHTML=`
+    <div class="stage-dots">🔥 Immersion</div>
+    <h2 style="margin:0 0 6px">${ids.length?`Your ${ids.length} toughest words`:"No tough words right now"}</h2>
+    <p class="muted" style="margin-top:0">${ids.length
+      ? "The words that keep slipping in the drill. About 15–20 minutes: a deep dive on each, a practice round per group, then a final round that only ends when every word comes up right three times running. Your drill schedule isn't touched."
+      : `Nothing has slipped ${IMM_MIN_LAPSES} or more times without being sorted out. Nice.`}</p>
+    ${rows}
+    ${gradRows}
+    <div class="row">${ids.length?`<button class="primary" id="imm-start">Start immersion →</button>`:""}<button class="ghost" id="imm-back">Back</button></div>`;
+  $("imm-root").querySelectorAll("[data-say]").forEach(el=>el.onclick=()=>immSay(el.dataset.say));
+  if($("imm-start")) $("imm-start").onclick=immStart;
+  $("imm-back").onclick=()=>showView("home");
+}
+function renderImmCard(){
+  const card=$("imm-card"); if(!card) return;
+  const ids=immCandidates(S.cards, S.immersion);
+  if(ids.length<3){ card.classList.add("hide"); return; }
+  card.classList.remove("hide");
+  $("imm-card-title").textContent=`${ids.length} words keep slipping`;
+  $("imm-card-sub").textContent="An immersion session drills just these — deep dives, sentences, matching, listening — for 15–20 minutes. The drill's schedule stays as it is.";
+  $("imm-card-words").innerHTML=ids.map(id=>`<span class="chip fru">${immEsc(immRu(id))}</span>`).join("");
+  $("imm-card-cta").onclick=()=>showView("immerse");
+}
+
 /* ---------------- GitHub sync (token stored separately from progress) ---------------- */
 const GHKEY="rt_gh_v1";
 function ghDefaults(){return {owner:"badpvtdan-boop",repo:"russian2",branch:"main",path:"progress.json",token:"",autoSave:true};}
@@ -7187,6 +7831,9 @@ function mergeStates(sa,sb){
   // talk practice: per topic — see talkMergeTopic()
   const ta=a.talk||{}, tb=b.talk||{};
   Object.keys(ta).concat(Object.keys(tb).filter(k=>!(k in ta))).sort().forEach(id=>{ m.talk[id]=talkMergeTopic(ta[id],tb[id]); });
+  // immersion baselines: per word — see immMergeWord()
+  const ia=a.immersion||{}, ib=b.immersion||{};
+  Object.keys(ia).concat(Object.keys(ib).filter(k=>!(k in ia))).sort().forEach(id=>{ m.immersion[id]=immMergeWord(ia[id],ib[id]); });
   // preferences travel with the device used most recently
   ["duoLevel","direction","answerMode","drillMode","voiceName","lastPopQuiz"].forEach(k=>{ m[k]=newer[k]; });
   m.activeThemes=(newer.activeThemes||A1_THEME_KEYS).slice();
