@@ -4577,12 +4577,12 @@
       "lastReviewed": "2026-11-14"
     },
     "894": {
-      "box": 1,
-      "due": "2026-11-27",
-      "lapses": 26,
-      "reps": 49,
+      "box": 0,
+      "due": "2026-12-02",
+      "lapses": 27,
+      "reps": 50,
       "introduced": true,
-      "lastReviewed": "2026-11-26"
+      "lastReviewed": "2026-12-02"
     },
     "895": {
       "box": 5,
