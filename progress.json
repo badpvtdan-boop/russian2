@@ -1820,12 +1820,12 @@
       "lastReviewed": "2026-09-10"
     },
     "555": {
-      "box": 7,
-      "due": "2027-03-05",
+      "box": 8,
+      "due": "2027-12-02",
       "lapses": 0,
-      "reps": 7,
+      "reps": 8,
       "introduced": true,
-      "lastReviewed": "2026-09-24"
+      "lastReviewed": "2026-12-02"
     },
     "556": {
       "box": 8,
@@ -5308,12 +5308,12 @@
       "lastReviewed": "2026-12-01"
     },
     "1022": {
-      "box": 7,
-      "due": "2027-03-07",
+      "box": 8,
+      "due": "2027-12-02",
       "lapses": 0,
-      "reps": 7,
+      "reps": 8,
       "introduced": true,
-      "lastReviewed": "2026-09-25"
+      "lastReviewed": "2026-12-02"
     },
     "1023": {
       "box": 6,
@@ -6147,8 +6147,8 @@
       "lastReviewed": "2026-10-02"
     }
   },
-  "streak": 19,
-  "lastCompleted": "2026-12-01",
+  "streak": 20,
+  "lastCompleted": "2026-12-02",
   "dailyLog": {
     "2026-07-15": {
       "newDone": 99,
@@ -6812,6 +6812,11 @@
     "2026-12-01": {
       "newDone": 0,
       "reviewDone": 40,
+      "studied": true
+    },
+    "2026-12-02": {
+      "newDone": 0,
+      "reviewDone": 0,
       "studied": true
     }
   },
@@ -8153,7 +8158,7 @@
     "shop",
     "hobby"
   ],
-  "lastPopQuiz": "2026-12-01",
+  "lastPopQuiz": "2026-12-02",
   "talk": {
     "L-instrumental": {
       "n": 2,
