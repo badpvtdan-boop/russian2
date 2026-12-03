@@ -4114,12 +4114,12 @@
       "lastReviewed": "2026-12-01"
     },
     "837": {
-      "box": 3,
-      "due": "2026-11-28",
+      "box": 4,
+      "due": "2026-12-17",
       "lapses": 3,
-      "reps": 8,
+      "reps": 9,
       "introduced": true,
-      "lastReviewed": "2026-11-20"
+      "lastReviewed": "2026-12-02"
     },
     "838": {
       "box": 2,
@@ -6827,7 +6827,7 @@
     },
     "2026-12-02": {
       "newDone": 0,
-      "reviewDone": 16,
+      "reviewDone": 17,
       "studied": true
     }
   },
