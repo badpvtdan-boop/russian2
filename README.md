@@ -95,16 +95,24 @@ this repo — not from a local clone.** Two things follow, and both have already
   Some words never stick: заявле́ние had been shown 63 times and lost 33, because the drill card
   only ever gives one way in. The list is `immCandidates()`: introduced words with at least
   `IMM_MIN_LAPSES` lapses, most lapses first, top `IMM_N` (10), shown as a card on Home. A session
-  goes group by group (3–4 related words, `immChunks()`): a **deep dive** per word (what it's
-  built from, forms, the grammar it brings, a "don't mix up" line, phrases, five sentences with
-  audio), one trap question straight after, then a practice round (matching with a spare word,
-  gap-fills, listening). It ends with a **final round** (`immBlitzNext()`) that only finishes
-  when every word has been right `IMM_STREAK` (3) times running, each in a different format
-  (gap-fill, listening, pick the Russian, trap sentence, read a sentence, meaning), or at
-  `IMM_BLITZ_CAP` questions. Wrong options come from the same group first, because those are the
-  words that get mixed up. Content lives in `IMM_PROFILES`, written by hand for the current ten.
-  A word that climbs onto the list without one gets a plain deep dive built from its deck entry
-  and still gets every exercise.
+  is **nothing but exercises** — no reading first. Group by group (3–4 related words,
+  `immChunks()`): a matching grid (one spare Russian word), a gap-fill per word, then a
+  **build-the-sentence** per word: English on top, tap whole-word tiles into order
+  (`immTokens()`), with one or two spare tiles that are other forms of the word, or the words the
+  trap sentence's near-misses use (`immBuildSources()`). Russian word order is loose, so the
+  right words in another order count, and the feedback shows the usual order (`immBuildCheck()`).
+  It ends with a **final round** (`immBlitzNext()`): gap-fills and builds alternate, a mixed
+  matching grid every `IMM_MATCH_EVERY` (8) questions, and it only finishes when every word has
+  been right `IMM_STREAK` (3) times running (a matching mix-up resets the run too), or at
+  `IMM_BLITZ_CAP` questions. Wrong options come from the same group first, because those are
+  the words that get mixed up. **A miss is where the teaching happens**: the feedback says what
+  the word you picked actually means, gives the one tip for that mistake (the "don't mix up"
+  line, the grammar rule, or the trap's explanation), and folds the full write-up (built from,
+  forms, grammar, phrases) under "More about …". The first version (2026-12-03.1) opened every
+  word with that write-up as a reading screen; Danny found it got in the way, so 2026-12-03.2
+  made it miss-only. Content lives in `IMM_PROFILES`, written by hand for the current ten. A word
+  that climbs onto the list without one gets a plain profile from its deck entry: gap-fill only,
+  since its example sentence has no English to build from.
   **The drill's schedule is never touched**: nothing in the section calls `resolve()` or writes
   box/due/reps/lapses, and the test suite checks that. A finished session saves per word the
   card's lapses and reps at that moment (`S.immersion[id]`, merged by `immMergeWord()`), and the

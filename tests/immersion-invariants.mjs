@@ -44,7 +44,8 @@ const scalar = name => new RegExp("const " + name + "\\s*=\\s*(\\d+)").exec(src)
 
 const FNS = ["norm", "lev", "stripStress", "talkWords", "talkStem", "talkTokenHas", "noteLabel",
   "immGraduated", "immSince", "immLapseRate", "immCandidates", "immGraduates", "immRecord", "immMergeWord",
-  "immCloze", "immChunks", "immFormats", "immBlitzNext", "immBracket", "immProfile"];
+  "immCloze", "immChunks", "immFormats", "immBlitzNext", "immBracket", "immProfile",
+  "immTokens", "immTileKey", "immBuildSources", "immBuildCheck"];
 const code = [
   extractConst("DECK", "[", "]"),
   "const DECK_BY_ID = Object.fromEntries(DECK.map(w=>[w.id,w]));",
@@ -172,10 +173,42 @@ const C = (lapses, reps, extra = {}) => Object.assign({ box: 1, due: "2026-12-01
 
 /* ---- 7. Formats and the final round ---- */
 (function formats() {
-  const p = X.IMM_PROFILES[639];
-  check("formats: full profile with sound has all six", X.immFormats(p, true).join() === "cloze,listen,pick,trap,sent,mean");
-  check("formats: no sound, no listening", !X.immFormats(p, false).includes("listen"));
-  check("formats: a word with no sentences still has two", X.immFormats({ sentences: [] }, false).join() === "pick,mean");
+  check("formats: a written profile gets gap-fill and building", ids.every(id => X.immFormats(X.IMM_PROFILES[id]).join() === "cloze,build"));
+  check("formats: nothing to build from → pick the meaning", X.immFormats({ sentences: [] }).join() === "mean");
+  check("formats: a trap alone is enough to build", X.immFormats({ sentences: [], trap: { en: "x", right: "Здесь ую́тно.", wrong: ["Здесь ую́тный."] } }).join() === "build");
+  const lean = X.immProfile(X.DECK.find(x => x.ru === "человек").id);
+  check("formats: a deck-only word gets the gap-fill (its example has no English to build from)", X.immFormats(lean).join() === "cloze");
+})();
+
+/* ---- 8a. Build the sentence ---- */
+(function build() {
+  check("tiles: punctuation off, first word lower-cased", X.immTokens("Она́ подала́ заявле́ние в понеде́льник.").join("|") === "она́|подала́|заявле́ние|в|понеде́льник");
+  check("tiles: a comma inside is dropped too", X.immTokens("Мы зараба́тываем ме́ньше, чем ра́ньше.").join("|") === "мы|зараба́тываем|ме́ньше|чем|ра́ньше");
+  check("tiles: a capital later in the sentence stays", X.immTokens("Легко́ ли устро́иться на рабо́ту в Москве́?").includes("Москве́"));
+  check("tiles: a lone dash is not a tile", X.immTokens("Мой руководи́тель — о́чень споко́йный.").length === 4);
+  const ans = X.immTokens("Она́ руководи́т больши́м отде́лом.");
+  check("check: the sentence as written is right and exact", JSON.stringify(X.immBuildCheck(ans, ans)) === JSON.stringify({ ok: true, exact: true }));
+  check("check: right words in another order still count", (r => r.ok && !r.exact)(X.immBuildCheck(["больши́м", "отде́лом", "она́", "руководи́т"], ans)));
+  check("check: stress marks don't matter", X.immBuildCheck(ans.map(X.stripStress), ans).exact);
+  check("check: a spare tile in place of the right form is wrong", !X.immBuildCheck(["она́", "руководи́т", "больши́м", "отде́л"], ans).ok);
+  check("check: too few tiles is wrong", !X.immBuildCheck(ans.slice(0, 3), ans).ok);
+  let srcN = 0, spareN = 0;
+  ids.forEach(id => {
+    const p = X.IMM_PROFILES[id], src = X.immBuildSources(p), tag = "build " + id + ": ";
+    check(tag + "one source per sentence plus the trap", src.length === p.sentences.length + 1);
+    src.forEach((s, i) => {
+      srcN++; spareN += s.spare.length;
+      const have = new Set(X.immTokens(s.ru).map(X.immTileKey));
+      check(tag + "source " + i + " has an English prompt", !!s.en);
+      check(tag + "source " + i + " spare tiles are not in the answer", s.spare.every(t => !have.has(X.immTileKey(t))));
+      check(tag + "source " + i + " at most two spare tiles, all different", s.spare.length <= 2 && new Set(s.spare.map(X.immTileKey)).size === s.spare.length);
+      check(tag + "source " + i + " a spare tile can't complete the sentence by itself",
+        !X.immBuildCheck(X.immTokens(s.ru).slice(1).concat(s.spare.slice(0, 1)), X.immTokens(s.ru)).ok || !s.spare.length);
+    });
+    const trap = src.find(s => s.trap);
+    check(tag + "trap sentence has spare tiles from its near-misses", !!trap && trap.spare.length >= 1 && !!trap.why);
+  });
+  check("build: most sentences come with a spare tile (" + spareN + " across " + srcN + ")", spareN >= srcN);
 })();
 (function blitz() {
   const wordsIds = [10, 20, 30, 40];

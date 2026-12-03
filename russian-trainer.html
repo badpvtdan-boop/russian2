@@ -266,6 +266,16 @@
   .imm-row .say{flex:none;font-size:16px;padding:5px 9px;line-height:1}
   .imm-score{font-size:13px;color:var(--bad);white-space:nowrap}
   .imm-score.ok{color:var(--good)}
+  .imm-slots{display:flex;flex-wrap:wrap;gap:6px;min-height:58px;padding:8px 6px;margin-top:4px;border:1px dashed var(--line);border-radius:12px;background:var(--panel2)}
+  .imm-slots.ok{border-color:var(--good-line);background:var(--good-bg)}
+  .imm-slots.bad{border-color:var(--bad-line);background:var(--bad-bg)}
+  .imm-bank{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+  .imm-tile{font-family:var(--serif);font-size:19px;padding:8px 13px;border-radius:10px}
+  .imm-tile:hover{color:var(--text)}
+  .imm-tile.used{visibility:hidden}
+  .imm-tip{margin-top:10px;font-size:15px;line-height:1.5}
+  .imm-more{margin-top:10px;border:1px solid var(--line);border-radius:10px;padding:8px 12px;background:var(--panel)}
+  .imm-more summary{cursor:pointer;font-weight:600;font-size:14px}
 </style>
 </head>
 <body>
@@ -466,7 +476,7 @@
         </div>
         <pre id="diag-out" class="tag" style="display:none;white-space:pre-wrap;font-family:ui-monospace,Menlo,monospace;font-size:11px;line-height:1.5;overflow-x:auto"></pre>
         <div class="tag">Use a fine-grained token scoped to just this one repo, with <b>Contents: Read and write</b>. It's stored only in this browser and is never written into progress.json.</div>
-        <div class="tag" style="margin-top:14px">App version: <b>2026-12-03.1</b> · new 🔥 <b>Immersion</b> for the words that keep slipping: Home shows your toughest words (the ones the drill keeps losing) and a 15–20 minute session drills just those — a deep dive on each word (what it's built from, its forms, the grammar it brings, phrases, five sentences), a practice round per group, then a final round that ends only when every word comes up right three times running in different formats. It doesn't change your drill schedule; a word leaves the list after three drill reviews in a row without a slip. · <br>Before that (2026-11-20.11): · Talk has a “Your current words” conversation of its own, with the words it will use shown right on the Talk page — tap one to hear it. · <br>Before that (2026-11-20.10): · Talk brings in the words you're learning right now: each conversation picks about 10 words you've met in the drill but don't know yet, the partner builds its questions around them so you get to say them, and they sit at the top of the screen — 👂 once you've heard one, ✓ once you've said it. The end of the conversation shows which ones you said. · <br>Before that (2026-11-20.9): · Talk: a correction always has a Skip button — while it listens too — and skipping works from any point. A partner reply with nothing to say is now asked again instead of leaving an empty bubble with no question. · <br>Before that (2026-11-20.8): · Talk: choose how hard the partner talks — Simple (A1), A2 or B1, set per conversation (default Simple). Each level has a word limit the app enforces: a reply that runs long is cut to its reaction and its question before it is spoken. It now uses ты unless the role-play calls for вы, and never breaks character. · <br>Before that (2026-11-20.7): · Talk hears you better: it now considers every guess the listener makes about what you said, the partner sees those guesses too, and when you say a correction back only the corrected words are graded strictly — a stray or misheard word elsewhere no longer fails you. · <br>Before that (2026-11-20.6): · Talk: when you get something wrong, you now say the corrected sentence back before the conversation moves on — it plays the right version, listens, and only continues once you've said it (or after three tries, if the mic keeps mishearing you). · <br>Before that (2026-11-20.5): · Talk now counts for your daily streak — your first answer in a conversation counts the day, just like a drill answer. · <br>Before that (2026-11-20.4): · Talk: stopping to think no longer sends your answer. It keeps listening through pauses and sends after 5 seconds of quiet (change it in Talk settings: 3, 5, 8 seconds, or only when you tap Done). · <br>Before that (2026-11-20.3): · Talk: the partner no longer thinks privately before answering — it was running out of room and sending back nothing; replies also start sooner. The microphone is opened once when a conversation starts and kept until it ends, so the phone stops asking for it before every answer. If the partner sends back an empty reply it now asks again by itself, and if that fails too it says so with a Try again button, instead of leaving an empty bubble and getting stuck. · <br>Before that (2026-11-20.1): · new 🗣 <b>Talk</b> tab: spoken conversations with an AI partner — it speaks Russian to you, listens to your answer, and gently fixes one thing at a time. A conversation for every grammar lesson (Instrumental first), everyday situations (café, market, introductions…) and free talk. Help (easier question, word bank, first words, a full answer) fades as you need it less, and the corrections become sentences to keep. Needs your own Anthropic key, kept on this phone only. · <br>Before that (2026-11-05.1): · on the iPhone the listening card no longer shows the word by itself when you take a while to answer — it now only does that when the sound actually reports an error. · <br>Before that (2026-11-04.1): · the “Listen — what does it mean?” card has a 👁 Show word button next to Play again: it shows the Russian so you can answer by reading. It isn't a miss, but it doesn't count as hearing the word, so that word comes back as a listening card. If the sound fails to play the word is shown for you, and on a phone tapping Play again reminds you to check the silent switch. · <br>Before that (2026-10-28.1): · when clearing your reviews frees up the day’s new words, the drill now offers them (“Learn today’s 5 new words →”) instead of saying “Done for today”, and Home points to them before the next lesson. · <br>Before that (2026-10-27.1): · the letter-tile and typing exercises are gone from the daily drill — once a word is past matching it gets “hear it, pick the meaning” or look-alike multiple choice, however well you know it. (Typing is still there if you pick “Type it only” in Settings.) · <br>Before that (2026-10-26.2): · the daily drill now changes format as you learn each word (Answer mode “Mixed”, the new default): new words are shown first and then matched (one Russian word has no partner, so the last pair is never free); shaky words alternate between hearing the word and picking its meaning, and multiple choice where the wrong answers look like the right one; middling words are spelled from letter tiles; strong words are typed — Latin letters are fine (koshka). A missed word comes back later the same day in an easier format. “Multiple choice only” and “Type it only” are still here. · <br>Before that (2026-10-23.1): · each idea in a lesson now shows only the common questions that belong to it (some have none); the full list is on the summary page before the test. Prefixes are now three short lessons — “How Much of It” (по-, за-, до-) split off from “One Root, Many Verbs.” · <br>Before that (2026-10-22.1): · the drill card no longer shows the word's gender, aspect or partner verb before you answer — it's shown, spelled out, once you've picked; and a word's partner (or a word with the same meaning) is never offered as a wrong choice. “Prefixes That Change Meaning” is rebuilt like the Instrumental: just the everyday direction prefixes (arrive, leave, in, out, across, up to), five sentences to keep and a test that explains every answer; the rest is two short follow-on lessons, “Prefixes: One Root, Many Verbs” (sign, rewrite, describe, and the every-day form) and “Prefixes: How Much of It” (по-, за-, до-). · <br>Before that (2026-10-06.1): · the Instrumental lesson is rebuilt: just the two everyday uses (with someone → с, using something → no с) and the common endings, one idea at a time; the rest (jobs, above/under/behind, the verbs that take it, “with me”) is a second lesson. Each comes with five sentences to keep (with audio), a Common questions section, and a test that explains every answer. New 📝 My sentences page on the Lessons tab, ↻ Refresh on any passed lesson, and lesson sentences now come back in grammar review. · <br>Before that (2026-10-05.1): · “I know this” on a review word now counts as finishing that review, so the home card’s “Review N due today” clears instead of handing you the next word forever; the home card’s number and the words the review serves now come from one list, so they always match. · <br>Before that (2026-09-22.1): · the Talk tab (conversation prompt for a Claude chat) has been removed. · progress now reaches the GitHub backup as soon as it is made — on the first answer of a new day, a few seconds after any answer, and the moment the app is closed or backgrounded — instead of only when a session reaches its finish screen. The home screen says when this device last backed up, and says so in orange if it never has, if sync is not set up here, or if pushes are failing. A blank state can no longer overwrite a populated save, and a save that cannot be read is copied aside instead of being written over. · <br>Previously: · the study streak is rebuilt from evidence (day log + card review stamps) on every load, so one uncredited day no longer resets it; date math no longer drifts across daylight saving; and if this device’s save comes back empty, the GitHub backup is pulled in automatically before anything overwrites it. <b>🩺 Streak check</b> above shows exactly what the streak is being computed from.</div>
+        <div class="tag" style="margin-top:14px">App version: <b>2026-12-03.2</b> · 🔥 Immersion is now all exercises: no reading screen per word. Each group of words gets matching, filling the gap and building sentences from word tiles (a spare tile or two is the wrong form), then the final round mixes them all. Miss one and you get the tip for that mistake, with everything else about the word folded under “More about …”. · <br>Before that (2026-12-03.1): · new 🔥 <b>Immersion</b> for the words that keep slipping: Home shows your toughest words (the ones the drill keeps losing) and a 15–20 minute session drills just those — a deep dive on each word (what it's built from, its forms, the grammar it brings, phrases, five sentences), a practice round per group, then a final round that ends only when every word comes up right three times running in different formats. It doesn't change your drill schedule; a word leaves the list after three drill reviews in a row without a slip. · <br>Before that (2026-11-20.11): · Talk has a “Your current words” conversation of its own, with the words it will use shown right on the Talk page — tap one to hear it. · <br>Before that (2026-11-20.10): · Talk brings in the words you're learning right now: each conversation picks about 10 words you've met in the drill but don't know yet, the partner builds its questions around them so you get to say them, and they sit at the top of the screen — 👂 once you've heard one, ✓ once you've said it. The end of the conversation shows which ones you said. · <br>Before that (2026-11-20.9): · Talk: a correction always has a Skip button — while it listens too — and skipping works from any point. A partner reply with nothing to say is now asked again instead of leaving an empty bubble with no question. · <br>Before that (2026-11-20.8): · Talk: choose how hard the partner talks — Simple (A1), A2 or B1, set per conversation (default Simple). Each level has a word limit the app enforces: a reply that runs long is cut to its reaction and its question before it is spoken. It now uses ты unless the role-play calls for вы, and never breaks character. · <br>Before that (2026-11-20.7): · Talk hears you better: it now considers every guess the listener makes about what you said, the partner sees those guesses too, and when you say a correction back only the corrected words are graded strictly — a stray or misheard word elsewhere no longer fails you. · <br>Before that (2026-11-20.6): · Talk: when you get something wrong, you now say the corrected sentence back before the conversation moves on — it plays the right version, listens, and only continues once you've said it (or after three tries, if the mic keeps mishearing you). · <br>Before that (2026-11-20.5): · Talk now counts for your daily streak — your first answer in a conversation counts the day, just like a drill answer. · <br>Before that (2026-11-20.4): · Talk: stopping to think no longer sends your answer. It keeps listening through pauses and sends after 5 seconds of quiet (change it in Talk settings: 3, 5, 8 seconds, or only when you tap Done). · <br>Before that (2026-11-20.3): · Talk: the partner no longer thinks privately before answering — it was running out of room and sending back nothing; replies also start sooner. The microphone is opened once when a conversation starts and kept until it ends, so the phone stops asking for it before every answer. If the partner sends back an empty reply it now asks again by itself, and if that fails too it says so with a Try again button, instead of leaving an empty bubble and getting stuck. · <br>Before that (2026-11-20.1): · new 🗣 <b>Talk</b> tab: spoken conversations with an AI partner — it speaks Russian to you, listens to your answer, and gently fixes one thing at a time. A conversation for every grammar lesson (Instrumental first), everyday situations (café, market, introductions…) and free talk. Help (easier question, word bank, first words, a full answer) fades as you need it less, and the corrections become sentences to keep. Needs your own Anthropic key, kept on this phone only. · <br>Before that (2026-11-05.1): · on the iPhone the listening card no longer shows the word by itself when you take a while to answer — it now only does that when the sound actually reports an error. · <br>Before that (2026-11-04.1): · the “Listen — what does it mean?” card has a 👁 Show word button next to Play again: it shows the Russian so you can answer by reading. It isn't a miss, but it doesn't count as hearing the word, so that word comes back as a listening card. If the sound fails to play the word is shown for you, and on a phone tapping Play again reminds you to check the silent switch. · <br>Before that (2026-10-28.1): · when clearing your reviews frees up the day’s new words, the drill now offers them (“Learn today’s 5 new words →”) instead of saying “Done for today”, and Home points to them before the next lesson. · <br>Before that (2026-10-27.1): · the letter-tile and typing exercises are gone from the daily drill — once a word is past matching it gets “hear it, pick the meaning” or look-alike multiple choice, however well you know it. (Typing is still there if you pick “Type it only” in Settings.) · <br>Before that (2026-10-26.2): · the daily drill now changes format as you learn each word (Answer mode “Mixed”, the new default): new words are shown first and then matched (one Russian word has no partner, so the last pair is never free); shaky words alternate between hearing the word and picking its meaning, and multiple choice where the wrong answers look like the right one; middling words are spelled from letter tiles; strong words are typed — Latin letters are fine (koshka). A missed word comes back later the same day in an easier format. “Multiple choice only” and “Type it only” are still here. · <br>Before that (2026-10-23.1): · each idea in a lesson now shows only the common questions that belong to it (some have none); the full list is on the summary page before the test. Prefixes are now three short lessons — “How Much of It” (по-, за-, до-) split off from “One Root, Many Verbs.” · <br>Before that (2026-10-22.1): · the drill card no longer shows the word's gender, aspect or partner verb before you answer — it's shown, spelled out, once you've picked; and a word's partner (or a word with the same meaning) is never offered as a wrong choice. “Prefixes That Change Meaning” is rebuilt like the Instrumental: just the everyday direction prefixes (arrive, leave, in, out, across, up to), five sentences to keep and a test that explains every answer; the rest is two short follow-on lessons, “Prefixes: One Root, Many Verbs” (sign, rewrite, describe, and the every-day form) and “Prefixes: How Much of It” (по-, за-, до-). · <br>Before that (2026-10-06.1): · the Instrumental lesson is rebuilt: just the two everyday uses (with someone → с, using something → no с) and the common endings, one idea at a time; the rest (jobs, above/under/behind, the verbs that take it, “with me”) is a second lesson. Each comes with five sentences to keep (with audio), a Common questions section, and a test that explains every answer. New 📝 My sentences page on the Lessons tab, ↻ Refresh on any passed lesson, and lesson sentences now come back in grammar review. · <br>Before that (2026-10-05.1): · “I know this” on a review word now counts as finishing that review, so the home card’s “Review N due today” clears instead of handing you the next word forever; the home card’s number and the words the review serves now come from one list, so they always match. · <br>Before that (2026-09-22.1): · the Talk tab (conversation prompt for a Claude chat) has been removed. · progress now reaches the GitHub backup as soon as it is made — on the first answer of a new day, a few seconds after any answer, and the moment the app is closed or backgrounded — instead of only when a session reaches its finish screen. The home screen says when this device last backed up, and says so in orange if it never has, if sync is not set up here, or if pushes are failing. A blank state can no longer overwrite a populated save, and a save that cannot be read is copied aside instead of being written over. · <br>Previously: · the study streak is rebuilt from evidence (day log + card review stamps) on every load, so one uncredited day no longer resets it; date math no longer drifts across daylight saving; and if this device’s save comes back empty, the GitHub backup is pulled in automatically before anything overwrites it. <b>🩺 Streak check</b> above shows exactly what the streak is being computed from.</div>
       </div>
     </div>
   </div>
@@ -7042,13 +7052,18 @@ $("view-talk").addEventListener("click",e=>{
 /* ---------------- 🔥 Immersion: the words that keep slipping (2026-12-03) ----------------
    Some words never stick in the drill: заявле́ние had been shown 63 times and lost 33. More of
    the same card can't fix that — it only ever offers one way in (one gloss, one example). An
-   immersion session comes at each word from every side instead, about 15–20 minutes:
+   immersion session is nothing but exercises on these words, about 15–20 minutes:
 
-     1. per group of 3–4 related words: a deep dive on each (what it's built from, its forms,
-        the grammar it drags along, set phrases, five sentences), each followed straight away by
-        one trap question; then a mixed round on the group (matching, gap-fill, listening)
-     2. a final round across all of them that only ends when every word has been answered right
-        IMM_STREAK times in a row, each time in a different format (or at IMM_BLITZ_CAP questions)
+     1. per group of 3–4 related words: a matching grid, a gap-fill for each word, then a
+        sentence to build from word tiles for each word (spare tiles are other forms of the word)
+     2. a final round across all of them, gap-fills and builds alternating with a mixed matching
+        grid every IMM_MATCH_EVERY questions, that only ends when every word has been answered
+        right IMM_STREAK times in a row (or at IMM_BLITZ_CAP questions)
+
+   There's no reading up front. A first version opened each word with a full write-up (what it's
+   built from, forms, grammar, phrases, sentences) and Danny found it got in the way (2026-12-03).
+   The write-up is now what a MISS shows: the one tip for that mistake, and the rest folded under
+   "More about …".
 
    THE DRILL'S SCHEDULE IS NOT TOUCHED. Nothing here calls resolve() or writes a card's box, due,
    reps or lapses — tests/immersion-invariants.mjs checks that statically. Cramming feels like
@@ -7059,8 +7074,8 @@ $("view-talk").addEventListener("click",e=>{
 
    Which words: introduced words with at least IMM_MIN_LAPSES lapses, most lapses first (then the
    higher lapse rate), graduates left out, top IMM_N. Words with a written profile in IMM_PROFILES
-   get the full deep dive; any other word that climbs onto the list gets a plain one built from
-   its deck entry, and still gets every exercise. */
+   get five sentences, a trap sentence and tips; any other word that climbs onto the list gets a
+   plain profile built from its deck entry (its one example sentence), and the same exercises. */
 const IMM_N = 10;              // words per session
 const IMM_MIN_LAPSES = 5;      // slipped at least this often to count as a tough word
 const IMM_GRAD_REVIEWS = 3;    // clean drill reviews after an immersion that take a word off the list
@@ -7277,16 +7292,15 @@ function immChunks(ids, groupOf){
   if(cur.length) out.push(cur);
   return out;
 }
-/* Exercise formats a word can take, in the order the final round rotates through them. */
-function immFormats(p, tts){
-  const hasS=(p.sentences||[]).some(s=>immCloze(s[0]).target);
+/* The two exercises a word gets one at a time (matching happens in grids): fill the gap, and
+   build a sentence from word tiles. A word with no usable sentence can only have its meaning
+   picked. */
+function immFormats(p){
+  const hasGap=(p.sentences||[]).some(s=>immCloze(s[0]).target);
   const f=[];
-  if(hasS) f.push("cloze");
-  if(tts) f.push("listen");
-  f.push("pick");
-  if(p.trap) f.push("trap");
-  if((p.sentences||[]).length) f.push("sent");
-  f.push("mean");
+  if(hasGap) f.push("cloze");
+  if(immBuildSources(p).length) f.push("build");
+  if(!f.length) f.push("mean");
   return f;
 }
 /* Final round: round-robin over the words not yet cleared, least recently asked first, never the
@@ -7297,7 +7311,48 @@ function immBlitzNext(st, ids, lastId){
   const pool=open.length>1 ? open.filter(id=>id!==lastId) : open;
   return pool.slice().sort((a,b)=>(st[a].at||0)-(st[b].at||0) || ids.indexOf(a)-ids.indexOf(b))[0];
 }
-/* A deck word with no written profile still gets a deep dive, built from its entry: the
+/* ---- Build the sentence ----
+   Tiles are whole words, punctuation stripped; the first word is lower-cased so it doesn't give
+   itself away. One or two spare tiles are other forms of the same word (from its other
+   sentences), or, for the trap sentence, the words its near-misses use instead — so the
+   exercise is about choosing the right form, not just ordering. */
+function immTokens(ru){
+  return String(ru||"").split(/\s+/)
+    .map(t=>t.replace(/^[«"(—–-]+|[.,!?;:…»")—–]+$/g,""))
+    .filter(t=>t && /\p{L}/u.test(t))
+    .map((t,i)=>i===0 ? t.charAt(0).toLowerCase()+t.slice(1) : t);
+}
+function immTileKey(t){ return norm(stripStress(t)); }
+function immBuildSources(p){
+  const out=[];
+  const targets=(p.sentences||[]).map(s=>immCloze(s[0]).target).filter(Boolean);
+  (p.sentences||[]).forEach(s=>{
+    const z=immCloze(s[0]);
+    if(!s[1] || immTokens(z.plain).length<2) return;
+    const have=new Set(immTokens(z.plain).map(immTileKey)), seen=new Set();
+    const spare=[];
+    targets.forEach(t=>{ const tt=immTokens(t)[0]; if(!tt) return; const k=immTileKey(tt);
+      if(!have.has(k) && !seen.has(k) && spare.length<2){ seen.add(k); spare.push(tt.toLowerCase()); } });
+    out.push({ru:z.plain, en:s[1], target:z.target, spare});
+  });
+  const t=p.trap;
+  if(t && t.right && t.en){
+    const have=new Set(immTokens(t.right).map(immTileKey)), seen=new Set(), spare=[];
+    (t.wrong||[]).forEach(w=>immTokens(w).forEach(x=>{ const k=immTileKey(x);
+      if(!have.has(k) && !seen.has(k) && spare.length<2){ seen.add(k); spare.push(x); } }));
+    out.push({ru:t.right, en:t.en, spare, why:t.why, trap:true});
+  }
+  return out;
+}
+/* Right = exactly the sentence's words, no spare tile used. Russian word order is loose, so
+   another order of the right words counts too; the feedback then shows the usual order. */
+function immBuildCheck(placed, answer){
+  const a=(placed||[]).map(immTileKey), b=(answer||[]).map(immTileKey);
+  const exact=a.length===b.length && a.every((x,i)=>x===b[i]);
+  const ok=exact || (a.length===b.length && a.slice().sort().join("|")===b.slice().sort().join("|"));
+  return {ok, exact};
+}
+/* A deck word with no written profile gets one built from its entry: the
    example sentence with the word's form found by stem and turned into the gap. */
 function immBracket(ex, w){
   const st=talkStem(w.ru, w.pos);
@@ -7324,119 +7379,96 @@ function immProfile(id){
 
 /* ---- Session ---- */
 let IMM=null;
+const IMM_MATCH_EVERY = 8;     // final round: a mixed matching grid after every this many questions
 function immEsc(s){ return String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
 function immSay(text){ speak(stripStress(text)); }
 function immRu(id){ return immProfile(id).stress || DECK_BY_ID[id].ru; }
-function immTts(){ return ttsReady(); }
 
+/* No reading first: the session opens on a matching grid and teaches through the exercises.
+   Per group: matching, then a gap-fill for each word, then a sentence to build for each word.
+   Then the final round. The write-up for a word appears when it's missed. */
 function immStart(){
   const ids=immCandidates(S.cards, S.immersion);
   if(!ids.length) return immRenderStart();
   const chunks=immChunks(ids, id=>immProfile(id).group);
   const order=[].concat.apply([], chunks);
-  IMM={ids:order, chunks, ci:0, wi:0, log:{}, blitz:{}, fi:{}, asked:0, credited:false, lastId:null, t0:Date.now()};
-  order.forEach(id=>{ IMM.log[id]={miss:0,right:0}; IMM.blitz[id]={streak:0,at:0}; IMM.fi[id]=Math.floor(Math.random()*6); });
-  immDive();
+  IMM={ids:order, chunks, ci:0, log:{}, blitz:{}, fi:{}, asked:0, sinceMatch:0, credited:false, lastId:null, t0:Date.now(), stage:"round"};
+  order.forEach(id=>{ IMM.log[id]={miss:0,right:0}; IMM.blitz[id]={streak:0,at:0}; IMM.fi[id]=Math.floor(Math.random()*2); });
+  immRoundStart();
 }
 function immQuit(){ IMM=null; try{ speechSynthesis.cancel(); }catch(e){} immRenderStart(); }
+function immCleared(){ return IMM.ids.filter(id=>IMM.blitz[id].streak>=IMM_STREAK).length; }
 function immHeader(label){
   const total=IMM.ids.length;
-  let pct;
-  if(IMM.stage==="blitz"){ const cleared=IMM.ids.filter(id=>IMM.blitz[id].streak>=IMM_STREAK).length; pct=60+Math.round(cleared/total*40); }
-  else { const before=IMM.chunks.slice(0,IMM.ci).reduce((n,c)=>n+c.length,0); pct=Math.round((before+IMM.wi)/total*60); }
+  const pct = IMM.stage==="blitz" ? 50+Math.round(immCleared()/total*50)
+                                  : Math.round(IMM.ci/IMM.chunks.length*50);
   return `<div class="foot"><span class="stage-dots" style="margin:0">${immEsc(label)}</span><a class="link" id="imm-quit">End</a></div>
     <div class="bar" style="margin-top:6px"><div style="width:${pct}%"></div></div>`;
 }
+function immLabel(){
+  if(IMM.stage==="blitz") return `Final round · ${immCleared()} of ${IMM.ids.length} words cleared`;
+  return `Group ${IMM.ci+1} of ${IMM.chunks.length} · ${immProfile(IMM.chunks[IMM.ci][0]).group}`;
+}
 function immWire(){ const q=$("imm-quit"); if(q) q.onclick=()=>{ if(confirm("End this immersion session? Nothing from it is saved until the end.")) immQuit(); }; }
+function immCredit(){ if(!IMM.credited){ IMM.credited=true; creditStudyDay(); save(); } }
 
-/* Deep dive: everything about one word on one screen. */
-function immDive(){
-  IMM.stage="dive";
-  const chunk=IMM.chunks[IMM.ci], id=chunk[IMM.wi], p=immProfile(id), w=DECK_BY_ID[id], c=S.cards[id]||{};
-  const n=IMM.chunks.slice(0,IMM.ci).reduce((k,x)=>k+x.length,0)+IMM.wi+1;
-  const sec=(t,body)=>body?`<div class="imm-sec">${t}</div>${body}`:"";
-  const parts=(p.parts||[]).length ? `<div class="imm-parts">${p.parts.map(x=>`<span class="imm-part"><b>${immEsc(x[0])}</b>${x[1]?" "+immEsc(x[1]):""}</span>`).join("")}</div>${p.hook?`<p class="imm-hook">${immEsc(p.hook)}</p>`:""}` : "";
-  const list=a=>(a&&a.length)?`<ul class="imm-list">${a.map(x=>`<li>${immEsc(x)}</li>`).join("")}</ul>`:"";
-  const phrases=(p.phrases||[]).length ? p.phrases.map(x=>`<div class="imm-phrase" data-say="${immEsc(x[0])}"><span class="fru">${immEsc(x[0])}</span> <span class="muted">— ${immEsc(x[1])}</span></div>`).join("") : "";
-  const sents=(p.sentences||[]).map(s=>{ const z=immCloze(s[0]);
-    const ru=z.target? immEsc(z.before)+"<b>"+immEsc(z.target)+"</b>"+immEsc(z.after) : immEsc(z.plain);
-    return `<div class="sent"><button class="ghost say" data-say="${immEsc(z.plain)}">🔊</button><div><div class="s-ru">${ru}</div>${s[1]?`<div class="s-en">${immEsc(s[1])}</div>`:""}</div></div>`; }).join("");
-  $("imm-root").innerHTML = immHeader(`Word ${n} of ${IMM.ids.length} · ${p.group}`)+`
-    <div style="display:flex;align-items:center;gap:12px;margin-top:16px">
-      <div class="prompt">${immEsc(immRu(id))}</div>
-      <button class="audio-btn ghost" id="imm-hear" title="Hear it">🔊</button>
-    </div>
-    <div class="prompt-sub">${immEsc(p.gloss||w.en)} · ${immEsc(w.pos)} · slipped ${c.lapses||0}× in the drill</div>
-    ${sec("🧩 Built from", parts)}
-    ${sec("📐 Forms", list(p.forms))}
-    ${sec("⚠️ Grammar", list(p.grammar))}
-    ${p.confuse?sec("🔀 Don't mix up", `<p class="imm-hook">${immEsc(p.confuse)}</p>`):""}
-    ${sec("🔗 Phrases", phrases)}
-    ${sec("💬 In sentences", sents)}
-    ${p.lean?`<div class="step-note">No full write-up for this word yet — just its deck entry. The exercises still cover it.</div>`:""}
-    <div class="row"><button class="primary" id="imm-go">Check it →</button></div>`;
-  immWire();
-  $("imm-hear").onclick=()=>immSay(immRu(id));
-  $("imm-root").querySelectorAll("[data-say]").forEach(el=>el.onclick=()=>immSay(el.dataset.say));
-  $("imm-go").onclick=()=>immAsk(immBuildQ(id, p.trap?"trap":(immFormats(p,false).includes("cloze")?"cloze":"mean")), immAfterCheck);
-  immSay(immRu(id));
-  window.scrollTo(0,0);
-}
-function immAfterCheck(){
-  IMM.wi++;
-  if(IMM.wi<IMM.chunks[IMM.ci].length) return immDive();
-  immRoundStart();
-}
-
-/* Practice round on the group just taught: a matching grid, then two exercises a word.
-   A miss comes back once at the end of the round in another format. */
+/* Per group: a matching grid, a gap-fill for each word, a sentence to build for each word.
+   A miss comes back once at the end of the group in the other format. */
 function immRoundStart(){
   IMM.stage="round";
   const chunk=IMM.chunks[IMM.ci];
-  const q=[];
+  const fills=[], builds=[];
   chunk.forEach(id=>{
-    const f=immFormats(immProfile(id), immTts());
-    q.push({id, fmt:f.includes("cloze")?"cloze":"pick"});
-    q.push({id, fmt:immTts()?"listen":"mean"});
+    const f=immFormats(immProfile(id));
+    fills.push({id, fmt:f[0]});
+    if(f.includes("build")) builds.push({id, fmt:"build"});
   });
-  IMM.round=(chunk.length>=2?[{fmt:"match", ids:chunk.slice()}]:[]).concat(shuffle(q));
+  IMM.round=(chunk.length>=2?[{fmt:"match", ids:chunk.slice()}]:[]).concat(shuffle(fills), shuffle(builds));
   immRoundNext();
 }
 function immRoundNext(){
   const it=IMM.round.shift();
   if(!it){
-    IMM.ci++; IMM.wi=0;
-    if(IMM.ci<IMM.chunks.length) return immDive();
+    IMM.ci++;
+    if(IMM.ci<IMM.chunks.length) return immRoundStart();
     return immBlitzStart();
   }
   if(it.fmt==="match") return immMatch(it.ids, immRoundNext);
-  immAsk(immBuildQ(it.id, it.fmt), ok=>{
-    if(!ok && !it.retry) IMM.round.push({id:it.id, fmt:it.fmt==="listen"?"mean":"pick", retry:true});
+  immAsk(it.id, it.fmt, ok=>{
+    if(!ok && !it.retry){
+      const f=immFormats(immProfile(it.id));
+      IMM.round.push({id:it.id, fmt:f.find(x=>x!==it.fmt)||it.fmt, retry:true});
+    }
     immRoundNext();
   });
 }
 
-/* Final round: every word must come up right IMM_STREAK times in a row, each in the next format
-   of its rotation. A miss sets its run back to zero. */
-function immBlitzStart(){ IMM.stage="blitz"; IMM.lastId=null; immBlitzNextQ(); }
+/* Final round: every word must come up right IMM_STREAK times in a row, alternating gap-fill
+   and building; a miss anywhere — matching included — sets its run back to zero. A mixed
+   matching grid comes round every IMM_MATCH_EVERY questions. */
+function immBlitzStart(){ IMM.stage="blitz"; IMM.lastId=null; IMM.sinceMatch=0; immBlitzNextQ(); }
 function immBlitzNextQ(){
   if(IMM.asked>=IMM_BLITZ_CAP) return immFinish();
+  const open=IMM.ids.filter(id=>IMM.blitz[id].streak<IMM_STREAK);
+  if(!open.length) return immFinish();
+  if(IMM.sinceMatch>=IMM_MATCH_EVERY && open.length>=2){
+    IMM.sinceMatch=0;
+    const pick=shuffle(open).slice(0,4);
+    if(pick.length<3) shuffle(IMM.ids.filter(x=>!pick.includes(x))).slice(0,3-pick.length).forEach(x=>pick.push(x));
+    return immMatch(pick, immBlitzNextQ);
+  }
   const id=immBlitzNext(IMM.blitz, IMM.ids, IMM.lastId);
-  if(id==null) return immFinish();
-  const f=immFormats(immProfile(id), immTts());
-  const prev=IMM.blitz[id].fmt;
-  let fmt=f[IMM.fi[id]++ % f.length];
-  if(fmt===prev && f.length>1) fmt=f[IMM.fi[id]++ % f.length];
-  IMM.lastId=id; IMM.asked++;
-  IMM.blitz[id].at=IMM.asked; IMM.blitz[id].fmt=fmt;
-  immAsk(immBuildQ(id, fmt), ok=>{
+  const f=immFormats(immProfile(id));
+  const fmt=f[IMM.fi[id]++ % f.length];
+  IMM.lastId=id; IMM.asked++; IMM.sinceMatch++;
+  IMM.blitz[id].at=IMM.asked;
+  immAsk(id, fmt, ok=>{
     IMM.blitz[id].streak = ok ? IMM.blitz[id].streak+1 : 0;
     immBlitzNextQ();
   });
 }
 
-/* ---- Building one question ---- */
-/* Wrong options come from the words most likely to be confused with this one: the same group
+/* ---- Wrong options: the words most likely to be confused with this one — the same group
    first (the job words get mixed up with each other), then the same part of speech. */
 function immConfusables(id){
   const g=immProfile(id).group, pos=DECK_BY_ID[id].pos;
@@ -7453,104 +7485,149 @@ function immWordPool(id, n){   // other session words, most confusable first, th
   cand.forEach(x=>{ const k=String(x.en).toLowerCase(); if(out.length<n && !seen[k]){ seen[k]=1; out.push(x); } });
   return out;
 }
-function immSentencesOf(ids){ const out=[]; ids.forEach(x=>(immProfile(x).sentences||[]).forEach(s=>out.push({id:x, s}))); return out; }
-function immBuildQ(id, fmt){
-  const p=immProfile(id), w=DECK_BY_ID[id];
-  const tts=immTts();
-  if(fmt==="listen" && !tts) fmt="mean";
-  const sents=(p.sentences||[]).filter(s=>immCloze(s[0]).target);
-  if(fmt==="cloze" && !sents.length) fmt="pick";
-  if(fmt==="sent" && !(p.sentences||[]).length) fmt="mean";
-  if(fmt==="trap" && !p.trap) fmt="pick";
-  const wordAfter={ru:immRu(id), en:p.gloss||w.en};
-  if(fmt==="mean"||fmt==="listen"){
-    const opts=[{label:w.en, ok:true}].concat(immWordPool(id,3).map(x=>({label:x.en, ok:false})));
-    return {id, fmt, label: fmt==="listen"?"Listen — what does it mean?":"What does it mean?",
-            prompt: fmt==="listen"?null:immRu(id), say:immRu(id), autoSay:fmt==="listen", opts:shuffle(opts), after:wordAfter};
-  }
-  if(fmt==="pick"){
-    const opts=[{label:immRu(id), ok:true}].concat(immWordPool(id,3).map(x=>({label:IMM_PROFILES[x.id]?IMM_PROFILES[x.id].stress:x.ru, ok:false})));
-    return {id, fmt, label:"Pick the Russian", prompt:p.gloss||w.en, promptEn:true, opts:shuffle(opts), after:wordAfter, sayAfter:immRu(id)};
-  }
-  if(fmt==="cloze"){
-    const s=sents[Math.floor(Math.random()*sents.length)], z=immCloze(s[0]);
-    const key=t=>norm(stripStress(t));
-    const near=immConfusables(id);
-    const pool=shuffle(immSentencesOf(near).map(o=>({id:o.id, t:immCloze(o.s[0]).target})).filter(o=>o.t));
-    pool.sort((a,b)=>near.indexOf(a.id)-near.indexOf(b.id));
-    const used={}, opts=[{label:z.target, ok:true}]; used[key(z.target)]=1;
-    const byWord={};
-    pool.forEach(o=>{ if(opts.length<4 && !used[key(o.t)] && !byWord[o.id]){ used[key(o.t)]=1; byWord[o.id]=1; opts.push({label:o.t, ok:false}); } });
-    return {id, fmt, label:"Fill the gap", cloze:z, promptSub:s[1], opts:shuffle(opts), after:{ru:z.plain, en:s[1]}, sayAfter:z.plain};
-  }
-  if(fmt==="sent"){
-    const all=p.sentences, s=all[Math.floor(Math.random()*all.length)], z=immCloze(s[0]);
-    const others=shuffle(immSentencesOf(IMM.ids.filter(x=>x!==id)).map(o=>o.s[1]).filter(Boolean));
-    const opts=[{label:s[1]||w.en, ok:true}];
-    others.forEach(e=>{ if(opts.length<4 && !opts.some(o=>o.label===e)) opts.push({label:e, ok:false}); });
-    return {id, fmt, label:"What does this sentence say?", prompt:z.plain, say:z.plain, autoSay:tts, opts:shuffle(opts), after:{ru:z.plain, en:s[1]}};
-  }
-  // trap
-  const t=p.trap;
-  return {id, fmt:"trap", label:"Which is right?", prompt:t.en, promptEn:true,
-          opts:shuffle([{label:t.right, ok:true}].concat(t.wrong.map(x=>({label:x, ok:false})))),
-          after:{ru:t.right, en:t.en}, why:t.why, sayAfter:t.right};
-}
 
-/* ---- Asking it ---- */
-function immCredit(){ if(!IMM.credited){ IMM.credited=true; creditStudyDay(); save(); } }
-function immAsk(q, done){
-  const lab = IMM.stage==="blitz"
-    ? `Final round · ${IMM.ids.filter(id=>IMM.blitz[id].streak>=IMM_STREAK).length} of ${IMM.ids.length} words cleared`
-    : IMM.stage==="round" ? `Practice · ${immProfile(IMM.chunks[IMM.ci][0]).group}` : `Quick check · ${immProfile(q.id).group}`;
-  let prompt="";
-  if(q.cloze) prompt=`<div class="qtext">${immEsc(q.cloze.before)}<span class="imm-gap">____</span>${immEsc(q.cloze.after)}</div>${q.promptSub?`<div class="muted" style="margin-top:-8px">${immEsc(q.promptSub)}</div>`:""}`;
-  else if(q.fmt==="listen") prompt=`<div class="row" style="margin-top:6px"><button class="listen-big" id="imm-play">🔊 Play again</button></div>`;
-  else if(q.fmt==="sent") prompt=`<div class="qtext" style="display:flex;gap:10px;align-items:center"><span>${immEsc(q.prompt)}</span><button class="ghost audio-btn" id="imm-play">🔊</button></div>`;
-  else if(q.promptEn) prompt=`<div class="qtext">${immEsc(q.prompt)}</div>`;
-  else prompt=`<div style="display:flex;align-items:center;gap:12px"><div class="prompt">${immEsc(q.prompt)}</div><button class="audio-btn ghost" id="imm-play">🔊</button></div>`;
-  $("imm-root").innerHTML = immHeader(lab)+`
+/* ---- One question ---- */
+function immAsk(id, fmt, done){
+  if(fmt==="build") return immAskBuild(id, done);
+  const p=immProfile(id), w=DECK_BY_ID[id];
+  let q;
+  if(fmt==="cloze"){
+    const sents=(p.sentences||[]).filter(s=>immCloze(s[0]).target);
+    const s=sents[Math.floor(Math.random()*sents.length)], z=immCloze(s[0]);
+    const key=t=>immTileKey(t);
+    const near=immConfusables(id);
+    const pool=[];
+    near.forEach(x=>shuffle((immProfile(x).sentences||[]).map(o=>immCloze(o[0]).target).filter(Boolean)).slice(0,1).forEach(t=>pool.push({id:x, t})));
+    const used={}, opts=[{label:z.target, ok:true, id}]; used[key(z.target)]=1;
+    pool.forEach(o=>{ if(opts.length<4 && !used[key(o.t)]){ used[key(o.t)]=1; opts.push({label:o.t, ok:false, id:o.id}); } });
+    q={id, fmt, label:"Fill the gap", cloze:z, sub:s[1], opts:shuffle(opts), ru:z.plain, en:s[1]};
+  } else {   // mean — only for a word with no usable sentence
+    const opts=[{label:w.en, ok:true, id}].concat(immWordPool(id,3).map(x=>({label:x.en, ok:false, id:x.id})));
+    q={id, fmt:"mean", label:"What does it mean?", word:immRu(id), opts:shuffle(opts), ru:immRu(id), en:p.gloss||w.en};
+  }
+  const prompt = q.cloze
+    ? `<div class="qtext">${immEsc(q.cloze.before)}<span class="imm-gap">____</span>${immEsc(q.cloze.after)}</div>${q.sub?`<div class="muted" style="margin-top:-8px">${immEsc(q.sub)}</div>`:""}`
+    : `<div class="prompt">${immEsc(q.word)}</div>`;
+  $("imm-root").innerHTML = immHeader(immLabel())+`
     <div class="prompt-label" style="margin-top:16px">${immEsc(q.label)}</div>
     ${prompt}
     <div id="imm-opts" style="margin-top:12px"></div>
     <div id="imm-fb"></div>`;
   immWire();
-  const play=$("imm-play"); if(play) play.onclick=()=>immSay(q.say);
-  if(q.autoSay) immSay(q.say);
   const box=$("imm-opts");
   q.opts.forEach(o=>{
-    const b=document.createElement("button"); b.className="lopt"+(q.promptEn||q.cloze?" fru":"");
+    const b=document.createElement("button"); b.className="lopt"+(q.cloze?" fru":"");
     b.textContent=o.label;
     b.onclick=()=>{
       if(box.dataset.done) return; box.dataset.done="1";
-      immCredit();
       [...box.children].forEach((x,i)=>{ x.disabled=true; if(q.opts[i].ok) x.classList.add("correct"); else if(x===b) x.classList.add("wrong"); });
-      const L=IMM.log[q.id]; if(o.ok) L.right++; else L.miss++;
-      immFeedback(q, o.ok, done);
+      immScore(id, o.ok);
+      let tip="";
+      if(!o.ok){
+        const other=o.id!==id ? `You picked <b class="fru">${immEsc(o.label)}</b> — that's ${immEsc(immRu(o.id))}, “${immEsc(DECK_BY_ID[o.id].en)}”.` : "";
+        tip=other+immTipLine(id);
+      }
+      immFeedback(id, o.ok, q.ru, q.en, tip, done);
     };
     box.appendChild(b);
   });
 }
-function immFeedback(q, ok, done){
-  const a=q.after||{};
+function immScore(id, ok){ immCredit(); const L=IMM.log[id]; if(ok) L.right++; else L.miss++; }
+
+/* Build the sentence: English on top, tap tiles into the line, tap a placed tile to take it back. */
+function immAskBuild(id, done){
+  const p=immProfile(id), srcs=immBuildSources(p);
+  const src=srcs[Math.floor(Math.random()*srcs.length)];
+  const answer=immTokens(src.ru);
+  const tiles=shuffle(answer.concat(src.spare).map((t,i)=>({t,i})));
+  const placed=[];
+  $("imm-root").innerHTML = immHeader(immLabel())+`
+    <div class="prompt-label" style="margin-top:16px">Build the sentence${src.spare.length?" · "+(src.spare.length===1?"one tile is":"two tiles are")+" spare":""}</div>
+    <div class="qtext">${immEsc(src.en)}</div>
+    <div class="imm-slots" id="imm-slots"></div>
+    <div class="imm-bank" id="imm-bank"></div>
+    <div class="row"><button class="primary" id="imm-check" disabled>Check</button></div>
+    <div id="imm-fb"></div>`;
+  immWire();
+  const draw=()=>{
+    const slots=$("imm-slots"), bank=$("imm-bank");
+    slots.innerHTML=""; bank.innerHTML="";
+    placed.forEach((x,k)=>{ const b=document.createElement("button"); b.className="imm-tile"; b.textContent=x.t;
+      b.onclick=()=>{ if(IMM.buildDone) return; placed.splice(k,1); draw(); }; slots.appendChild(b); });
+    tiles.forEach(x=>{ const b=document.createElement("button"); b.className="imm-tile"; b.textContent=x.t;
+      if(placed.includes(x)){ b.classList.add("used"); b.disabled=true; }
+      else b.onclick=()=>{ if(IMM.buildDone) return; placed.push(x); draw(); };
+      bank.appendChild(b); });
+    $("imm-check").disabled = placed.length!==answer.length;
+  };
+  IMM.buildDone=false; draw();
+  $("imm-check").onclick=()=>{
+    if(IMM.buildDone) return; IMM.buildDone=true;
+    const r=immBuildCheck(placed.map(x=>x.t), answer);
+    $("imm-check").classList.add("hide");
+    $("imm-slots").classList.add(r.ok?"ok":"bad");
+    immScore(id, r.ok);
+    let tip="";
+    if(r.ok && !r.exact) tip="Right words. The usual order is the one below.";
+    if(!r.ok){
+      /* Say what the mistake actually was: another form of the word (name the form this sentence
+         needs), the trap's near-miss (its explanation), or just the wrong words. */
+      const keys=new Set(answer.map(immTileKey));
+      const wrongUsed=placed.filter(x=>!keys.has(immTileKey(x.t))).map(x=>x.t);
+      const p=immProfile(id);
+      if(src.why) tip=(wrongUsed.length?`<b class="fru">${immEsc(wrongUsed.join(", "))}</b> doesn't belong here. `:"")+immEsc(src.why);
+      else if(wrongUsed.length && src.target)
+        tip=`<b class="fru">${immEsc(wrongUsed.join(", "))}</b> is another form of the word — this sentence needs <b class="fru">${immEsc(src.target)}</b>.`
+           +(p.forms&&p.forms[0]?` <span class="muted">(${immEsc(p.forms[0])})</span>`:"");
+      else tip="Right words, but one is missing or out of place."+immTipLine(id);
+    }
+    immFeedback(id, r.ok, src.ru, src.en, tip, done);
+  };
+}
+
+/* The one tip that matters for a miss: the "don't mix up" line, or for a form mistake the
+   grammar rule and the forms. */
+function immTipLine(id, form){
+  const p=immProfile(id);
+  if(form && (p.grammar||[]).length) return immEsc(p.grammar[0])+(p.forms&&p.forms[0]?" <span class='muted'>("+immEsc(p.forms[0])+")</span>":"");
+  if(p.confuse) return " "+immEsc(p.confuse);
+  if((p.grammar||[]).length) return " "+immEsc(p.grammar[0]);
+  return "";
+}
+/* Everything written about a word, folded away under the feedback of a miss. */
+function immInfoHtml(id){
+  const p=immProfile(id), w=DECK_BY_ID[id];
+  const sec=(t,body)=>body?`<div class="imm-sec">${t}</div>${body}`:"";
+  const list=a=>(a&&a.length)?`<ul class="imm-list">${a.map(x=>`<li>${immEsc(x)}</li>`).join("")}</ul>`:"";
+  const parts=(p.parts||[]).length ? `<div class="imm-parts">${p.parts.map(x=>`<span class="imm-part"><b>${immEsc(x[0])}</b>${x[1]?" "+immEsc(x[1]):""}</span>`).join("")}</div>${p.hook?`<p class="imm-hook">${immEsc(p.hook)}</p>`:""}` : "";
+  const phrases=(p.phrases||[]).map(x=>`<div class="imm-phrase" data-say="${immEsc(x[0])}"><span class="fru">${immEsc(x[0])}</span> <span class="muted">— ${immEsc(x[1])}</span></div>`).join("");
+  return `<details class="imm-more"><summary>More about ${immEsc(immRu(id))}</summary>
+    <div class="muted" style="margin-top:6px">${immEsc(p.gloss||w.en)} · ${immEsc(w.pos)}</div>
+    ${sec("🧩 Built from", parts)}${sec("📐 Forms", list(p.forms))}${sec("⚠️ Grammar", list(p.grammar))}${sec("🔗 Phrases", phrases)}
+  </details>`;
+}
+function immFeedback(id, ok, ru, en, tip, done){
   $("imm-fb").innerHTML=`<div class="feedback ${ok?"correct":"wrong"}" style="display:block">
     <div class="verdict">${ok?"✓ Right":"✗ Not this time — it'll come round again"}</div>
-    <div class="answer" style="font-size:22px">${immEsc(a.ru)}</div>
-    ${a.en?`<div class="muted">${immEsc(a.en)}</div>`:""}
-    ${q.why?`<div style="margin-top:8px;font-size:15px">${immEsc(q.why)}</div>`:""}
+    <div class="answer" style="font-size:22px">${immEsc(ru)}</div>
+    ${en?`<div class="muted">${immEsc(en)}</div>`:""}
+    ${tip?`<div class="imm-tip">${tip}</div>`:""}
+    ${ok?"":immInfoHtml(id)}
     <div class="row"><button class="primary" id="imm-next">Next →</button></div></div>`;
-  if(q.sayAfter) immSay(q.sayAfter); else if(!ok && q.say) immSay(q.say);
+  $("imm-fb").querySelectorAll("[data-say]").forEach(el=>el.onclick=()=>immSay(el.dataset.say));
+  immSay(ru);
   const nx=$("imm-next"); nx.onclick=()=>done(ok); nx.focus();
   $("imm-fb").scrollIntoView({block:"nearest"});
 }
 
 /* Matching grid: English on the left, Russian on the right plus one spare Russian word from
-   another group, so the last pair is never free. */
+   another group, so the last pair is never free. A word mixed up here counts as a miss (and in
+   the final round resets its run). */
 function immMatch(ids, done){
   const spareFrom=IMM.ids.filter(x=>!ids.includes(x));
   const spare=spareFrom.length ? spareFrom[Math.floor(Math.random()*spareFrom.length)] : null;
   const M={left:shuffle(ids), right:shuffle(ids.concat(spare!=null?[spare]:[])), matched:{}, missed:{}, sel:null};
-  $("imm-root").innerHTML = immHeader(`Practice · ${immProfile(ids[0]).group}`)+`
+  $("imm-root").innerHTML = immHeader(immLabel())+`
     <div class="prompt-label" style="margin-top:16px">Match the pairs</div>
     <div class="muted" style="font-size:14px">One Russian word has no partner.</div>
     <div class="match-grid"><div class="match-col" id="imm-ml"></div><div class="match-col" id="imm-mr"></div></div>
@@ -7568,16 +7645,7 @@ function immMatch(ids, done){
       const en= side==="en"?id:sel.id, ru= side==="ru"?id:sel.id;
       if(en===ru){
         M.matched[en]=true; [b,sel.b].forEach(x=>{ x.classList.add("done"); x.disabled=true; });
-        if(ids.every(x=>M.matched[x])){
-          immCredit();
-          ids.forEach(x=>{ const L=IMM.log[x]; if(M.missed[x]) L.miss++; else L.right++; });
-          const bad=ids.filter(x=>M.missed[x]);
-          $("imm-fb").innerHTML=`<div class="feedback ${bad.length?"wrong":"correct"}" style="display:block">
-            <div class="verdict">${bad.length?"✓ Done — "+(ids.length-bad.length)+" of "+ids.length+" first try":"✓ All matched first try"}</div>
-            ${bad.length?`<div class="muted">Mixed up: ${bad.map(x=>immEsc(immRu(x))+" ("+immEsc(DECK_BY_ID[x].en)+")").join(", ")}</div>`:""}
-            <div class="row"><button class="primary" id="imm-next">Next →</button></div></div>`;
-          $("imm-next").onclick=()=>done(); $("imm-next").focus();
-        }
+        if(ids.every(x=>M.matched[x])) immMatchDone(ids, M, done);
       } else {
         M.missed[ids.includes(sel.id)?sel.id:en]=true;
         [b,sel.b].forEach(x=>{ x.classList.add("flash"); setTimeout(()=>x.classList.remove("flash"),550); });
@@ -7587,6 +7655,16 @@ function immMatch(ids, done){
   };
   M.left.forEach(id=>$("imm-ml").appendChild(mk("en",id)));
   M.right.forEach(id=>$("imm-mr").appendChild(mk("ru",id)));
+}
+function immMatchDone(ids, M, done){
+  ids.forEach(x=>{ immScore(x, !M.missed[x]); if(M.missed[x] && IMM.stage==="blitz") IMM.blitz[x].streak=0; });
+  const bad=ids.filter(x=>M.missed[x]);
+  const tips=bad.map(x=>`<div class="imm-tip"><b class="fru">${immEsc(immRu(x))}</b> — ${immEsc(DECK_BY_ID[x].en)}.${immTipLine(x)}</div>`).join("");
+  $("imm-fb").innerHTML=`<div class="feedback ${bad.length?"wrong":"correct"}" style="display:block">
+    <div class="verdict">${bad.length?"✓ Done — "+(ids.length-bad.length)+" of "+ids.length+" first try":"✓ All matched first try"}</div>
+    ${tips}
+    <div class="row"><button class="primary" id="imm-next">Next →</button></div></div>`;
+  $("imm-next").onclick=()=>done(); $("imm-next").focus();
 }
 
 /* ---- End: record the baseline the drill is measured from, and say how it went ---- */
@@ -7634,7 +7712,7 @@ function immRenderStart(){
     <div class="stage-dots">🔥 Immersion</div>
     <h2 style="margin:0 0 6px">${ids.length?`Your ${ids.length} toughest words`:"No tough words right now"}</h2>
     <p class="muted" style="margin-top:0">${ids.length
-      ? "The words that keep slipping in the drill. About 15–20 minutes: a deep dive on each, a practice round per group, then a final round that only ends when every word comes up right three times running. Your drill schedule isn't touched."
+      ? "The words that keep slipping in the drill. About 15–20 minutes of nothing but exercises on them: matching, filling the gap and building sentences, group by group, then a final round that only ends when every word comes up right three times running. Miss one and you'll get the tip for it. Your drill schedule isn't touched."
       : `Nothing has slipped ${IMM_MIN_LAPSES} or more times without being sorted out. Nice.`}</p>
     ${rows}
     ${gradRows}
@@ -7649,7 +7727,7 @@ function renderImmCard(){
   if(ids.length<3){ card.classList.add("hide"); return; }
   card.classList.remove("hide");
   $("imm-card-title").textContent=`${ids.length} words keep slipping`;
-  $("imm-card-sub").textContent="An immersion session drills just these — deep dives, sentences, matching, listening — for 15–20 minutes. The drill's schedule stays as it is.";
+  $("imm-card-sub").textContent="An immersion session drills just these — matching, filling the gap, building sentences — for 15–20 minutes. The drill's schedule stays as it is.";
   $("imm-card-words").innerHTML=ids.map(id=>`<span class="chip fru">${immEsc(immRu(id))}</span>`).join("");
   $("imm-card-cta").onclick=()=>showView("immerse");
 }
