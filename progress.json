@@ -6992,11 +6992,11 @@
     },
     "accusative#7": {
       "box": 0,
-      "due": "2026-09-01",
-      "lapses": 3,
-      "reps": 4,
+      "due": "2026-12-02",
+      "lapses": 4,
+      "reps": 5,
       "introduced": true,
-      "lastReviewed": "2026-09-01"
+      "lastReviewed": "2026-12-02"
     },
     "accusative#8": {
       "box": 2,
@@ -7158,12 +7158,12 @@
       "lastReviewed": "2026-11-24"
     },
     "aspect-prefixes#4": {
-      "box": 2,
-      "due": "2026-09-10",
+      "box": 3,
+      "due": "2026-12-09",
       "lapses": 1,
-      "reps": 4,
+      "reps": 5,
       "introduced": true,
-      "lastReviewed": "2026-09-10"
+      "lastReviewed": "2026-12-02"
     },
     "aspect-prefixes#5": {
       "box": 4,
@@ -8068,12 +8068,12 @@
       "lastReviewed": "2026-09-19"
     },
     "present-conj#11": {
-      "box": 3,
-      "due": "2026-11-06",
+      "box": 4,
+      "due": "2026-12-18",
       "lapses": 0,
-      "reps": 3,
+      "reps": 4,
       "introduced": true,
-      "lastReviewed": "2026-10-30"
+      "lastReviewed": "2026-12-02"
     },
     "present-conj#2": {
       "box": 6,
