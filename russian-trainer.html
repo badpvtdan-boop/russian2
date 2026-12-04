@@ -228,6 +228,31 @@
   .talk-item .tt{flex:1;min-width:0}
   .talk-item .tt b{display:block;font-weight:600}
   .talk-item .ts{display:block;font-size:13px;color:var(--muted);line-height:1.35}
+  /* 📖 Stories (2026-12-04) */
+  .sto-sec{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:14px 0 6px}
+  .sto-chips{display:flex;flex-wrap:wrap;gap:6px}
+  .sto-chip{font-size:14px;padding:6px 12px;border-radius:999px}
+  .sto-chip.on{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
+  .sto-chip.on:hover{color:#fff}
+  .sto-word{font-size:14px;padding:4px 10px;border:1px solid var(--line);border-radius:999px;background:var(--panel2);cursor:pointer}
+  .sto-word.off{opacity:.45}
+  .sto-mix{display:flex;align-items:center;gap:8px}
+  .sto-mix button{flex:0 0 auto;padding:8px 12px}
+  .sto-mixl{flex:1;text-align:center;min-width:0}
+  .sto-mixl .ts{display:block;font-size:13px;color:var(--muted)}
+  .sto-title{margin:0 0 6px;line-height:1.45}
+  .sto-p{font-size:20px;line-height:1.85;margin:14px 0 2px}
+  .sw{font-weight:600;color:var(--accent);cursor:pointer;border-bottom:1px dotted var(--accent);border-radius:3px}
+  .sw.cur{background:var(--accent-soft)}
+  .sw.seen{border-bottom-style:solid}
+  .sw.active{background:var(--accent);color:#fff}
+  .sto-enbtn{font-size:13px;padding:3px 10px;border-radius:999px;margin:2px 0 4px}
+  .sto-tr{font-size:16px;color:var(--muted);line-height:1.6;padding:8px 12px;background:var(--panel2);border-radius:10px;margin:4px 0 6px}
+  .sto-gloss{position:sticky;bottom:10px;margin-top:16px;padding:10px 13px;background:var(--panel2);border:1px solid var(--line);border-radius:12px;font-size:17px;box-shadow:0 4px 14px rgba(0,0,0,.08);z-index:2}
+  .sto-peek{margin-top:16px}
+  .sto-peek summary{cursor:pointer;color:var(--muted)}
+  .sto-heard{min-height:1.6em;padding:10px 12px;background:var(--panel2);border-radius:10px;font-size:18px;margin-bottom:8px}
+  .sto-look{padding:6px 0;border-top:1px solid var(--line);font-size:16px}
   .talk-sec{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);font-weight:700;margin:18px 0 4px}
   .talk-lab{display:block;margin-top:12px}
   .talk-field{width:100%;font:16px/1.4 inherit;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--text)}
@@ -289,6 +314,7 @@
     <button id="tab-drill" class="tab"><span class="ti">🎯</span><span class="tl">Drill</span></button>
     <button id="tab-lessons" class="tab"><span class="ti">📘</span><span class="tl">Lessons</span></button>
     <button id="tab-talk" class="tab"><span class="ti">🗣</span><span class="tl">Talk</span></button>
+    <button id="tab-stories" class="tab"><span class="ti">📖</span><span class="tl">Stories</span></button>
     <button id="tab-exam" class="tab"><span class="ti">🎓</span><span class="tl">Level</span></button>
   </nav>
 
@@ -476,7 +502,7 @@
         </div>
         <pre id="diag-out" class="tag" style="display:none;white-space:pre-wrap;font-family:ui-monospace,Menlo,monospace;font-size:11px;line-height:1.5;overflow-x:auto"></pre>
         <div class="tag">Use a fine-grained token scoped to just this one repo, with <b>Contents: Read and write</b>. It's stored only in this browser and is never written into progress.json.</div>
-        <div class="tag" style="margin-top:14px">App version: <b>2026-12-03.2</b> · 🔥 Immersion is now all exercises: no reading screen per word. Each group of words gets matching, filling the gap and building sentences from word tiles (a spare tile or two is the wrong form), then the final round mixes them all. Miss one and you get the tip for that mistake, with everything else about the word folded under “More about …”. · <br>Before that (2026-12-03.1): · new 🔥 <b>Immersion</b> for the words that keep slipping: Home shows your toughest words (the ones the drill keeps losing) and a 15–20 minute session drills just those — a deep dive on each word (what it's built from, its forms, the grammar it brings, phrases, five sentences), a practice round per group, then a final round that ends only when every word comes up right three times running in different formats. It doesn't change your drill schedule; a word leaves the list after three drill reviews in a row without a slip. · <br>Before that (2026-11-20.11): · Talk has a “Your current words” conversation of its own, with the words it will use shown right on the Talk page — tap one to hear it. · <br>Before that (2026-11-20.10): · Talk brings in the words you're learning right now: each conversation picks about 10 words you've met in the drill but don't know yet, the partner builds its questions around them so you get to say them, and they sit at the top of the screen — 👂 once you've heard one, ✓ once you've said it. The end of the conversation shows which ones you said. · <br>Before that (2026-11-20.9): · Talk: a correction always has a Skip button — while it listens too — and skipping works from any point. A partner reply with nothing to say is now asked again instead of leaving an empty bubble with no question. · <br>Before that (2026-11-20.8): · Talk: choose how hard the partner talks — Simple (A1), A2 or B1, set per conversation (default Simple). Each level has a word limit the app enforces: a reply that runs long is cut to its reaction and its question before it is spoken. It now uses ты unless the role-play calls for вы, and never breaks character. · <br>Before that (2026-11-20.7): · Talk hears you better: it now considers every guess the listener makes about what you said, the partner sees those guesses too, and when you say a correction back only the corrected words are graded strictly — a stray or misheard word elsewhere no longer fails you. · <br>Before that (2026-11-20.6): · Talk: when you get something wrong, you now say the corrected sentence back before the conversation moves on — it plays the right version, listens, and only continues once you've said it (or after three tries, if the mic keeps mishearing you). · <br>Before that (2026-11-20.5): · Talk now counts for your daily streak — your first answer in a conversation counts the day, just like a drill answer. · <br>Before that (2026-11-20.4): · Talk: stopping to think no longer sends your answer. It keeps listening through pauses and sends after 5 seconds of quiet (change it in Talk settings: 3, 5, 8 seconds, or only when you tap Done). · <br>Before that (2026-11-20.3): · Talk: the partner no longer thinks privately before answering — it was running out of room and sending back nothing; replies also start sooner. The microphone is opened once when a conversation starts and kept until it ends, so the phone stops asking for it before every answer. If the partner sends back an empty reply it now asks again by itself, and if that fails too it says so with a Try again button, instead of leaving an empty bubble and getting stuck. · <br>Before that (2026-11-20.1): · new 🗣 <b>Talk</b> tab: spoken conversations with an AI partner — it speaks Russian to you, listens to your answer, and gently fixes one thing at a time. A conversation for every grammar lesson (Instrumental first), everyday situations (café, market, introductions…) and free talk. Help (easier question, word bank, first words, a full answer) fades as you need it less, and the corrections become sentences to keep. Needs your own Anthropic key, kept on this phone only. · <br>Before that (2026-11-05.1): · on the iPhone the listening card no longer shows the word by itself when you take a while to answer — it now only does that when the sound actually reports an error. · <br>Before that (2026-11-04.1): · the “Listen — what does it mean?” card has a 👁 Show word button next to Play again: it shows the Russian so you can answer by reading. It isn't a miss, but it doesn't count as hearing the word, so that word comes back as a listening card. If the sound fails to play the word is shown for you, and on a phone tapping Play again reminds you to check the silent switch. · <br>Before that (2026-10-28.1): · when clearing your reviews frees up the day’s new words, the drill now offers them (“Learn today’s 5 new words →”) instead of saying “Done for today”, and Home points to them before the next lesson. · <br>Before that (2026-10-27.1): · the letter-tile and typing exercises are gone from the daily drill — once a word is past matching it gets “hear it, pick the meaning” or look-alike multiple choice, however well you know it. (Typing is still there if you pick “Type it only” in Settings.) · <br>Before that (2026-10-26.2): · the daily drill now changes format as you learn each word (Answer mode “Mixed”, the new default): new words are shown first and then matched (one Russian word has no partner, so the last pair is never free); shaky words alternate between hearing the word and picking its meaning, and multiple choice where the wrong answers look like the right one; middling words are spelled from letter tiles; strong words are typed — Latin letters are fine (koshka). A missed word comes back later the same day in an easier format. “Multiple choice only” and “Type it only” are still here. · <br>Before that (2026-10-23.1): · each idea in a lesson now shows only the common questions that belong to it (some have none); the full list is on the summary page before the test. Prefixes are now three short lessons — “How Much of It” (по-, за-, до-) split off from “One Root, Many Verbs.” · <br>Before that (2026-10-22.1): · the drill card no longer shows the word's gender, aspect or partner verb before you answer — it's shown, spelled out, once you've picked; and a word's partner (or a word with the same meaning) is never offered as a wrong choice. “Prefixes That Change Meaning” is rebuilt like the Instrumental: just the everyday direction prefixes (arrive, leave, in, out, across, up to), five sentences to keep and a test that explains every answer; the rest is two short follow-on lessons, “Prefixes: One Root, Many Verbs” (sign, rewrite, describe, and the every-day form) and “Prefixes: How Much of It” (по-, за-, до-). · <br>Before that (2026-10-06.1): · the Instrumental lesson is rebuilt: just the two everyday uses (with someone → с, using something → no с) and the common endings, one idea at a time; the rest (jobs, above/under/behind, the verbs that take it, “with me”) is a second lesson. Each comes with five sentences to keep (with audio), a Common questions section, and a test that explains every answer. New 📝 My sentences page on the Lessons tab, ↻ Refresh on any passed lesson, and lesson sentences now come back in grammar review. · <br>Before that (2026-10-05.1): · “I know this” on a review word now counts as finishing that review, so the home card’s “Review N due today” clears instead of handing you the next word forever; the home card’s number and the words the review serves now come from one list, so they always match. · <br>Before that (2026-09-22.1): · the Talk tab (conversation prompt for a Claude chat) has been removed. · progress now reaches the GitHub backup as soon as it is made — on the first answer of a new day, a few seconds after any answer, and the moment the app is closed or backgrounded — instead of only when a session reaches its finish screen. The home screen says when this device last backed up, and says so in orange if it never has, if sync is not set up here, or if pushes are failing. A blank state can no longer overwrite a populated save, and a save that cannot be read is copied aside instead of being written over. · <br>Previously: · the study streak is rebuilt from evidence (day log + card review stamps) on every load, so one uncredited day no longer resets it; date math no longer drifts across daylight saving; and if this device’s save comes back empty, the GitHub backup is pulled in automatically before anything overwrites it. <b>🩺 Streak check</b> above shows exactly what the streak is being computed from.</div>
+        <div class="tag" style="margin-top:14px">App version: <b>2026-12-04.1</b> · new 📖 <b>Stories</b> tab: a short story in English with Russian woven in, written for you round the words you're learning. Tap any Russian word to hear it and see what it means; each paragraph has its English one tap away. Then three questions on what happened and two lines to say in Russian (mic or typing). How much of the story is Russian moves by itself: need little help and get the questions right, and the next story has more; struggle and it eases off. Uses the same AI key as Talk, and finishing a story counts for your streak. · <br>Before that (2026-12-03.2): · 🔥 Immersion is now all exercises: no reading screen per word. Each group of words gets matching, filling the gap and building sentences from word tiles (a spare tile or two is the wrong form), then the final round mixes them all. Miss one and you get the tip for that mistake, with everything else about the word folded under “More about …”. · <br>Before that (2026-12-03.1): · new 🔥 <b>Immersion</b> for the words that keep slipping: Home shows your toughest words (the ones the drill keeps losing) and a 15–20 minute session drills just those — a deep dive on each word (what it's built from, its forms, the grammar it brings, phrases, five sentences), a practice round per group, then a final round that ends only when every word comes up right three times running in different formats. It doesn't change your drill schedule; a word leaves the list after three drill reviews in a row without a slip. · <br>Before that (2026-11-20.11): · Talk has a “Your current words” conversation of its own, with the words it will use shown right on the Talk page — tap one to hear it. · <br>Before that (2026-11-20.10): · Talk brings in the words you're learning right now: each conversation picks about 10 words you've met in the drill but don't know yet, the partner builds its questions around them so you get to say them, and they sit at the top of the screen — 👂 once you've heard one, ✓ once you've said it. The end of the conversation shows which ones you said. · <br>Before that (2026-11-20.9): · Talk: a correction always has a Skip button — while it listens too — and skipping works from any point. A partner reply with nothing to say is now asked again instead of leaving an empty bubble with no question. · <br>Before that (2026-11-20.8): · Talk: choose how hard the partner talks — Simple (A1), A2 or B1, set per conversation (default Simple). Each level has a word limit the app enforces: a reply that runs long is cut to its reaction and its question before it is spoken. It now uses ты unless the role-play calls for вы, and never breaks character. · <br>Before that (2026-11-20.7): · Talk hears you better: it now considers every guess the listener makes about what you said, the partner sees those guesses too, and when you say a correction back only the corrected words are graded strictly — a stray or misheard word elsewhere no longer fails you. · <br>Before that (2026-11-20.6): · Talk: when you get something wrong, you now say the corrected sentence back before the conversation moves on — it plays the right version, listens, and only continues once you've said it (or after three tries, if the mic keeps mishearing you). · <br>Before that (2026-11-20.5): · Talk now counts for your daily streak — your first answer in a conversation counts the day, just like a drill answer. · <br>Before that (2026-11-20.4): · Talk: stopping to think no longer sends your answer. It keeps listening through pauses and sends after 5 seconds of quiet (change it in Talk settings: 3, 5, 8 seconds, or only when you tap Done). · <br>Before that (2026-11-20.3): · Talk: the partner no longer thinks privately before answering — it was running out of room and sending back nothing; replies also start sooner. The microphone is opened once when a conversation starts and kept until it ends, so the phone stops asking for it before every answer. If the partner sends back an empty reply it now asks again by itself, and if that fails too it says so with a Try again button, instead of leaving an empty bubble and getting stuck. · <br>Before that (2026-11-20.1): · new 🗣 <b>Talk</b> tab: spoken conversations with an AI partner — it speaks Russian to you, listens to your answer, and gently fixes one thing at a time. A conversation for every grammar lesson (Instrumental first), everyday situations (café, market, introductions…) and free talk. Help (easier question, word bank, first words, a full answer) fades as you need it less, and the corrections become sentences to keep. Needs your own Anthropic key, kept on this phone only. · <br>Before that (2026-11-05.1): · on the iPhone the listening card no longer shows the word by itself when you take a while to answer — it now only does that when the sound actually reports an error. · <br>Before that (2026-11-04.1): · the “Listen — what does it mean?” card has a 👁 Show word button next to Play again: it shows the Russian so you can answer by reading. It isn't a miss, but it doesn't count as hearing the word, so that word comes back as a listening card. If the sound fails to play the word is shown for you, and on a phone tapping Play again reminds you to check the silent switch. · <br>Before that (2026-10-28.1): · when clearing your reviews frees up the day’s new words, the drill now offers them (“Learn today’s 5 new words →”) instead of saying “Done for today”, and Home points to them before the next lesson. · <br>Before that (2026-10-27.1): · the letter-tile and typing exercises are gone from the daily drill — once a word is past matching it gets “hear it, pick the meaning” or look-alike multiple choice, however well you know it. (Typing is still there if you pick “Type it only” in Settings.) · <br>Before that (2026-10-26.2): · the daily drill now changes format as you learn each word (Answer mode “Mixed”, the new default): new words are shown first and then matched (one Russian word has no partner, so the last pair is never free); shaky words alternate between hearing the word and picking its meaning, and multiple choice where the wrong answers look like the right one; middling words are spelled from letter tiles; strong words are typed — Latin letters are fine (koshka). A missed word comes back later the same day in an easier format. “Multiple choice only” and “Type it only” are still here. · <br>Before that (2026-10-23.1): · each idea in a lesson now shows only the common questions that belong to it (some have none); the full list is on the summary page before the test. Prefixes are now three short lessons — “How Much of It” (по-, за-, до-) split off from “One Root, Many Verbs.” · <br>Before that (2026-10-22.1): · the drill card no longer shows the word's gender, aspect or partner verb before you answer — it's shown, spelled out, once you've picked; and a word's partner (or a word with the same meaning) is never offered as a wrong choice. “Prefixes That Change Meaning” is rebuilt like the Instrumental: just the everyday direction prefixes (arrive, leave, in, out, across, up to), five sentences to keep and a test that explains every answer; the rest is two short follow-on lessons, “Prefixes: One Root, Many Verbs” (sign, rewrite, describe, and the every-day form) and “Prefixes: How Much of It” (по-, за-, до-). · <br>Before that (2026-10-06.1): · the Instrumental lesson is rebuilt: just the two everyday uses (with someone → с, using something → no с) and the common endings, one idea at a time; the rest (jobs, above/under/behind, the verbs that take it, “with me”) is a second lesson. Each comes with five sentences to keep (with audio), a Common questions section, and a test that explains every answer. New 📝 My sentences page on the Lessons tab, ↻ Refresh on any passed lesson, and lesson sentences now come back in grammar review. · <br>Before that (2026-10-05.1): · “I know this” on a review word now counts as finishing that review, so the home card’s “Review N due today” clears instead of handing you the next word forever; the home card’s number and the words the review serves now come from one list, so they always match. · <br>Before that (2026-09-22.1): · the Talk tab (conversation prompt for a Claude chat) has been removed. · progress now reaches the GitHub backup as soon as it is made — on the first answer of a new day, a few seconds after any answer, and the moment the app is closed or backgrounded — instead of only when a session reaches its finish screen. The home screen says when this device last backed up, and says so in orange if it never has, if sync is not set up here, or if pushes are failing. A blank state can no longer overwrite a populated save, and a save that cannot be read is copied aside instead of being written over. · <br>Previously: · the study streak is rebuilt from evidence (day log + card review stamps) on every load, so one uncredited day no longer resets it; date math no longer drifts across daylight saving; and if this device’s save comes back empty, the GitHub backup is pulled in automatically before anything overwrites it. <b>🩺 Streak check</b> above shows exactly what the streak is being computed from.</div>
       </div>
     </div>
   </div>
@@ -490,6 +516,10 @@
   <div id="view-talk" class="hide">
     <div id="talk-list"></div>
     <div id="talk-runner" class="card hide"></div>
+  </div>
+
+  <div id="view-stories" class="hide">
+    <div id="sto-root"></div>
   </div>
 
   <div id="view-exam" class="hide">
@@ -2621,7 +2651,7 @@ function today(){const d=new Date();return d.getFullYear()+"-"+String(d.getMonth
 /* INVARIANT: any new field added here MUST also be added to mergeStates() in the same
    change. Merge is the only safety layer now (the wipe/stale guards are gone) — mergeStates
    rebuilds state from blank(), so a field it doesn't handle is silently reset on every sync. */
-function blank(){return {cards:{},streak:0,lastCompleted:null,dailyLog:{},duoLevel:null,direction:"en-ru",answerMode:"choice",drillMode:"ladder",voiceName:null,lessons:{},exams:{},gcards:{},activeThemes:A1_THEME_KEYS.slice(),lastPopQuiz:null,talk:{},immersion:{},migv:MIG_VERSION};}
+function blank(){return {cards:{},streak:0,lastCompleted:null,dailyLog:{},duoLevel:null,direction:"en-ru",answerMode:"choice",drillMode:"ladder",voiceName:null,lessons:{},exams:{},gcards:{},activeThemes:A1_THEME_KEYS.slice(),lastPopQuiz:null,talk:{},immersion:{},stories:{mix:1,n:0,last:null},migv:MIG_VERSION};}
 function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
 /* One-time upgrades applied to an existing save. Keyed by migv so each runs once and
    never touches cards / lessons / streak — only the specific fields it names. */
@@ -6040,7 +6070,8 @@ function renderHome(){
 function showView(v){
   if(v!=="talk" && typeof talkPause==="function"){ talkPause(); talkMicRelease(); }
   if(v!=="immerse") IMM=null;   // leaving abandons a session in progress; nothing of it was saved
-  ["home","drill","lessons","talk","exam","immerse"].forEach(x=>{
+  if(v!=="stories" && typeof stoStopRec==="function") stoStopRec();
+  ["home","drill","lessons","talk","stories","exam","immerse"].forEach(x=>{
     $("view-"+x).classList.toggle("hide", x!==v);
     const tb=$("tab-"+x); if(tb) tb.classList.toggle("active", x===v);   // immerse has no tab
   });
@@ -6049,6 +6080,7 @@ function showView(v){
   if(v==="lessons") renderLessons();
   if(v==="exam") renderExams();
   if(v==="talk") renderTalk();
+  if(v==="stories") renderStories();
   if(v==="drill"){ renderDeckPicker(); renderGrammarCard(); if(!$("done").classList.contains("hide")) renderDone(); updateBanner(); }
 }
 $("tab-home").onclick=()=>showView("home");
@@ -6056,6 +6088,7 @@ $("tab-drill").onclick=()=>showView("drill");
 $("tab-lessons").onclick=()=>showView("lessons");
 $("tab-exam").onclick=()=>showView("exam");
 $("tab-talk").onclick=()=>showView("talk");
+$("tab-stories").onclick=()=>showView("stories");
 /* ---------------- 🗣 Talk: spoken conversation practice (2026-11-20) ----------------
    A Praktika-style speaking partner. The phone talks (browser speech, the same Russian voice
    the drill uses), listens (browser speech recognition in Russian), and Claude plays the
@@ -6333,18 +6366,18 @@ function talkErrText(status, body){
    thinking only adds wait to a spoken turn. If a model ever refuses the switch, the request is
    repeated without it — with a bigger allowance so thinking can't crowd out the reply again. */
 let TALK_NO_THINK_OK=true;
-function talkBody(messages, system){
-  const b={model:TALKCFG.model,max_tokens:1500,system,messages,stream:true};
+function talkBody(messages, system, maxTokens){
+  const b={model:TALKCFG.model,max_tokens:maxTokens||1500,system,messages,stream:true};
   if(TALK_NO_THINK_OK) b.thinking={type:"disabled"};
-  else b.max_tokens=4000;
+  else b.max_tokens=Math.max(4000,(maxTokens||0)+2500);
   return JSON.stringify(b);
 }
-async function talkStream(messages, system, signal, onText, info){
+async function talkStream(messages, system, signal, onText, info, maxTokens){
   info=info||{}; info.kinds=[]; info.stop=null;
-  let r=await fetch(TALK_URL,{method:"POST",headers:talkHeaders(),signal,cache:"no-store",body:talkBody(messages,system)});
+  let r=await fetch(TALK_URL,{method:"POST",headers:talkHeaders(),signal,cache:"no-store",body:talkBody(messages,system,maxTokens)});
   if(r.status===400 && TALK_NO_THINK_OK){
     let b=""; try{ b=await r.clone().text(); }catch(e){}
-    if(/thinking/i.test(b)){ TALK_NO_THINK_OK=false; r=await fetch(TALK_URL,{method:"POST",headers:talkHeaders(),signal,cache:"no-store",body:talkBody(messages,system)}); }
+    if(/thinking/i.test(b)){ TALK_NO_THINK_OK=false; r=await fetch(TALK_URL,{method:"POST",headers:talkHeaders(),signal,cache:"no-store",body:talkBody(messages,system,maxTokens)}); }
   }
   if(!r.ok){ let b=""; try{ b=await r.text(); }catch(e){} throw new Error(talkErrText(r.status,b)); }
   let full="";
@@ -7855,6 +7888,432 @@ function streakDiag(){
   L.push(healStreak===undefined? "healStreak MISSING (old build)" : "healStreak present");
   return L.join("\n");
 }
+/* ---------------- 📖 Stories: mixed English–Russian reading (2026-12-04) ----------------
+   Danny saw a "Runglish" post (an English story with Russian woven in) and asked for it as a
+   section of its own. Claude — the same key and model as Talk — writes a short story built round
+   his own words: the words he is learning right now must appear in Russian, words he knows well
+   lean Russian, anything he hasn't met stays English. How much of the story is Russian is a dial
+   (STO_MIX, seven steps from "Mostly English" to "All Russian") that moves by itself after each
+   new story (stoNextMix): few taps and every question right → one step more Russian; lots of
+   taps, most of the English opened, or most questions missed → one step less.
+   Tap a Russian word: it is spoken and its meaning shown (the story's own gloss first, then the
+   deck). Each paragraph has its English one tap away. After reading: three questions on what
+   happened, then two "say it in Russian" lines taken from the Russian he just read (mic, or
+   typed with Latin letters).
+   Saved state: S.stories = {mix, n, last}, merged by stoMerge() inside mergeStates(). The story
+   texts stay on this device (localStorage STOKEY, last STO_KEEP) so the backup doesn't grow.
+   Nothing here touches the drill's schedule; finishing the reading counts the day for the streak. */
+const STOKEY="rt_stories_v1";
+const STO_KEEP=15;
+const STO_WORDS_N=8;
+const STO_MIX=[
+  {label:"Mostly English", pct:15, how:"About 15% Russian: single Russian words only (mostly nouns, a few verbs and adjectives) dropped into English sentences."},
+  {label:"A sprinkle", pct:25, how:"About 25% Russian: single words and short two- or three-word phrases (в па́рке, мой друг, о́чень хорошо́)."},
+  {label:"A third", pct:35, how:"About a third Russian: short phrases, and now and then a whole short clause in Russian."},
+  {label:"Half and half", pct:50, how:"About half Russian: sentences switch language in the middle and whole clauses are Russian, the way a bilingual person tells a story."},
+  {label:"Mostly Russian", pct:65, how:"About two thirds Russian: most clauses in Russian; English only for harder ideas and for words he hasn't met."},
+  {label:"Nearly all Russian", pct:80, how:"About 80% Russian: English only for words he hasn't met and the odd hard phrase."},
+  {label:"All Russian", pct:100, how:"All Russian — no English in the story at all. Keep the sentences short and simple."}
+];
+const STO_THEMES=[
+  {id:"surprise",icon:"🎲",label:"Surprise me",hint:"any everyday scene"},
+  {id:"home",icon:"🏠",label:"At home",hint:"an ordinary day at home"},
+  {id:"town",icon:"🚶",label:"Out in town",hint:"errands, a park, a shop, the street"},
+  {id:"food",icon:"🍲",label:"Food",hint:"cooking, a café, a meal with someone"},
+  {id:"work",icon:"💼",label:"Work",hint:"a day at work, a colleague, a small problem to solve"},
+  {id:"family",icon:"👪",label:"Family",hint:"family, a visit, the kids, a dog"},
+  {id:"trip",icon:"🚆",label:"A trip",hint:"a train, a trip, a dacha, a weekend away"},
+  {id:"funny",icon:"😄",label:"Something funny",hint:"a small everyday mishap with a twist at the end"}
+];
+function stoRec(){ if(!S.stories||typeof S.stories!=="object") S.stories={mix:1,n:0,last:null}; return S.stories; }
+function stoClampMix(m){ m=Math.round(+m); return isFinite(m)?Math.max(0,Math.min(STO_MIX.length-1,m)):1; }
+/* One step at a time. tapShare: share of the story's different Russian words he tapped;
+   right/total: the questions; enShare: share of paragraphs whose English he opened. */
+function stoNextMix(mix, tapShare, right, total, enShare){
+  mix=stoClampMix(mix); enShare=+enShare||0;
+  if(total>0 && right/total<0.5) return stoClampMix(mix-1);
+  if(tapShare>0.3 || enShare>0.5) return stoClampMix(mix-1);
+  if(tapShare<=0.1 && enShare===0 && (!total || right===total)) return stoClampMix(mix+1);
+  return mix;
+}
+/* Self-contained on purpose: mergeStates() runs it on every sync, tests included. */
+function stoMerge(x,y){
+  const d={mix:1,n:0,last:null};
+  x=Object.assign({},d,x||{}); y=Object.assign({},d,y||{});
+  const lx=String(x.last||""), ly=String(y.last||""), newer=(ly>lx)?y:x;
+  let mix=Math.round(+newer.mix); if(!isFinite(mix)||mix<0) mix=1;
+  return {mix:mix, n:Math.max(+x.n||0,+y.n||0), last:(lx>ly?lx:ly)||null};
+}
+function stoKey(w){ return String(w||"").normalize("NFD").replace(/[̀́]/g,"").normalize("NFC").toLowerCase().replace(/ё/g,"е"); }
+/* Split mixed text into runs: Cyrillic words (stress marks and hyphens kept) and everything else. */
+function stoTokens(text){
+  text=String(text||""); const out=[], re=/[А-Яа-яЁё̀́]+(?:-[А-Яа-яЁё̀́]+)*/g; let last=0, m;
+  while((m=re.exec(text))){
+    if(m.index>last) out.push({t:text.slice(last,m.index)});
+    out.push({t:m[0], ru:true, k:stoKey(m[0])}); last=m.index+m[0].length;
+  }
+  if(last<text.length) out.push({t:text.slice(last)});
+  return out;
+}
+function stoRuKeys(st){
+  const s=new Set(); [st.title||""].concat(st.paras||[]).forEach(p=>stoTokens(p).forEach(t=>{ if(t.ru) s.add(t.k); })); return s;
+}
+function stoRuShare(st){
+  let ru=0, all=0; (st.paras||[]).forEach(p=>stoTokens(p).forEach(t=>{
+    if(t.ru){ ru++; all++; } else all+=(t.t.match(/[A-Za-z]+(?:'[A-Za-z]+)?/g)||[]).length; }));
+  return all?ru/all:0;
+}
+/* The reply: labelled lines, like Talk. Anything unlabelled is ignored. */
+function stoParse(raw){
+  const st={title:"",titleEn:"",paras:[],trans:[],gloss:{},qs:[],says:[],ended:false};
+  String(raw||"").split(/\r?\n/).forEach(line=>{
+    if(/^\s*\**\s*END\s*\**\s*:?\s*$/.test(line)){ st.ended=true; return; }
+    const m=line.match(/^\s*\**\s*(TITLE_EN|TITLE|P|TR|GLOSS|Q|SAY)\s*\**\s*:\s*\**\s*(.*)$/);
+    if(!m) return;
+    const k=m[1], v=m[2].trim(); if(!v) return;
+    if(k==="TITLE") st.title=v;
+    else if(k==="TITLE_EN") st.titleEn=v;
+    else if(k==="P") st.paras.push(v);
+    else if(k==="TR"){ while(st.trans.length<st.paras.length-1) st.trans.push(""); st.trans.push(v); }
+    else if(k==="GLOSS"){ const i=v.indexOf("="); if(i>0){ const w=stoKey(v.slice(0,i).trim()), g=v.slice(i+1).trim(); if(w && g && !(w in st.gloss)) st.gloss[w]=g; } }
+    else if(k==="Q"){ const p=v.split("|").map(s=>s.trim()).filter(Boolean); if(p.length>=3) st.qs.push({q:p[0],opts:p.slice(1,5),a:0}); }
+    else if(k==="SAY"){ const p=v.split("|").map(s=>s.trim()); if(p.length>=2 && p[0] && p[1] && /[А-Яа-яЁё]/.test(p[1])) st.says.push({en:p[0],ru:p[1]}); }
+  });
+  return st;
+}
+/* Is a spoken or typed answer close enough? Three quarters of the target's words, each allowed
+   one slip of the ear; not padded with much else. Latin letters are read as Russian. */
+function stoSayOk(target, said){
+  if(hasLatin(said)) said=latToCyr(said);
+  const a=talkWords(said), b=talkWords(talkSpeakable(target));
+  if(!a.length || !b.length) return false;
+  const hit=b.filter(w=>a.some(x=>talkWordOk(x,w))).length;
+  return hit>=Math.ceil(b.length*0.75) && a.length<=b.length+2;
+}
+function stoGlossFor(st, key, word){
+  if(st.gloss && st.gloss[key]) return st.gloss[key];
+  const exact=DECK.find(d=>stoKey(d.ru)===key);
+  if(exact) return exact.en+" (from your word list)";
+  const near=DECK.find(d=>{ const c=S.cards[d.id]; return c&&c.introduced&&talkWords(d.ru).length===1&&talkUsesWord(word,d); });
+  return near ? "a form of "+near.ru+" — "+near.en : "";
+}
+function stoUsesWord(st, w){ return [st.title||""].concat(st.paras||[]).some(p=>stoTokens(p).some(t=>t.ru&&talkUsesWord(t.t,w))); }
+
+/* ---- what the writer is told ---- */
+function stoKnownList(n){
+  return DECK.filter(w=>{ const c=S.cards[w.id]; return c&&c.introduced&&(c.box||0)>=KNOWN_BOX; })
+    .sort((a,b)=>(S.cards[b.id].box||0)-(S.cards[a.id].box||0)).slice(0,n);
+}
+function stoSystem(opts){
+  const mx=STO_MIX[stoClampMix(opts.mix)], th=STO_THEMES.find(t=>t.id===opts.theme)||STO_THEMES[0];
+  const known=stoKnownList(80), words=opts.words||[];
+  const gram=LESSONS.filter(L=>lessonDoneId(L.id)).map(L=>L.title);
+  const lvl=TALK_LEVELS[TALKCFG.level]?TALK_LEVELS[TALKCFG.level].label:"Simple (A1)";
+  const len=opts.long?"about 12 to 16 sentences, in 4 or 5 short paragraphs":"about 7 to 10 sentences, in 3 short paragraphs";
+  return [
+"You write short mixed-language reading stories for one English-speaking adult who is learning Russian. English carries the story and Russian is woven in, so he can follow the Russian from context — the way a bilingual person switches language while telling a story.",
+"",
+"HOW MUCH RUSSIAN: "+mx.how,
+"The Russian must be correct Russian on its own terms even inside an English sentence: right case endings, agreement and verb forms (\"I was sitting в па́рке\", never \"в парк\"). Switch language at natural joints — a noun phrase, a prepositional phrase, a verb phrase, a whole clause — never inside a word.",
+"",
+"THE STORY: "+len+". One small, coherent, real-life scene ("+th.hint+") with a through-line and a little ending. Plausible and grown-up: nothing surreal or silly that couldn't really happen. Natural sentences a real person would say.",
+"",
+"HIS LEVEL: "+lvl+". Keep the Russian parts simple. Grammar he has been taught: "+(gram.length?gram.join("; "):"(no lessons yet — present tense and basic phrases only)")+". The present and past tense are fine. If a Russian chunk would need grammar beyond this, write that bit in English instead.",
+"",
+"WORDS HE IS LEARNING RIGHT NOW — the point of the story: "+(words.length?words.map(w=>w.ru+" = "+w.en).join("; "):"(none — lean on the words he knows)")+". Use every one of these IN RUSSIAN at least once, ideally twice, in whatever form the sentence needs, and work them in naturally.",
+"WORDS HE KNOWS WELL — prefer these in Russian: "+(known.length?known.map(w=>w.ru+" = "+w.en).join("; "):"(none yet)")+".",
+"Other Russian: only the most basic everyday words (я, ты, он, она, это, и, но, в, на, с, мой, о́чень, хорошо́, да, нет…). Anything harder stays in English.",
+"",
+"STRESS: mark the stress on every Russian word of two or more syllables with an acute accent (па́рке), never on ё.",
+"GENDER: when он / она / оно points at a thing, the gloss and translation say \"it\", and the gloss says why (она = it (кни́га is feminine)).",
+"ENGLISH: in glosses and translations pick the meaning that fits this context; avoid words with two meanings.",
+"",
+"REPLY FORMAT — labelled lines only, nothing else, no markdown:",
+"TITLE: the title, mixed like the story",
+"TITLE_EN: the title in English",
+"P: one paragraph of the mixed story (one P line per paragraph)",
+"TR: the full English translation of the paragraph just before it (one TR line after every P line)",
+"GLOSS: one Russian word exactly as it appears = its meaning here, with a short grammar note when useful (па́рке = park (в па́рке, in the park — prepositional)). One GLOSS line for EVERY different Russian word form in the title and the story, small words included. One word per line.",
+"Q: a question in English about what happens | the right answer | a wrong answer | a wrong answer | a wrong answer   (3 Q lines, in English; at least two must need the Russian parts to answer; wrong answers plausible and about as long as the right one)",
+"SAY: a short English phrase | the Russian for it, copied exactly from a Russian chunk in the story, 2 to 6 words   (2 SAY lines; each should hold one of the words he is learning)",
+"END"
+  ].join("\n");
+}
+
+/* ---- this phone's shelf of stories ---- */
+function stoShelf(){ try{ const a=JSON.parse(localStorage.getItem(STOKEY)||"[]"); return Array.isArray(a)?a:[]; }catch(e){ return []; } }
+function stoShelfSave(list){ try{ localStorage.setItem(STOKEY,JSON.stringify(list.slice(0,STO_KEEP))); }catch(e){} }
+function stoShelve(story){ const l=stoShelf().filter(x=>x.id!==story.id); l.unshift(story); stoShelfSave(l); }
+
+/* ---- the screen ---- */
+let STO=null;          // {page:"writing"|"read"|"q"|"say"|"done", story, taps, en, allEn, qs, qi, right, picked, si, res, sayRight, ...}
+let STO_GEN=null;      // {ctrl, raw, error}
+let STO_REC=null;
+const STO_OPTS={theme:"surprise", long:false};
+async function stoWrite(){
+  if(!talkReady() || (STO_GEN && !STO_GEN.error)) return;
+  const rec=stoRec();
+  const theme = STO_OPTS.theme==="surprise" ? STO_THEMES[1+Math.floor(Math.random()*(STO_THEMES.length-1))].id : STO_OPTS.theme;
+  const words=talkCurrentWords(S.cards, DECK, STO_WORDS_N).map(w=>({id:w.id, ru:w.ru, en:w.en, pos:w.pos}));
+  const opts={mix:stoClampMix(rec.mix), theme, long:STO_OPTS.long, words};
+  const gen={ctrl:new AbortController(), raw:"", error:null};
+  STO_GEN=gen; STO={page:"writing"}; renderStories(); window.scrollTo(0,0);
+  try{
+    const full=await talkStream([{role:"user",content:"Write today's story."}], stoSystem(opts), gen.ctrl.signal, t=>{ gen.raw=t; stoWritingTick(); }, {}, 6000);
+    if(STO_GEN!==gen) return;
+    const st=stoParse(full);
+    if(!st.paras.length) throw new Error("The story came back empty or in the wrong shape — try again.");
+    const story=Object.assign(st,{id:"s"+Date.now(), date:today(), theme, mix:opts.mix, words, fresh:true});
+    stoShelve(story);
+    STO_GEN=null;
+    stoOpen(story);
+  }catch(e){
+    if(STO_GEN!==gen) return;
+    if(e && e.name==="AbortError"){ STO_GEN=null; STO=null; renderStories(); return; }
+    gen.error=(e&&e.message)||String(e); STO=null; renderStories();
+  }
+}
+function stoWritingTick(){
+  const el=$("sto-prog"); if(!el || !STO_GEN) return;
+  const raw=STO_GEN.raw, n=(raw.match(/^\s*P\s*:/gm)||[]).length;
+  el.textContent = /^\s*(Q|SAY)\s*:/m.test(raw) ? "Writing the questions…"
+    : /^\s*GLOSS\s*:/m.test(raw) ? "Adding what each Russian word means…"
+    : n ? "Writing paragraph "+n+"…" : "Starting…";
+}
+function stoOpen(story){
+  stoStopRec();
+  const qs=(story.qs||[]).map(q=>{ const order=shuffle(q.opts.map((o,i)=>i)); return {q:q.q, opts:order.map(i=>q.opts[i]), a:order.indexOf(0)}; });
+  STO={page:"read", story, taps:{}, en:{}, allEn:false, qs, qi:0, right:0, picked:null, si:0, res:null, sayRight:0, msg:null, credited:false};
+  renderStories(); window.scrollTo(0,0);
+}
+function stoCredit(){ if(STO && !STO.credited){ STO.credited=true; creditStudyDay(); save(); } }
+function stoAfterReading(){
+  stoCredit();
+  if(STO.qs.length){ STO.page="q"; STO.qi=0; STO.picked=null; }
+  else if((STO.story.says||[]).length){ STO.page="say"; STO.si=0; STO.res=null; }
+  else stoFinish();
+  renderStories(); window.scrollTo(0,0);
+}
+function stoNextSay(){
+  STO.si++; STO.res=null; STO.msg=null;
+  if(STO.si>=(STO.story.says||[]).length) stoFinish();
+  renderStories();
+}
+function stoFinish(){
+  stoStopRec();
+  const st=STO.story, keys=stoRuKeys(st);
+  const tapped=Object.keys(STO.taps).filter(k=>keys.has(k));
+  const share=keys.size?tapped.length/keys.size:0;
+  const enShare=STO.allEn?1:(st.paras.length?Object.keys(STO.en).filter(k=>STO.en[k]).length/st.paras.length:0);
+  STO.result={tapped, share, moved:false};
+  if(st.fresh){
+    const rec=stoRec(), before=stoClampMix(rec.mix);
+    rec.mix=stoNextMix(st.mix, share, STO.right, STO.qs.length, enShare);
+    rec.n=(+rec.n||0)+1; rec.last=new Date().toISOString();
+    save();
+    st.fresh=false; const l=stoShelf(); const s=l.find(x=>x.id===st.id); if(s){ s.fresh=false; stoShelfSave(l); }
+    Object.assign(STO.result,{moved:true, before, after:rec.mix});
+  }
+  STO.page="done";
+}
+function stoStopRec(){ const r=STO_REC; STO_REC=null; if(r){ try{ r.onend=null; r.abort(); }catch(e){} } if(STO) STO.listening=false; }
+function stoListen(){
+  if(!TalkSR || !STO) return;
+  stoStopRec(); try{ speechSynthesis.cancel(); }catch(e){}
+  const rec=new TalkSR(); STO_REC=rec;
+  rec.lang="ru-RU"; rec.interimResults=true; rec.continuous=false; rec.maxAlternatives=5;
+  const L={heard:"", alts:[], fail:null};
+  STO.listening=true; STO.heard=""; STO.msg=null;
+  rec.onresult=e=>{
+    let f=""; const alts=[];
+    for(let i=0;i<e.results.length;i++) f+=e.results[i][0].transcript+" ";
+    if(e.results.length===1) for(let k=0;k<e.results[0].length;k++) alts.push(e.results[0][k].transcript);
+    L.heard=f.trim(); L.alts=alts; if(STO) STO.heard=L.heard;
+    const el=$("sto-heard"); if(el) el.textContent=L.heard;
+  };
+  rec.onerror=e=>{ L.fail=(e&&e.error)||"error"; };
+  rec.onend=()=>{
+    if(STO_REC!==rec) return; STO_REC=null;
+    if(!STO || STO.page!=="say") return;
+    STO.listening=false;
+    if(L.heard) stoCheckSay(L.heard, L.alts);
+    else { STO.msg=(L.fail==="not-allowed"||L.fail==="service-not-allowed")?"The microphone is blocked for this app — type it instead.":"Didn't catch anything — tap 🎤 and try again."; renderStories(); }
+  };
+  try{ rec.start(); }catch(e){ STO_REC=null; STO.listening=false; STO.msg="The microphone couldn't start — type it instead."; }
+  renderStories();
+}
+function stoCheckSay(said, alts){
+  const it=STO.story.says[STO.si];
+  const ok=[said].concat(alts||[]).some(x=>stoSayOk(it.ru, x));
+  if(ok && !(STO.res && STO.res.tries)) STO.sayRight++;
+  STO.res={ok, said, tries:((STO.res&&STO.res.tries)||0)+1};
+  speak(talkSpeakable(it.ru));
+  renderStories();
+}
+function stoTapWord(el){
+  const k=el.dataset.k, word=el.textContent;
+  STO.taps[k]=true;
+  document.querySelectorAll("#sto-root .sw.active").forEach(x=>x.classList.remove("active"));
+  document.querySelectorAll("#sto-root .sw").forEach(x=>{ if(x.dataset.k===k) x.classList.add("seen"); });
+  el.classList.add("active");
+  STO.active={k, word};
+  stoShowGloss();
+  speak(talkSpeakable(word));
+}
+/* The meaning box survives a redraw (opening a paragraph's English redraws the page). */
+function stoShowGloss(){
+  const gl=$("sto-gloss"), a=STO&&STO.active; if(!gl || !a) return;
+  const g=stoGlossFor(STO.story, a.k, a.word);
+  gl.innerHTML='<b class="ru">'+talkEsc(a.word)+'</b> — '+(g?talkEsc(g):'<span class="muted">no meaning came with this one — tap English under the paragraph</span>');
+}
+function stoTextHtml(text, words, tappable){
+  return stoTokens(text).map(tk=>{
+    if(!tk.ru) return '<span class="sto-en">'+talkEsc(tk.t)+'</span>';
+    if(!tappable) return '<b class="ru">'+talkEsc(tk.t)+'</b>';
+    const cur=(words||[]).some(w=>talkUsesWord(tk.t,w));
+    return '<span class="sw ru'+(cur?" cur":"")+(STO.taps[tk.k]?" seen":"")+(STO.active&&STO.active.k===tk.k?" active":"")+'" data-act="w" data-k="'+escAttr(tk.k)+'">'+talkEsc(tk.t)+'</span>';
+  }).join("");
+}
+function stoWordChip(w, off){ return `<span class="sto-word${off?" off":""}" data-act="hear" data-v="${escAttr(w.ru)}"><b class="ru">${talkEsc(w.ru)}</b> ${talkEsc(w.en)}</span>`; }
+function renderStories(){
+  const R=$("sto-root"); if(!R) return;
+  const p=STO&&STO.page;
+  if(p==="writing") return stoRenderWriting(R);
+  if(p==="read") return stoRenderRead(R);
+  if(p==="q") return stoRenderQ(R);
+  if(p==="say") return stoRenderSay(R);
+  if(p==="done") return stoRenderDone(R);
+  stoRenderHome(R);
+}
+function stoRenderHome(R){
+  const rec=stoRec(), mix=stoClampMix(rec.mix), mx=STO_MIX[mix], ready=talkReady();
+  const words=talkCurrentWords(S.cards, DECK, STO_WORDS_N), shelf=stoShelf(), err=STO_GEN&&STO_GEN.error;
+  R.innerHTML=`
+    ${ready?"":`<div class="card" style="border-color:var(--accent);background:linear-gradient(180deg,var(--accent-soft),var(--panel) 60%)">
+      <div class="stage-dots">One-time setup</div>
+      <h2 style="margin:0 0 6px">Stories uses the AI key from Talk</h2>
+      <p class="muted" style="margin-top:0">The stories are written for you by the same AI that Talk uses. Add your key on the Talk tab once and it works here too.</p>
+      <div class="row"><button class="primary" data-act="to-talk">Go to Talk →</button></div></div>`}
+    <div class="card">
+      <div class="stage-dots">📖 New story</div>
+      <h2 style="margin:0 0 4px">A short story in English and Russian</h2>
+      <p class="muted" style="margin:0 0 12px">Written for you, built round the words you're learning. Tap any Russian word to hear it and see what it means. A few questions at the end.</p>
+      <div class="sto-sec">How much Russian</div>
+      <div class="sto-mix">
+        <button data-act="mix" data-v="-1" ${mix<=0?"disabled":""}>− Less</button>
+        <span class="sto-mixl"><b>${mx.label}</b><span class="ts">about ${mx.pct}% Russian · step ${mix+1} of ${STO_MIX.length}</span></span>
+        <button data-act="mix" data-v="1" ${mix>=STO_MIX.length-1?"disabled":""}>More +</button>
+      </div>
+      <div class="tag" style="margin:6px 0 12px">This moves by itself: read a story without needing much help and get the questions right, and the next one has more Russian. Struggle, and it eases off.</div>
+      <div class="sto-sec">About</div>
+      <div class="sto-chips">${STO_THEMES.map(t=>`<button class="sto-chip${STO_OPTS.theme===t.id?" on":""}" data-act="theme" data-v="${t.id}">${t.icon} ${talkEsc(t.label)}</button>`).join("")}</div>
+      <div class="sto-sec">Length</div>
+      <div class="sto-chips"><button class="sto-chip${STO_OPTS.long?"":" on"}" data-act="len" data-v="0">Short</button><button class="sto-chip${STO_OPTS.long?" on":""}" data-act="len" data-v="1">Longer</button></div>
+      ${words.length?`<div class="sto-sec">Your words it will use</div><div class="sto-chips">${words.map(w=>stoWordChip(w)).join("")}</div>`
+        :`<div class="tag" style="margin-top:10px">Once you've met some words in the drill, stories are built round them.</div>`}
+      ${err?`<div class="feedback wrong" style="display:block;margin-top:12px">${talkEsc(err)}</div>`:""}
+      <div class="row" style="margin-top:14px"><button class="primary" data-act="write" ${ready?"":"disabled"}>${err?"Try again":"Write my story"} →</button></div>
+    </div>
+    ${shelf.length?`<div class="card"><div class="stage-dots">Read again</div>
+      ${shelf.map(s=>`<div class="talk-item" data-act="open" data-v="${escAttr(s.id)}"><span class="ti2">${(STO_THEMES.find(t=>t.id===s.theme)||STO_THEMES[0]).icon}</span>
+        <span class="tt"><b>${talkEsc(s.titleEn||stripStress(s.title)||"Story")}</b><span class="ts">${talkEsc(s.date||"")} · ${talkEsc(STO_MIX[stoClampMix(s.mix)].label)}${s.fresh?" · not finished yet":""}</span></span><span class="muted">›</span></div>`).join("")}
+      <div class="tag" style="margin-top:8px">Your last ${STO_KEEP} stories, kept on this phone.</div></div>`:""}`;
+}
+function stoRenderWriting(R){
+  R.innerHTML=`<div class="card"><div class="stage-dots">📖 Writing your story</div>
+    <h2 id="sto-prog" style="margin:0 0 6px">Starting…</h2>
+    <p class="muted" style="margin-top:0">Usually takes under a minute.</p>
+    <div class="row"><button class="ghost" data-act="cancel">Cancel</button></div></div>`;
+  stoWritingTick();
+}
+function stoRenderRead(R){
+  const st=STO.story, words=st.words||[];
+  R.innerHTML=`<div class="card">
+    <div class="stage-dots">📖 ${talkEsc(STO_MIX[stoClampMix(st.mix)].label)}${st.fresh?"":" · reading again"}</div>
+    <h2 class="sto-title">${stoTextHtml(st.title||"",words,true)}</h2>
+    ${st.titleEn?`<div class="muted" style="margin-top:-4px">${talkEsc(st.titleEn)}</div>`:""}
+    ${words.length?`<div class="sto-chips" style="margin:12px 0 4px">${words.map(w=>stoWordChip(w, !stoUsesWord(st,w))).join("")}</div>`:""}
+    <div class="sto-body">${st.paras.map((p,i)=>{ const open=STO.allEn||STO.en[i];
+      return `<p class="sto-p">${stoTextHtml(p,words,true)}</p>${st.trans[i]?`<button class="sto-enbtn" data-act="en" data-v="${i}">${open?"Hide English":"English"}</button>${open?`<div class="sto-tr">${talkEsc(st.trans[i])}</div>`:""}`:""}`; }).join("")}</div>
+    <div id="sto-gloss" class="sto-gloss">Tap a Russian word — you'll hear it and see what it means.</div>
+    <div class="row" style="margin-top:12px"><button class="primary" data-act="read-done">Done reading →</button><button class="ghost" data-act="back">‹ Stories</button></div>
+  </div>`;
+  stoShowGloss();
+}
+function stoRenderQ(R){
+  const q=STO.qs[STO.qi], pk=STO.picked, st=STO.story;
+  R.innerHTML=`<div class="card">
+    <div class="stage-dots">📖 What happened? · ${STO.qi+1} of ${STO.qs.length}</div>
+    <h2 style="margin:0 0 12px">${talkEsc(q.q)}</h2>
+    <div>${q.opts.map((o,i)=>`<button class="lopt${pk==null?"":(i===q.a?" correct":(i===pk?" wrong":""))}" data-act="pick" data-v="${i}" ${pk==null?"":"disabled"}>${talkEsc(o)}</button>`).join("")}</div>
+    ${pk!=null?`<div class="row"><button class="primary" data-act="next-q">Next →</button></div>`:""}
+    <details class="sto-peek"><summary>Look back at the story</summary>${st.paras.map(p=>`<p class="sto-p">${stoTextHtml(p,null,false)}</p>`).join("")}</details>
+  </div>`;
+}
+function stoRenderSay(R){
+  const it=STO.story.says[STO.si], n=STO.story.says.length, res=STO.res;
+  const tools = STO.listening
+    ? `<div class="sto-heard" id="sto-heard">${talkEsc(STO.heard||"Listening…")}</div><div class="row"><button class="primary" data-act="say-stop">Done</button></div>`
+    : (res&&res.ok) ? "" : `<div class="row">${TalkSR?`<button class="primary" data-act="say-mic">🎤 ${res?"Try again":"Say it"}</button>`:""}<button class="ghost" data-act="say-show">Show me</button></div>
+      <div class="row" style="margin-top:6px"><input id="sto-type" class="talk-field" placeholder="…or type it (Latin letters are fine)" autocomplete="off" autocapitalize="off"><button data-act="say-type">Check</button></div>`;
+  const fb = !res ? "" : res.ok
+    ? `<div class="feedback correct" style="display:block"><div class="verdict">✓ That's it</div><b class="ru">${talkEsc(it.ru)}</b> <button class="ghost" data-act="hear" data-v="${escAttr(it.ru)}">🔊</button></div>`
+    : `<div class="feedback wrong" style="display:block"><div class="verdict">${res.shown?"Here it is":"Not quite"}</div>${res.said?`You said: <span class="ru">${talkEsc(res.said)}</span><br>`:""}It's: <b class="ru">${talkEsc(it.ru)}</b> <button class="ghost" data-act="hear" data-v="${escAttr(it.ru)}">🔊</button></div>`;
+  R.innerHTML=`<div class="card">
+    <div class="stage-dots">🗣 Say it in Russian · ${STO.si+1} of ${n}</div>
+    <p class="muted" style="margin:0 0 4px">It was in the story. How do you say:</p>
+    <h2 style="margin:0 0 12px">${talkEsc(it.en)}</h2>
+    ${fb}${tools}
+    ${STO.msg?`<div class="tag" style="margin-top:8px">${talkEsc(STO.msg)}</div>`:""}
+    ${res?`<div class="row" style="margin-top:12px"><button class="${res.ok||res.shown?"primary":""}" data-act="say-next">Next →</button></div>`:""}
+  </div>`;
+  const inp=$("sto-type"); if(inp) inp.onkeydown=e=>{ if(e.key==="Enter"){ e.preventDefault(); stoTyped(); } };
+}
+function stoTyped(){ const inp=$("sto-type"); const v=inp&&inp.value.trim(); if(!v) return; stoCheckSay(v, []); }
+function stoRenderDone(R){
+  const st=STO.story, r=STO.result||{}, nq=STO.qs.length, ns=(st.says||[]).length;
+  const looked=(r.tapped||[]).slice(0,14).map(k=>{ const g=stoGlossFor(st,k,k); return `<div class="sto-look"><b class="ru">${talkEsc(k)}</b> — ${talkEsc(g||"")}</div>`; }).join("");
+  let dial="Reading a story again doesn't move the Russian dial.";
+  if(r.moved){ const a=STO_MIX[r.after].label;
+    dial = r.after>r.before ? `Next story: <b>more Russian</b> — ${talkEsc(a)}.` : r.after<r.before ? `Next story: <b>a bit less Russian</b> — ${talkEsc(a)}.` : `Next story: the same amount of Russian — ${talkEsc(a)}.`; }
+  R.innerHTML=`<div class="card">
+    <div class="stage-dots">📖 Story finished</div>
+    <h2 style="margin:0 0 10px">${talkEsc(st.titleEn||stripStress(st.title))}</h2>
+    ${nq?`<div>What happened: <b>${STO.right} of ${nq}</b> right</div>`:""}
+    ${ns?`<div>Said in Russian: <b>${STO.sayRight} of ${ns}</b></div>`:""}
+    <div style="margin-top:8px">${dial}</div>
+    ${looked?`<div class="sto-sec" style="margin-top:14px">Words you looked up</div>${looked}`:`<div class="tag" style="margin-top:10px">You didn't need to look anything up.</div>`}
+    <div class="row" style="margin-top:14px"><button class="primary" data-act="write" ${talkReady()?"":"disabled"}>Another story →</button><button data-act="reread">Read it again</button><button class="ghost" data-act="back">‹ Stories</button></div>
+  </div>`;
+}
+function stoClick(e){
+  const b=e.target.closest("[data-act]"); if(!b || b.disabled) return;
+  const a=b.dataset.act, v=b.dataset.v;
+  if(a==="w") return stoTapWord(b);
+  if(a==="hear") return speak(talkSpeakable(v));
+  if(a==="to-talk") return showView("talk");
+  if(a==="mix"){ const r=stoRec(); r.mix=stoClampMix(stoClampMix(r.mix)+(+v)); save(); return renderStories(); }
+  if(a==="theme"){ STO_OPTS.theme=v; return renderStories(); }
+  if(a==="len"){ STO_OPTS.long=(v==="1"); return renderStories(); }
+  if(a==="write"){ if(STO_GEN&&STO_GEN.error) STO_GEN=null; return stoWrite(); }
+  if(a==="cancel"){ if(STO_GEN&&STO_GEN.ctrl) STO_GEN.ctrl.abort(); return; }
+  if(a==="open"){ const s=stoShelf().find(x=>x.id===v); if(s) stoOpen(s); return; }
+  if(a==="back"){ stoStopRec(); STO=null; renderStories(); window.scrollTo(0,0); return; }
+  if(a==="reread"){ const s=STO.story; s.fresh=false; return stoOpen(s); }
+  if(a==="en"){ STO.en[v]=!STO.en[v]; const y=window.scrollY; renderStories(); window.scrollTo(0,y); return; }
+  if(a==="read-done") return stoAfterReading();
+  if(a==="pick"){ if(STO.picked!=null) return; STO.picked=+v; if(+v===STO.qs[STO.qi].a) STO.right++; return renderStories(); }
+  if(a==="next-q"){ STO.qi++; STO.picked=null;
+    if(STO.qi>=STO.qs.length){ if((STO.story.says||[]).length){ STO.page="say"; STO.si=0; STO.res=null; } else stoFinish(); }
+    renderStories(); window.scrollTo(0,0); return; }
+  if(a==="say-mic") return stoListen();
+  if(a==="say-stop"){ if(STO_REC){ try{ STO_REC.stop(); }catch(err){} } return; }
+  if(a==="say-type") return stoTyped();
+  if(a==="say-show"){ const it=STO.story.says[STO.si]; STO.res={ok:false, shown:true, said:"", tries:((STO.res&&STO.res.tries)||0)+1}; speak(talkSpeakable(it.ru)); return renderStories(); }
+  if(a==="say-next") return stoNextSay();
+}
+$("sto-root").addEventListener("click", stoClick);
+
 function mergeStates(sa,sb){
   const a=Object.assign(blank(),sa||{}), b=Object.assign(blank(),sb||{});
   const newer = newestActivity(b)>newestActivity(a) ? b : a;   // source for per-user preferences
@@ -7912,6 +8371,8 @@ function mergeStates(sa,sb){
   // immersion baselines: per word — see immMergeWord()
   const ia=a.immersion||{}, ib=b.immersion||{};
   Object.keys(ia).concat(Object.keys(ib).filter(k=>!(k in ia))).sort().forEach(id=>{ m.immersion[id]=immMergeWord(ia[id],ib[id]); });
+  // stories: the Russian dial and a count — see stoMerge()
+  m.stories=stoMerge(a.stories,b.stories);
   // preferences travel with the device used most recently
   ["duoLevel","direction","answerMode","drillMode","voiceName","lastPopQuiz"].forEach(k=>{ m[k]=newer[k]; });
   m.activeThemes=(newer.activeThemes||A1_THEME_KEYS).slice();

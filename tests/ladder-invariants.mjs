@@ -202,7 +202,7 @@ ok(/drillMode:"ladder"/.test(extractFn("blank")), "a brand-new save starts on th
 const msb = { A1_THEME_KEYS: ["core"], MIG_VERSION: Number(/\bMIG_VERSION\s*=\s*(\d+)/.exec(src)[1]), console };
 vm.createContext(msb);
 vm.runInContext(["today", "daysAdd", "blank", "hasStudy", "newestActivity", "betterCard", "laterDate",
-  "studyDays", "lastStudyDay", "streakEndingAt", "healStreak", "mergeStates"].map(extractFn).join("\n"), msb);
+  "studyDays", "lastStudyDay", "streakEndingAt", "healStreak", "stoMerge", "mergeStates"].map(extractFn).join("\n"), msb);
 msb.today = () => "2026-10-26";
 const mrun = c => vm.runInContext(c, msb);
 const local = { cards: {}, dailyLog: { "2026-10-20": { newDone: 1, reviewDone: 3 } }, lastCompleted: "2026-10-20", answerMode: "choice", migv: 5 };

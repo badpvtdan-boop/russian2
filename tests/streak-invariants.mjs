@@ -34,7 +34,7 @@ const FNS = [
   "blank", "mergeStates", "creditStudyDay", "logDay", "logGrammarDay",
   "studyDays", "lastStudyDay", "streakEndingAt", "healStreak", "stateLooksEmpty",
   "card", "gcard", "resolve", "gradeGrammarCard",
-  "loadOn", "projectedLoad", "balancedDue", "logTalkDay", "talkMergeTopic", "talkDedupe", "talkKeepKey",
+  "loadOn", "projectedLoad", "balancedDue", "logTalkDay", "talkMergeTopic", "talkDedupe", "talkKeepKey", "stoMerge",
 ];
 
 // Sandbox globals the extracted functions reference.

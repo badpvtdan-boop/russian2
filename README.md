@@ -120,6 +120,25 @@ this repo — not from a local clone.** Two things follow, and both have already
   no new lapse. Cramming feels like knowing; the drill afterwards is the honest test.
   The first answer of a session counts toward the streak (`creditStudyDay()`), like Talk.
 
+- **📖 Stories** (2026-12-04) — mixed English–Russian reading, "Runglish" style: Claude (Talk's key
+  and model, through `talkStream()`, asked for up to 6000 tokens) writes a short real-life story
+  round his own words. The words he is learning now (`talkCurrentWords()`, 8) must appear in
+  Russian; his strongest words lean Russian; anything he hasn't met stays English; Russian
+  chunks keep to grammar from lessons he has passed. How much is Russian is a seven-step dial
+  (`STO_MIX`, "Mostly English" → "All Russian") that moves one step per new story by rule
+  (`stoNextMix()`): taps on ≤10% of the story's Russian words, no English opened and every
+  question right → one step more; taps on >30%, English opened on more than half the
+  paragraphs, or under half the questions right → one step less. The reply is labelled lines
+  (`TITLE/TITLE_EN/P/TR/GLOSS/Q/SAY/END`, parsed by `stoParse()`). Every Russian word is
+  tappable (`stoTokens()` — stress kept on screen, dropped for the lookup): it is spoken, and its
+  meaning comes from the story's own gloss, else the deck. After reading: three questions on
+  what happened, then two "say it in Russian" lines from the Russian he just read — spoken, or
+  typed with Latin letters (`stoSayOk()`). Finishing the reading counts the day for the streak.
+  **Saved state is just the dial**: `S.stories = {mix, n, last}`, merged by `stoMerge()`. The
+  stories themselves stay on the device (`rt_stories_v1`, last 15) for rereading, so the backup
+  doesn't grow; rereading never moves the dial. The drill's schedule is never touched — the
+  test suite checks that statically.
+
 ## Data & sync
 
 - **`progress.json`** holds all learning state (words, scheduling, streak, lesson scores).
@@ -175,14 +194,16 @@ use the app. So:
     node tests/ladder-invariants.mjs
     node tests/talk-invariants.mjs
     node tests/immersion-invariants.mjs
+    node tests/stories-invariants.mjs
 
-All seven read the real code out of `russian-trainer.html` and run it in a Node vm, so they
+All eight read the real code out of `russian-trainer.html` and run it in a Node vm, so they
 exercise what ships rather than a copy that can drift. Run the first two after touching the
 SRS engine, the daily caps, or `mergeStates`; the third after touching lesson content or the
 lesson runner; the fourth after touching `save`/`load`, `saveGuard`, the sync scheduler, or
 anything that decides when progress leaves the device; the fifth after touching the drill's
 exercise formats, Latin-typing grading, or look-alike wrong answers; the sixth after touching
-the Talk tab's reply format, speech streaming, fading help or its saved record.
+the Talk tab's reply format, speech streaming, fading help or its saved record; the last after touching
+Stories.
 
 ## Authoring lesson & story content
 
@@ -194,7 +215,7 @@ than smoothed over — он/она/оно pointing at an *object* is translated 
 
 ## Files
 
-- `russian-trainer.html` — the entire app (self-contained: HTML, CSS, JS, deck, lessons, Talk).
+- `russian-trainer.html` — the entire app (self-contained: HTML, CSS, JS, deck, lessons, Talk, Stories).
 - `progress.json` — user progress, written by the app (do not edit by hand).
 - `BACKLOG.md` — roadmap: remaining cases, grammar topics, and features.
 - `russian-trainer-spec.md` — original design spec.
