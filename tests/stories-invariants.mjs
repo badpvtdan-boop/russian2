@@ -42,7 +42,7 @@ function extractConst(name, open, close) {
 
 const FNS = ["norm", "lev", "stripStress", "talkWords", "talkWordOk", "talkSpeakable", "talkStem", "talkTokenHas", "talkUsesWord",
   "latToCyr", "hasLatin",
-  "stoClampMix", "stoNextMix", "stoMerge", "stoKey", "stoTokens", "stoRuKeys", "stoRuShare", "stoParse", "stoSayOk", "stoUsesWord"];
+  "stoClampMix", "stoNextMix", "stoMerge", "stoKey", "stoTokens", "stoRuKeys", "stoRuShare", "stoStripAsides", "stoParse", "stoSayOk", "stoUsesWord"];
 const code = [
   extractConst("LAT_MULTI", "[", "]"),
   extractConst("LAT_ONE", "{", "}"),
@@ -142,6 +142,21 @@ END`;
   check("parse: a missing translation leaves a gap, not a shift", lateTr.trans.length === 2 && lateTr.trans[0] === "" && lateTr.trans[1] === "two in English");
   check("parse: empty reply → nothing", sb.stoParse("").paras.length === 0);
 }
+
+/* ---- no giving the Russian away ---- */
+{
+  const f = sb.stoStripAsides;
+  check("asides: translit + 'in Russian' goes", f("We are going to get мороженое (morozhenoe - ice cream in Russian).") === "We are going to get мороженое.");
+  check("asides: English meaning after a Russian word goes", f("I ate мой бутерброд (my sandwich) quickly.") === "I ate мой бутерброд quickly.");
+  check("asides: mixed brackets go", f("She bought хлеб (хлеб = bread) today.") === "She bought хлеб today.");
+  check("asides: stress-marked word counts as Russian", f("He saw a бе́лка (squirrel)!") === "He saw a бе́лка!");
+  check("asides: an English aside after English stays", f("We met Anna (my cousin) в па́рке.") === "We met Anna (my cousin) в па́рке.");
+  check("asides: a Russian aside stays", f("Он сказа́л (ти́хо), что всё хорошо́.") === "Он сказа́л (ти́хо), что всё хорошо́.");
+  check("asides: text without brackets is untouched", f("I was sitting в па́рке.") === "I was sitting в па́рке.");
+  const st = sb.stoParse("TITLE: Моро́женое (ice cream)\nP: We want моро́женое (ice cream in Russian) now.");
+  check("asides: stripped from the story and the title as it is read", st.paras[0] === "We want моро́женое now." && st.title === "Моро́женое");
+}
+check("asides: the writer is told never to explain the Russian", /NEVER explain or translate the Russian inside the story/.test(extractFn("stoSystem")));
 
 /* ---- say it in Russian ---- */
 check("say: exact", sb.stoSayOk("в па́рке", "в парке"));
