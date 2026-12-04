@@ -2984,12 +2984,12 @@
       "listenOwed": true
     },
     "699": {
-      "box": 5,
-      "due": "2026-12-01",
+      "box": 6,
+      "due": "2027-02-20",
       "lapses": 1,
-      "reps": 9,
+      "reps": 10,
       "introduced": true,
-      "lastReviewed": "2026-10-24"
+      "lastReviewed": "2026-12-04"
     },
     "700": {
       "box": 4,
@@ -6844,7 +6844,7 @@
     },
     "2026-12-04": {
       "newDone": 0,
-      "reviewDone": 12,
+      "reviewDone": 13,
       "studied": true
     }
   },
