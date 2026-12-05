@@ -2613,11 +2613,11 @@
     },
     "653": {
       "box": 8,
-      "due": "2027-10-25",
+      "due": "2027-12-05",
       "lapses": 0,
-      "reps": 3,
+      "reps": 4,
       "introduced": true,
-      "lastReviewed": "2026-10-23"
+      "lastReviewed": "2026-12-05"
     },
     "654": {
       "box": 6,
@@ -4096,12 +4096,12 @@
       "listenOwed": true
     },
     "835": {
-      "box": 1,
-      "due": "2026-12-04",
-      "lapses": 10,
-      "reps": 18,
+      "box": 0,
+      "due": "2026-12-05",
+      "lapses": 11,
+      "reps": 19,
       "introduced": true,
-      "lastReviewed": "2026-12-03"
+      "lastReviewed": "2026-12-05"
     },
     "836": {
       "box": 2,
@@ -5244,12 +5244,12 @@
       "listenOwed": true
     },
     "975": {
-      "box": 4,
-      "due": "2026-12-13",
+      "box": 5,
+      "due": "2027-01-09",
       "lapses": 0,
-      "reps": 4,
+      "reps": 5,
       "introduced": true,
-      "lastReviewed": "2026-11-26"
+      "lastReviewed": "2026-12-05"
     },
     "976": {
       "box": 5,
@@ -7876,11 +7876,11 @@
     },
     "noun-gender#9": {
       "box": 0,
-      "due": "2026-09-12",
-      "lapses": 2,
-      "reps": 3,
+      "due": "2026-12-05",
+      "lapses": 3,
+      "reps": 4,
       "introduced": true,
-      "lastReviewed": "2026-09-12"
+      "lastReviewed": "2026-12-05"
     },
     "past-future#0": {
       "box": 2,
