@@ -7463,12 +7463,12 @@
       "lastReviewed": "2026-11-05"
     },
     "instrumental#5": {
-      "box": 1,
-      "due": "2026-11-17",
+      "box": 2,
+      "due": "2026-12-08",
       "lapses": 0,
-      "reps": 1,
+      "reps": 2,
       "introduced": true,
-      "lastReviewed": "2026-11-16"
+      "lastReviewed": "2026-12-05"
     },
     "instrumental#6": {
       "box": 0,
