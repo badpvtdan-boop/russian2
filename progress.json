@@ -3022,12 +3022,12 @@
       "lastReviewed": "2026-11-05"
     },
     "704": {
-      "box": 2,
-      "due": "2026-12-03",
+      "box": 3,
+      "due": "2026-12-14",
       "lapses": 3,
-      "reps": 10,
+      "reps": 11,
       "introduced": true,
-      "lastReviewed": "2026-11-29"
+      "lastReviewed": "2026-12-06"
     },
     "705": {
       "box": 6,
@@ -5661,12 +5661,12 @@
       "lastReviewed": "2026-10-28"
     },
     "1065": {
-      "box": 1,
-      "due": "2026-12-03",
-      "lapses": 6,
-      "reps": 20,
+      "box": 0,
+      "due": "2026-12-06",
+      "lapses": 7,
+      "reps": 21,
       "introduced": true,
-      "lastReviewed": "2026-12-02",
+      "lastReviewed": "2026-12-06",
       "listenOwed": true
     },
     "1066": {
@@ -5686,13 +5686,12 @@
       "lastReviewed": "2026-09-19"
     },
     "1068": {
-      "box": 1,
-      "due": "2026-12-03",
+      "box": 2,
+      "due": "2026-12-10",
       "lapses": 8,
-      "reps": 23,
+      "reps": 24,
       "introduced": true,
-      "lastReviewed": "2026-12-02",
-      "listenOwed": true
+      "lastReviewed": "2026-12-06"
     },
     "1069": {
       "box": 2,
@@ -6002,12 +6001,12 @@
       "listenOwed": true
     },
     "1107": {
-      "box": 1,
-      "due": "2026-12-03",
-      "lapses": 4,
-      "reps": 14,
+      "box": 0,
+      "due": "2026-12-06",
+      "lapses": 5,
+      "reps": 15,
       "introduced": true,
-      "lastReviewed": "2026-12-02",
+      "lastReviewed": "2026-12-06",
       "listenOwed": true
     },
     "1108": {
@@ -6027,13 +6026,12 @@
       "lastReviewed": "2026-10-15"
     },
     "1110": {
-      "box": 1,
-      "due": "2026-12-03",
+      "box": 2,
+      "due": "2026-12-09",
       "lapses": 5,
-      "reps": 17,
+      "reps": 18,
       "introduced": true,
-      "lastReviewed": "2026-12-02",
-      "listenOwed": true
+      "lastReviewed": "2026-12-06"
     },
     "1111": {
       "box": 6,
@@ -6848,7 +6846,7 @@
     },
     "2026-12-06": {
       "newDone": 0,
-      "reviewDone": 7,
+      "reviewDone": 10,
       "studied": true
     }
   },
