@@ -3852,12 +3852,12 @@
       "listenOwed": true
     },
     "805": {
-      "box": 2,
-      "due": "2026-12-05",
+      "box": 3,
+      "due": "2026-12-13",
       "lapses": 1,
-      "reps": 8,
+      "reps": 9,
       "introduced": true,
-      "lastReviewed": "2026-12-03"
+      "lastReviewed": "2026-12-06"
     },
     "806": {
       "box": 5,
@@ -5640,12 +5640,12 @@
       "lastReviewed": "2026-10-21"
     },
     "1062": {
-      "box": 7,
-      "due": "2027-04-19",
+      "box": 8,
+      "due": "2027-12-06",
       "lapses": 0,
-      "reps": 7,
+      "reps": 8,
       "introduced": true,
-      "lastReviewed": "2026-11-10"
+      "lastReviewed": "2026-12-06"
     },
     "1063": {
       "box": 6,
@@ -7398,12 +7398,12 @@
       "lastReviewed": "2026-11-21"
     },
     "genitive#6": {
-      "box": 2,
-      "due": "2026-08-31",
+      "box": 3,
+      "due": "2026-12-13",
       "lapses": 0,
-      "reps": 2,
+      "reps": 3,
       "introduced": true,
-      "lastReviewed": "2026-08-28"
+      "lastReviewed": "2026-12-06"
     },
     "genitive#7": {
       "box": 1,
@@ -7865,12 +7865,12 @@
       "introduced": true
     },
     "noun-gender#7": {
-      "box": 2,
-      "due": "2026-10-20",
-      "lapses": 0,
-      "reps": 2,
+      "box": 1,
+      "due": "2026-12-06",
+      "lapses": 1,
+      "reps": 3,
       "introduced": true,
-      "lastReviewed": "2026-10-17"
+      "lastReviewed": "2026-12-06"
     },
     "noun-gender#8": {
       "box": 1,
