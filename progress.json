@@ -3393,12 +3393,12 @@
       "lastReviewed": "2026-11-30"
     },
     "749": {
-      "box": 2,
-      "due": "2026-12-08",
+      "box": 3,
+      "due": "2026-12-13",
       "lapses": 4,
-      "reps": 14,
+      "reps": 15,
       "introduced": true,
-      "lastReviewed": "2026-12-04"
+      "lastReviewed": "2026-12-06"
     },
     "750": {
       "box": 5,
@@ -7936,12 +7936,12 @@
       "lastReviewed": "2026-10-05"
     },
     "past-future#4": {
-      "box": 0,
-      "due": "2026-11-02",
+      "box": 1,
+      "due": "2026-12-07",
       "lapses": 1,
-      "reps": 2,
+      "reps": 3,
       "introduced": true,
-      "lastReviewed": "2026-11-02"
+      "lastReviewed": "2026-12-06"
     },
     "past-future#5": {
       "box": 0,
