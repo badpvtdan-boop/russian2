@@ -153,12 +153,12 @@
       "lastReviewed": "2026-11-02"
     },
     "20": {
-      "box": 3,
-      "due": "2026-12-13",
+      "box": 4,
+      "due": "2026-12-23",
       "lapses": 5,
-      "reps": 24,
+      "reps": 25,
       "introduced": true,
-      "lastReviewed": "2026-12-06"
+      "lastReviewed": "2026-12-07"
     },
     "21": {
       "box": 8,
@@ -7589,10 +7589,11 @@
     },
     "meaning-prefixes#s0": {
       "box": 0,
-      "due": "2026-10-23",
-      "lapses": 0,
-      "reps": 0,
-      "introduced": true
+      "due": "2026-12-07",
+      "lapses": 1,
+      "reps": 1,
+      "introduced": true,
+      "lastReviewed": "2026-12-07"
     },
     "meaning-prefixes#s1": {
       "box": 0,
