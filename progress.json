@@ -1779,11 +1779,11 @@
     },
     "550": {
       "box": 8,
-      "due": "2027-11-23",
+      "due": "2027-12-08",
       "lapses": 0,
-      "reps": 7,
+      "reps": 8,
       "introduced": true,
-      "lastReviewed": "2026-11-23"
+      "lastReviewed": "2026-12-08"
     },
     "551": {
       "box": 8,
@@ -7564,11 +7564,11 @@
     },
     "meaning-prefixes#4": {
       "box": 0,
-      "due": "2026-11-29",
-      "lapses": 1,
-      "reps": 1,
+      "due": "2026-12-08",
+      "lapses": 2,
+      "reps": 2,
       "introduced": true,
-      "lastReviewed": "2026-11-29"
+      "lastReviewed": "2026-12-08"
     },
     "meaning-prefixes#5": {
       "box": 0,
@@ -7698,12 +7698,12 @@
       "introduced": true
     },
     "meaning-prefixes-amount#s3": {
-      "box": 0,
-      "due": "2026-11-10",
+      "box": 1,
+      "due": "2026-12-09",
       "lapses": 2,
-      "reps": 2,
+      "reps": 3,
       "introduced": true,
-      "lastReviewed": "2026-11-10"
+      "lastReviewed": "2026-12-08"
     },
     "meaning-prefixes-amount#s4": {
       "box": 0,
@@ -7895,12 +7895,12 @@
       "lastReviewed": "2026-12-07"
     },
     "past-future#1": {
-      "box": 5,
-      "due": "2026-12-27",
+      "box": 6,
+      "due": "2027-02-21",
       "lapses": 1,
-      "reps": 7,
+      "reps": 8,
       "introduced": true,
-      "lastReviewed": "2026-11-22"
+      "lastReviewed": "2026-12-08"
     },
     "past-future#10": {
       "box": 0,
