@@ -418,11 +418,11 @@
     },
     "53": {
       "box": 8,
-      "due": "2027-09-22",
+      "due": "2027-12-10",
       "lapses": 0,
-      "reps": 5,
+      "reps": 6,
       "introduced": true,
-      "lastReviewed": "2026-09-24"
+      "lastReviewed": "2026-12-10"
     },
     "54": {
       "box": 8,
@@ -4119,12 +4119,12 @@
       "lastReviewed": "2026-12-03"
     },
     "839": {
-      "box": 3,
-      "due": "2026-12-07",
+      "box": 4,
+      "due": "2026-12-26",
       "lapses": 2,
-      "reps": 8,
+      "reps": 9,
       "introduced": true,
-      "lastReviewed": "2026-11-29"
+      "lastReviewed": "2026-12-10"
     },
     "840": {
       "box": 4,
@@ -7699,12 +7699,12 @@
       "introduced": true
     },
     "meaning-prefixes-amount#s3": {
-      "box": 1,
-      "due": "2026-12-09",
-      "lapses": 2,
-      "reps": 3,
+      "box": 0,
+      "due": "2026-12-10",
+      "lapses": 3,
+      "reps": 4,
       "introduced": true,
-      "lastReviewed": "2026-12-08"
+      "lastReviewed": "2026-12-10"
     },
     "meaning-prefixes-amount#s4": {
       "box": 0,
