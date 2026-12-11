@@ -250,11 +250,11 @@
     },
     "32": {
       "box": 8,
-      "due": "2027-10-13",
+      "due": "2027-12-11",
       "lapses": 0,
-      "reps": 6,
+      "reps": 7,
       "introduced": true,
-      "lastReviewed": "2026-10-13"
+      "lastReviewed": "2026-12-11"
     },
     "33": {
       "box": 8,
@@ -794,12 +794,12 @@
       "lastReviewed": "2026-09-20"
     },
     "100": {
-      "box": 7,
-      "due": "2027-03-01",
+      "box": 8,
+      "due": "2027-12-11",
       "lapses": 0,
-      "reps": 7,
+      "reps": 8,
       "introduced": true,
-      "lastReviewed": "2026-09-20"
+      "lastReviewed": "2026-12-11"
     },
     "101": {
       "box": 8,
@@ -1461,11 +1461,11 @@
     },
     "510": {
       "box": 8,
-      "due": "2027-11-22",
+      "due": "2027-12-11",
       "lapses": 0,
-      "reps": 4,
+      "reps": 5,
       "introduced": true,
-      "lastReviewed": "2026-11-22"
+      "lastReviewed": "2026-12-11"
     },
     "511": {
       "box": 8,
@@ -1533,11 +1533,11 @@
     },
     "519": {
       "box": 8,
-      "due": "2027-11-29",
+      "due": "2027-12-11",
       "lapses": 0,
-      "reps": 7,
+      "reps": 8,
       "introduced": true,
-      "lastReviewed": "2026-11-29"
+      "lastReviewed": "2026-12-11"
     },
     "520": {
       "box": 7,
@@ -6165,8 +6165,8 @@
       "lastReviewed": "2026-10-02"
     }
   },
-  "streak": 28,
-  "lastCompleted": "2026-12-10",
+  "streak": 29,
+  "lastCompleted": "2026-12-11",
   "dailyLog": {
     "2026-07-15": {
       "newDone": 99,
@@ -6875,6 +6875,11 @@
     "2026-12-10": {
       "newDone": 0,
       "reviewDone": 40,
+      "studied": true
+    },
+    "2026-12-11": {
+      "newDone": 0,
+      "reviewDone": 0,
       "studied": true
     }
   },
@@ -8137,12 +8142,12 @@
       "lastReviewed": "2026-12-02"
     },
     "present-conj#2": {
-      "box": 6,
-      "due": "2026-12-10",
+      "box": 7,
+      "due": "2027-05-20",
       "lapses": 0,
-      "reps": 6,
+      "reps": 7,
       "introduced": true,
-      "lastReviewed": "2026-09-26"
+      "lastReviewed": "2026-12-11"
     },
     "present-conj#3": {
       "box": 5,
@@ -8220,7 +8225,7 @@
     "shop",
     "hobby"
   ],
-  "lastPopQuiz": "2026-12-10",
+  "lastPopQuiz": "2026-12-11",
   "talk": {
     "L-instrumental": {
       "n": 2,
