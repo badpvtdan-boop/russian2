@@ -3711,12 +3711,12 @@
       "lastReviewed": "2026-12-11"
     },
     "788": {
-      "box": 2,
-      "due": "2026-12-10",
-      "lapses": 10,
-      "reps": 21,
+      "box": 0,
+      "due": "2026-12-12",
+      "lapses": 11,
+      "reps": 22,
       "introduced": true,
-      "lastReviewed": "2026-12-06"
+      "lastReviewed": "2026-12-12"
     },
     "789": {
       "box": 2,
