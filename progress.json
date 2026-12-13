@@ -5410,12 +5410,12 @@
       "lastReviewed": "2026-12-09"
     },
     "1029": {
-      "box": 3,
-      "due": "2026-12-20",
+      "box": 4,
+      "due": "2026-12-29",
       "lapses": 5,
-      "reps": 19,
+      "reps": 20,
       "introduced": true,
-      "lastReviewed": "2026-12-12"
+      "lastReviewed": "2026-12-13"
     },
     "1030": {
       "box": 2,
@@ -7686,10 +7686,11 @@
     },
     "meaning-prefixes#s3": {
       "box": 0,
-      "due": "2026-10-23",
-      "lapses": 0,
-      "reps": 0,
-      "introduced": true
+      "due": "2026-12-13",
+      "lapses": 1,
+      "reps": 1,
+      "introduced": true,
+      "lastReviewed": "2026-12-13"
     },
     "meaning-prefixes#s4": {
       "box": 2,
