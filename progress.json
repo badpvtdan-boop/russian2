@@ -5059,12 +5059,12 @@
       "lastReviewed": "2026-11-06"
     },
     "953": {
-      "box": 4,
-      "due": "2026-12-11",
+      "box": 5,
+      "due": "2027-01-19",
       "lapses": 0,
-      "reps": 4,
+      "reps": 5,
       "introduced": true,
-      "lastReviewed": "2026-11-25"
+      "lastReviewed": "2026-12-13"
     },
     "954": {
       "box": 5,
@@ -6918,7 +6918,7 @@
     },
     "2026-12-13": {
       "newDone": 0,
-      "reviewDone": 0,
+      "reviewDone": 1,
       "studied": true
     }
   },
