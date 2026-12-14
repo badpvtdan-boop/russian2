@@ -53,6 +53,7 @@ this repo — not from a local clone.** Two things follow, and both have already
   pick is scored) and make at least half the test whole-sentence choices, so the test checks the
   decision rather than spotting the one option with the right-looking ending. Any passed lesson
   has **↻ Refresh**: its summary, sentences and a quick unscored quiz from its review pool.
+  **Drilled parts (2026-12-14).** A step may carry `drill` instead of `practice`: it then runs as a Part — spot (pick the sentence) → choose (fill the gap) → build (word tiles plus a wrong-form spare) → say (mic or typed, never blocks) → a 4-question check, 3 to pass, a retry drawn fresh from a pool of 6+. Misses in spot/choose/build come back before the stage ends. Finished parts are saved in `S.lessons[id].parts` (merged as a max), so a lesson can be done a part a day; after the last part a mixed review (2 per part) runs before sentences → recap → the unchanged test. First used by "Instrumental: Jobs, Places & With Me". Checks: `tests/drill-invariants.mjs`; `lesson-invariants` checks every drill item and that none repeats a test question.
   The Instrumental is the first lesson in this shape (2026-10-06), modelled on a Gemini lesson that
   worked: majority rules only, one idea at a time, five sentences to keep. "Prefixes That Change
   Meaning" followed on 2026-10-22, split into three: the core lesson (the everyday direction
@@ -196,6 +197,7 @@ use the app. So:
     node tests/immersion-invariants.mjs
     node tests/stories-invariants.mjs
     node tests/popquiz-invariants.mjs
+    node tests/drill-invariants.mjs
 
 All eight read the real code out of `russian-trainer.html` and run it in a Node vm, so they
 exercise what ships rather than a copy that can drift. Run the first two after touching the

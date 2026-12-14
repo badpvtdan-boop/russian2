@@ -65,6 +65,37 @@ function checkQ(where, q, needWhy) {
   if (needWhy) ok(typeof q.why === "string" && q.why.length > 0, where + ": practice item explains itself");
 }
 
+/* Drilled parts (2026-12-14): spot / choose / check are multiple choice with a why; build is
+   word tiles whose spare tiles are really wrong; say has Russian and English; the check pool is
+   big enough that a failed check can draw fresh questions; and nothing repeats a test question,
+   so the graded test stays a real check. Returns how many practice items the part carries. */
+const stripStress = t => String(t).replace(/\u0301/g, "").toLowerCase();
+const toks = ru => String(ru || "").split(/\s+/).map(t => t.replace(/^[«"(—–-]+|[.,!?;:…»")—–]+$/g, "")).filter(t => t && /\p{L}/u.test(t));
+function checkDrill(sw, d, L) {
+  let n = 0;
+  const testQs = new Set((L.test || []).map(q => q.q)), testAns = new Set((L.test || []).map(q => q.opts[q.a]));
+  for (const k of ["spot", "choose", "check"]) {
+    ok(Array.isArray(d[k]) && d[k].length > 0, sw + ": drill has a " + k + " stage");
+    (d[k] || []).forEach((q, j) => {
+      checkQ(sw + " " + k + " q" + (j + 1), q, true);
+      ok(!testQs.has(q.q) && !testAns.has(q.opts[q.a]), sw + " " + k + " q" + (j + 1) + ": not a graded-test question");
+    });
+    n += (d[k] || []).length;
+  }
+  ok((d.check || []).length >= 6, sw + ": check pool has room for a fresh retry (≥ 6, drawn 4 at a time)");
+  ok(Array.isArray(d.build) && d.build.length > 0, sw + ": drill has a build stage");
+  (d.build || []).forEach((b, j) => {
+    const w = sw + " build " + (j + 1);
+    const ans = new Set(toks(b.ru).map(stripStress));
+    ok(toks(b.ru).length >= 2 && !!b.en && !!b.why, w + ": has a sentence, English and a why");
+    ok(Array.isArray(b.spare) && b.spare.length > 0 && b.spare.every(t => !ans.has(stripStress(t))), w + ": spare tiles are not words of the answer");
+    ok(!testAns.has(b.ru), w + ": not a graded-test answer");
+  });
+  n += (d.build || []).length;
+  ok(Array.isArray(d.say) && d.say.length > 0 && d.say.every(x => x.ru && x.en), sw + ": drill has things to say, with English");
+  return n;
+}
+
 const ids = new Set();
 for (const L of LESSONS) {
   const w = "lesson " + L.id;
@@ -88,10 +119,11 @@ for (const L of LESSONS) {
       const sw = w + " step " + (i + 1);
       ok(typeof s.title === "string" && s.title.length > 0, sw + ": has a title");
       ok(typeof s.html === "string" && s.html.trim().length > 30, sw + ": teaches something");
-      ok(Array.isArray(s.practice) && s.practice.length > 0,
+      ok((Array.isArray(s.practice) && s.practice.length > 0) || !!s.drill,
          sw + ": practises the idea it just taught");
       (s.practice || []).forEach((q, j) => checkQ(sw + " q" + (j + 1), q, true));
       practiceCount += (s.practice || []).length;
+      if (s.drill) practiceCount += checkDrill(sw, s.drill, L);
     });
     /* The reason this shape exists: more checkpoints than the single test. */
     ok(practiceCount >= L.test.length,
