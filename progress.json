@@ -7107,8 +7107,8 @@
       "best": 1
     },
     "numbers": {
-      "done": false,
-      "best": 0.5,
+      "done": true,
+      "best": 1,
       "parts": 4
     },
     "numbers-more": {
@@ -8085,6 +8085,97 @@
       "reps": 4,
       "introduced": true,
       "lastReviewed": "2026-12-05"
+    },
+    "numbers#0": {
+      "box": 0,
+      "due": "2026-12-14",
+      "lapses": 0,
+      "reps": 0,
+      "introduced": true
+    },
+    "numbers#1": {
+      "box": 0,
+      "due": "2026-12-14",
+      "lapses": 0,
+      "reps": 0,
+      "introduced": true
+    },
+    "numbers#2": {
+      "box": 0,
+      "due": "2026-12-14",
+      "lapses": 0,
+      "reps": 0,
+      "introduced": true
+    },
+    "numbers#3": {
+      "box": 0,
+      "due": "2026-12-14",
+      "lapses": 0,
+      "reps": 0,
+      "introduced": true
+    },
+    "numbers#4": {
+      "box": 0,
+      "due": "2026-12-14",
+      "lapses": 0,
+      "reps": 0,
+      "introduced": true
+    },
+    "numbers#5": {
+      "box": 0,
+      "due": "2026-12-14",
+      "lapses": 0,
+      "reps": 0,
+      "introduced": true
+    },
+    "numbers#6": {
+      "box": 0,
+      "due": "2026-12-14",
+      "lapses": 0,
+      "reps": 0,
+      "introduced": true
+    },
+    "numbers#7": {
+      "box": 0,
+      "due": "2026-12-14",
+      "lapses": 0,
+      "reps": 0,
+      "introduced": true
+    },
+    "numbers#s0": {
+      "box": 0,
+      "due": "2026-12-14",
+      "lapses": 0,
+      "reps": 0,
+      "introduced": true
+    },
+    "numbers#s1": {
+      "box": 0,
+      "due": "2026-12-14",
+      "lapses": 0,
+      "reps": 0,
+      "introduced": true
+    },
+    "numbers#s2": {
+      "box": 0,
+      "due": "2026-12-14",
+      "lapses": 0,
+      "reps": 0,
+      "introduced": true
+    },
+    "numbers#s3": {
+      "box": 0,
+      "due": "2026-12-14",
+      "lapses": 0,
+      "reps": 0,
+      "introduced": true
+    },
+    "numbers#s4": {
+      "box": 0,
+      "due": "2026-12-14",
+      "lapses": 0,
+      "reps": 0,
+      "introduced": true
     },
     "past-future#0": {
       "box": 3,
