@@ -7083,7 +7083,8 @@
     },
     "instrumental-more": {
       "done": false,
-      "best": 0
+      "best": 0,
+      "parts": 1
     },
     "meaning-prefixes": {
       "done": true,
