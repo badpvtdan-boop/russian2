@@ -2174,12 +2174,12 @@
       "lastReviewed": "2026-11-15"
     },
     "599": {
-      "box": 2,
-      "due": "2026-12-13",
+      "box": 3,
+      "due": "2026-12-22",
       "lapses": 12,
-      "reps": 35,
+      "reps": 36,
       "introduced": true,
-      "lastReviewed": "2026-12-09"
+      "lastReviewed": "2026-12-14"
     },
     "600": {
       "box": 7,
@@ -6981,7 +6981,7 @@
     },
     "2026-12-14": {
       "newDone": 0,
-      "reviewDone": 6,
+      "reviewDone": 7,
       "studied": true
     }
   },
