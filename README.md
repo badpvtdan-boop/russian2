@@ -195,6 +195,7 @@ use the app. So:
     node tests/talk-invariants.mjs
     node tests/immersion-invariants.mjs
     node tests/stories-invariants.mjs
+    node tests/popquiz-invariants.mjs
 
 All eight read the real code out of `russian-trainer.html` and run it in a Node vm, so they
 exercise what ships rather than a copy that can drift. Run the first two after touching the
