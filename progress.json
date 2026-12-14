@@ -7108,7 +7108,8 @@
     },
     "numbers": {
       "done": false,
-      "best": 0.5
+      "best": 0.5,
+      "parts": 1
     },
     "numbers-more": {
       "done": false,
