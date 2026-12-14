@@ -2393,12 +2393,12 @@
       "lastReviewed": "2026-10-30"
     },
     "626": {
-      "box": 6,
-      "due": "2026-12-18",
+      "box": 7,
+      "due": "2027-05-23",
       "lapses": 0,
-      "reps": 6,
+      "reps": 7,
       "introduced": true,
-      "lastReviewed": "2026-10-02"
+      "lastReviewed": "2026-12-14"
     },
     "627": {
       "box": 4,
@@ -8331,7 +8331,9 @@
     "hobby"
   ],
   "lastPopQuiz": "2026-12-14",
-  "pqLog": {},
+  "pqLog": {
+    "2026-12-14": 100
+  },
   "talk": {
     "L-instrumental": {
       "n": 2,
