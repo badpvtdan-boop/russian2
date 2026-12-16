@@ -6314,8 +6314,8 @@
       "lastReviewed": "2026-10-02"
     }
   },
-  "streak": 32,
-  "lastCompleted": "2026-12-14",
+  "streak": 33,
+  "lastCompleted": "2026-12-15",
   "dailyLog": {
     "2026-07-15": {
       "newDone": 99,
@@ -7045,6 +7045,11 @@
       "newDone": 5,
       "reviewDone": 40,
       "studied": true
+    },
+    "2026-12-15": {
+      "newDone": 0,
+      "reviewDone": 0,
+      "studied": true
     }
   },
   "duoLevel": null,
@@ -7426,12 +7431,12 @@
       "lastReviewed": "2026-10-07"
     },
     "aspect-prefixes#9": {
-      "box": 4,
-      "due": "2026-10-27",
+      "box": 5,
+      "due": "2027-01-19",
       "lapses": 0,
-      "reps": 4,
+      "reps": 5,
       "introduced": true,
-      "lastReviewed": "2026-10-11"
+      "lastReviewed": "2026-12-15"
     },
     "case-map#0": {
       "box": 3,
@@ -8485,7 +8490,7 @@
     "shop",
     "hobby"
   ],
-  "lastPopQuiz": "2026-12-14",
+  "lastPopQuiz": "2026-12-15",
   "pqLog": {
     "2026-12-14": 100
   },
