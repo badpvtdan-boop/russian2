@@ -1380,11 +1380,11 @@
     },
     "500": {
       "box": 8,
-      "due": "2027-09-10",
+      "due": "2027-12-16",
       "lapses": 0,
-      "reps": 3,
+      "reps": 4,
       "introduced": true,
-      "lastReviewed": "2026-09-10"
+      "lastReviewed": "2026-12-16"
     },
     "501": {
       "box": 8,
@@ -2425,12 +2425,12 @@
       "lastReviewed": "2026-10-07"
     },
     "630": {
-      "box": 7,
-      "due": "2027-05-19",
-      "lapses": 2,
-      "reps": 9,
+      "box": 6,
+      "due": "2026-12-16",
+      "lapses": 3,
+      "reps": 10,
       "introduced": true,
-      "lastReviewed": "2026-12-09"
+      "lastReviewed": "2026-12-16"
     },
     "631": {
       "box": 7,
@@ -7586,12 +7586,12 @@
       "lastReviewed": "2026-10-23"
     },
     "genitive#1": {
-      "box": 0,
-      "due": "2026-11-06",
+      "box": 1,
+      "due": "2026-12-17",
       "lapses": 5,
-      "reps": 5,
+      "reps": 6,
       "introduced": true,
-      "lastReviewed": "2026-11-06"
+      "lastReviewed": "2026-12-16"
     },
     "genitive#10": {
       "box": 1,
@@ -8208,10 +8208,11 @@
     },
     "numbers#s2": {
       "box": 0,
-      "due": "2026-12-14",
-      "lapses": 0,
-      "reps": 0,
-      "introduced": true
+      "due": "2026-12-16",
+      "lapses": 1,
+      "reps": 1,
+      "introduced": true,
+      "lastReviewed": "2026-12-16"
     },
     "numbers#s3": {
       "box": 0,
