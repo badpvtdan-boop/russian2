@@ -362,11 +362,11 @@
     },
     "46": {
       "box": 8,
-      "due": "2027-11-22",
+      "due": "2027-12-16",
       "lapses": 0,
-      "reps": 5,
+      "reps": 6,
       "introduced": true,
-      "lastReviewed": "2026-11-22"
+      "lastReviewed": "2026-12-16"
     },
     "47": {
       "box": 8,
@@ -6354,8 +6354,8 @@
       "lastReviewed": "2026-10-02"
     }
   },
-  "streak": 33,
-  "lastCompleted": "2026-12-15",
+  "streak": 34,
+  "lastCompleted": "2026-12-16",
   "dailyLog": {
     "2026-07-15": {
       "newDone": 99,
@@ -7089,6 +7089,11 @@
     "2026-12-15": {
       "newDone": 5,
       "reviewDone": 40,
+      "studied": true
+    },
+    "2026-12-16": {
+      "newDone": 0,
+      "reviewDone": 0,
       "studied": true
     }
   },
@@ -8530,7 +8535,7 @@
     "shop",
     "hobby"
   ],
-  "lastPopQuiz": "2026-12-15",
+  "lastPopQuiz": "2026-12-16",
   "pqLog": {
     "2026-12-14": 100,
     "2026-12-15": 75
