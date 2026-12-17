@@ -5434,20 +5434,20 @@
       "lastReviewed": "2026-12-15"
     },
     "999": {
-      "box": 1,
+      "box": 0,
       "due": "2026-12-16",
-      "lapses": 0,
-      "reps": 1,
+      "lapses": 1,
+      "reps": 2,
       "introduced": true,
-      "lastReviewed": "2026-12-15"
+      "lastReviewed": "2026-12-16"
     },
     "1000": {
-      "box": 1,
+      "box": 0,
       "due": "2026-12-16",
-      "lapses": 0,
-      "reps": 1,
+      "lapses": 1,
+      "reps": 2,
       "introduced": true,
-      "lastReviewed": "2026-12-15"
+      "lastReviewed": "2026-12-16"
     },
     "1001": {
       "box": 1,
