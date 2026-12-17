@@ -3865,12 +3865,12 @@
       "lastReviewed": "2026-12-09"
     },
     "807": {
-      "box": 2,
+      "box": 0,
       "due": "2026-12-16",
-      "lapses": 7,
-      "reps": 19,
+      "lapses": 8,
+      "reps": 20,
       "introduced": true,
-      "lastReviewed": "2026-12-13"
+      "lastReviewed": "2026-12-16"
     },
     "808": {
       "box": 8,
@@ -4011,12 +4011,12 @@
       "listenOwed": true
     },
     "825": {
-      "box": 2,
+      "box": 0,
       "due": "2026-12-16",
-      "lapses": 17,
-      "reps": 39,
+      "lapses": 18,
+      "reps": 40,
       "introduced": true,
-      "lastReviewed": "2026-12-13"
+      "lastReviewed": "2026-12-16"
     },
     "826": {
       "box": 3,
