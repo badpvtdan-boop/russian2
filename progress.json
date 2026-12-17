@@ -5503,6 +5503,14 @@
       "introduced": true,
       "lastReviewed": "2026-12-17"
     },
+    "1009": {
+      "box": 5,
+      "due": "2027-01-21",
+      "lapses": 0,
+      "reps": 1,
+      "introduced": true,
+      "lastReviewed": "2026-12-17"
+    },
     "1017": {
       "box": 7,
       "due": "2027-04-09",
