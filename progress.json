@@ -5700,12 +5700,12 @@
       "lastReviewed": "2026-11-13"
     },
     "1045": {
-      "box": 6,
-      "due": "2026-12-15",
+      "box": 7,
+      "due": "2027-05-27",
       "lapses": 0,
-      "reps": 6,
+      "reps": 7,
       "introduced": true,
-      "lastReviewed": "2026-10-01"
+      "lastReviewed": "2026-12-16"
     },
     "1046": {
       "box": 2,
@@ -7094,7 +7094,7 @@
     },
     "2026-12-16": {
       "newDone": 0,
-      "reviewDone": 2,
+      "reviewDone": 3,
       "studied": true
     }
   },
