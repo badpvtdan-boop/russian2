@@ -5551,6 +5551,14 @@
       "introduced": true,
       "lastReviewed": "2026-12-17"
     },
+    "1015": {
+      "box": 1,
+      "due": "2026-12-18",
+      "lapses": 0,
+      "reps": 1,
+      "introduced": true,
+      "lastReviewed": "2026-12-17"
+    },
     "1017": {
       "box": 7,
       "due": "2027-04-09",
@@ -7175,7 +7183,7 @@
       "studied": true
     },
     "2026-12-17": {
-      "newDone": 4,
+      "newDone": 5,
       "reviewDone": 40,
       "studied": true
     }
