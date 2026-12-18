@@ -2473,12 +2473,12 @@
       "lastReviewed": "2026-12-16"
     },
     "636": {
-      "box": 6,
-      "due": "2026-12-17",
-      "lapses": 3,
-      "reps": 11,
+      "box": 0,
+      "due": "2026-12-18",
+      "lapses": 4,
+      "reps": 12,
       "introduced": true,
-      "lastReviewed": "2026-10-03"
+      "lastReviewed": "2026-12-18"
     },
     "637": {
       "box": 7,
