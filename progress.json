@@ -8297,11 +8297,12 @@
       "introduced": true
     },
     "numbers#s1": {
-      "box": 0,
-      "due": "2026-12-14",
+      "box": 1,
+      "due": "2026-12-19",
       "lapses": 0,
-      "reps": 0,
-      "introduced": true
+      "reps": 1,
+      "introduced": true,
+      "lastReviewed": "2026-12-18"
     },
     "numbers#s2": {
       "box": 0,
@@ -8638,7 +8639,8 @@
     "2026-12-14": 100,
     "2026-12-15": 75,
     "2026-12-16": 63,
-    "2026-12-17": 88
+    "2026-12-17": 88,
+    "2026-12-18": 100
   },
   "talk": {
     "L-instrumental": {
