@@ -2285,12 +2285,12 @@
       "lastReviewed": "2026-12-16"
     },
     "613": {
-      "box": 7,
-      "due": "2027-05-16",
-      "lapses": 3,
-      "reps": 13,
+      "box": 6,
+      "due": "2026-12-19",
+      "lapses": 4,
+      "reps": 14,
       "introduced": true,
-      "lastReviewed": "2026-12-06"
+      "lastReviewed": "2026-12-19"
     },
     "614": {
       "box": 2,
@@ -8016,11 +8016,12 @@
       "lastReviewed": "2026-11-22"
     },
     "meaning-prefixes-amount#4": {
-      "box": 0,
-      "due": "2026-10-23",
+      "box": 1,
+      "due": "2026-12-20",
       "lapses": 0,
-      "reps": 0,
-      "introduced": true
+      "reps": 1,
+      "introduced": true,
+      "lastReviewed": "2026-12-19"
     },
     "meaning-prefixes-amount#5": {
       "box": 0,
