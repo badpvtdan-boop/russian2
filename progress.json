@@ -1122,6 +1122,14 @@
       "introduced": true,
       "lastReviewed": "2026-09-22"
     },
+    "141": {
+      "box": 5,
+      "due": "2027-01-23",
+      "lapses": 0,
+      "reps": 1,
+      "introduced": true,
+      "lastReviewed": "2026-12-19"
+    },
     "415": {
       "box": 7,
       "due": "2027-03-03",
@@ -8641,7 +8649,9 @@
     "food",
     "transport",
     "shop",
-    "hobby"
+    "hobby",
+    "core",
+    "emotion"
   ],
   "lastPopQuiz": "2026-12-19",
   "pqLog": {
