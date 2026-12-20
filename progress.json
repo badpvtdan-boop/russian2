@@ -2829,12 +2829,12 @@
       "listenOwed": true
     },
     "674": {
-      "box": 7,
-      "due": "2027-04-17",
+      "box": 8,
+      "due": "2027-12-20",
       "lapses": 3,
-      "reps": 13,
+      "reps": 14,
       "introduced": true,
-      "lastReviewed": "2026-11-08"
+      "lastReviewed": "2026-12-20"
     },
     "675": {
       "box": 6,
@@ -6491,8 +6491,8 @@
       "lastReviewed": "2026-10-02"
     }
   },
-  "streak": 37,
-  "lastCompleted": "2026-12-19",
+  "streak": 38,
+  "lastCompleted": "2026-12-20",
   "dailyLog": {
     "2026-07-15": {
       "newDone": 99,
@@ -7247,6 +7247,11 @@
       "newDone": 5,
       "reviewDone": 28,
       "studied": true
+    },
+    "2026-12-20": {
+      "newDone": 0,
+      "reviewDone": 0,
+      "studied": true
     }
   },
   "duoLevel": null,
@@ -7684,11 +7689,12 @@
       "lastReviewed": "2026-10-28"
     },
     "case-map#4": {
-      "box": 3,
-      "due": "2026-07-29",
-      "lapses": 0,
-      "reps": 3,
-      "introduced": true
+      "box": 2,
+      "due": "2026-12-20",
+      "lapses": 1,
+      "reps": 4,
+      "introduced": true,
+      "lastReviewed": "2026-12-20"
     },
     "case-map#5": {
       "box": 4,
@@ -8693,7 +8699,7 @@
     "core",
     "emotion"
   ],
-  "lastPopQuiz": "2026-12-19",
+  "lastPopQuiz": "2026-12-20",
   "pqLog": {
     "2026-12-14": 100,
     "2026-12-15": 75,
