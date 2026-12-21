@@ -2479,12 +2479,12 @@
       "lastReviewed": "2026-10-30"
     },
     "626": {
-      "box": 7,
-      "due": "2027-05-23",
+      "box": 8,
+      "due": "2027-12-21",
       "lapses": 0,
-      "reps": 7,
+      "reps": 8,
       "introduced": true,
-      "lastReviewed": "2026-12-14"
+      "lastReviewed": "2026-12-21"
     },
     "627": {
       "box": 4,
@@ -8517,12 +8517,12 @@
       "lastReviewed": "2026-11-30"
     },
     "past-future#8": {
-      "box": 1,
-      "due": "2026-09-24",
+      "box": 2,
+      "due": "2026-12-24",
       "lapses": 1,
-      "reps": 3,
+      "reps": 4,
       "introduced": true,
-      "lastReviewed": "2026-09-24"
+      "lastReviewed": "2026-12-21"
     },
     "past-future#9": {
       "box": 2,
