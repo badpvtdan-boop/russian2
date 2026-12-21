@@ -6533,8 +6533,8 @@
       "lastReviewed": "2026-10-02"
     }
   },
-  "streak": 38,
-  "lastCompleted": "2026-12-20",
+  "streak": 39,
+  "lastCompleted": "2026-12-21",
   "dailyLog": {
     "2026-07-15": {
       "newDone": 99,
@@ -7294,6 +7294,11 @@
       "newDone": 5,
       "reviewDone": 33,
       "studied": true
+    },
+    "2026-12-21": {
+      "newDone": 0,
+      "reviewDone": 0,
+      "studied": true
     }
   },
   "duoLevel": null,
@@ -7668,12 +7673,12 @@
       "lastReviewed": "2026-12-10"
     },
     "aspect-prefixes#8": {
-      "box": 4,
-      "due": "2026-12-31",
+      "box": 5,
+      "due": "2027-01-25",
       "lapses": 0,
-      "reps": 4,
+      "reps": 5,
       "introduced": true,
-      "lastReviewed": "2026-12-15"
+      "lastReviewed": "2026-12-21"
     },
     "aspect-prefixes#9": {
       "box": 5,
