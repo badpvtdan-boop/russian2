@@ -1725,11 +1725,11 @@
     },
     "527": {
       "box": 8,
-      "due": "2027-09-18",
+      "due": "2027-12-22",
       "lapses": 0,
-      "reps": 9,
+      "reps": 10,
       "introduced": true,
-      "lastReviewed": "2026-09-18"
+      "lastReviewed": "2026-12-22"
     },
     "528": {
       "box": 8,
