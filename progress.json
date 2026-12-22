@@ -370,11 +370,11 @@
     },
     "47": {
       "box": 8,
-      "due": "2027-11-30",
+      "due": "2027-12-22",
       "lapses": 1,
-      "reps": 9,
+      "reps": 10,
       "introduced": true,
-      "lastReviewed": "2026-11-30"
+      "lastReviewed": "2026-12-22"
     },
     "48": {
       "box": 8,
@@ -6574,8 +6574,8 @@
       "lastReviewed": "2026-10-02"
     }
   },
-  "streak": 39,
-  "lastCompleted": "2026-12-21",
+  "streak": 40,
+  "lastCompleted": "2026-12-22",
   "dailyLog": {
     "2026-07-15": {
       "newDone": 99,
@@ -7339,6 +7339,11 @@
     "2026-12-21": {
       "newDone": 5,
       "reviewDone": 39,
+      "studied": true
+    },
+    "2026-12-22": {
+      "newDone": 0,
+      "reviewDone": 0,
       "studied": true
     }
   },
