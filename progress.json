@@ -546,11 +546,11 @@
     },
     "69": {
       "box": 8,
-      "due": "2027-10-14",
+      "due": "2027-12-23",
       "lapses": 0,
-      "reps": 4,
+      "reps": 5,
       "introduced": true,
-      "lastReviewed": "2026-10-11"
+      "lastReviewed": "2026-12-23"
     },
     "70": {
       "box": 8,
@@ -3328,11 +3328,11 @@
     },
     "721": {
       "box": 8,
-      "due": "2027-08-23",
+      "due": "2027-12-23",
       "lapses": 0,
-      "reps": 2,
+      "reps": 3,
       "introduced": true,
-      "lastReviewed": "2026-08-23"
+      "lastReviewed": "2026-12-23"
     },
     "722": {
       "box": 4,
@@ -6614,8 +6614,8 @@
       "lastReviewed": "2026-10-02"
     }
   },
-  "streak": 40,
-  "lastCompleted": "2026-12-22",
+  "streak": 41,
+  "lastCompleted": "2026-12-23",
   "dailyLog": {
     "2026-07-15": {
       "newDone": 99,
@@ -7385,6 +7385,11 @@
       "newDone": 5,
       "reviewDone": 36,
       "studied": true
+    },
+    "2026-12-23": {
+      "newDone": 0,
+      "reviewDone": 0,
+      "studied": true
     }
   },
   "duoLevel": null,
@@ -7680,11 +7685,12 @@
       "lastReviewed": "2026-11-11"
     },
     "aspect-prefixes#0": {
-      "box": 2,
-      "due": "2026-08-09",
+      "box": 3,
+      "due": "2026-12-30",
       "lapses": 0,
-      "reps": 2,
-      "introduced": true
+      "reps": 3,
+      "introduced": true,
+      "lastReviewed": "2026-12-23"
     },
     "aspect-prefixes#1": {
       "box": 3,
@@ -8832,7 +8838,7 @@
     "core",
     "emotion"
   ],
-  "lastPopQuiz": "2026-12-22",
+  "lastPopQuiz": "2026-12-23",
   "pqLog": {
     "2026-12-14": 100,
     "2026-12-15": 75,
