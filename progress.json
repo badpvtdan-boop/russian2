@@ -1018,12 +1018,12 @@
       "lastReviewed": "2026-10-12"
     },
     "128": {
-      "box": 3,
-      "due": "2026-12-23",
+      "box": 4,
+      "due": "2027-01-10",
       "lapses": 3,
-      "reps": 17,
+      "reps": 18,
       "introduced": true,
-      "lastReviewed": "2026-12-15"
+      "lastReviewed": "2026-12-23"
     },
     "129": {
       "box": 7,
@@ -2627,12 +2627,12 @@
       "lastReviewed": "2026-12-06"
     },
     "634": {
-      "box": 3,
+      "box": 0,
       "due": "2026-12-23",
-      "lapses": 4,
-      "reps": 15,
+      "lapses": 5,
+      "reps": 16,
       "introduced": true,
-      "lastReviewed": "2026-12-15"
+      "lastReviewed": "2026-12-23"
     },
     "635": {
       "box": 3,
@@ -5381,12 +5381,12 @@
       "lastReviewed": "2026-12-13"
     },
     "973": {
-      "box": 2,
-      "due": "2026-12-23",
+      "box": 3,
+      "due": "2026-12-31",
       "lapses": 7,
-      "reps": 17,
+      "reps": 18,
       "introduced": true,
-      "lastReviewed": "2026-12-19"
+      "lastReviewed": "2026-12-23"
     },
     "974": {
       "box": 5,
@@ -5728,12 +5728,12 @@
       "lastReviewed": "2026-12-20"
     },
     "1016": {
-      "box": 2,
+      "box": 0,
       "due": "2026-12-23",
-      "lapses": 0,
-      "reps": 2,
+      "lapses": 1,
+      "reps": 3,
       "introduced": true,
-      "lastReviewed": "2026-12-19"
+      "lastReviewed": "2026-12-23"
     },
     "1017": {
       "box": 7,
@@ -5809,12 +5809,12 @@
       "lastReviewed": "2026-12-09"
     },
     "1026": {
-      "box": 2,
+      "box": 0,
       "due": "2026-12-23",
-      "lapses": 4,
-      "reps": 14,
+      "lapses": 5,
+      "reps": 15,
       "introduced": true,
-      "lastReviewed": "2026-12-21"
+      "lastReviewed": "2026-12-23"
     },
     "1027": {
       "box": 7,
@@ -7390,7 +7390,7 @@
     },
     "2026-12-23": {
       "newDone": 0,
-      "reviewDone": 10,
+      "reviewDone": 12,
       "studied": true
     }
   },
