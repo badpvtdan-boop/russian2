@@ -3711,12 +3711,13 @@
       "lastReviewed": "2026-12-18"
     },
     "768": {
-      "box": 5,
+      "box": 0,
       "due": "2026-12-23",
-      "lapses": 2,
-      "reps": 8,
+      "lapses": 3,
+      "reps": 9,
       "introduced": true,
-      "lastReviewed": "2026-11-18"
+      "lastReviewed": "2026-12-23",
+      "listenOwed": true
     },
     "769": {
       "box": 5,
