@@ -1297,12 +1297,12 @@
       "listenOwed": true
     },
     "162": {
-      "box": 1,
+      "box": 0,
       "due": "2026-12-24",
-      "lapses": 2,
-      "reps": 3,
+      "lapses": 3,
+      "reps": 4,
       "introduced": true,
-      "lastReviewed": "2026-12-23"
+      "lastReviewed": "2026-12-24"
     },
     "163": {
       "box": 1,
