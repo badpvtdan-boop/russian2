@@ -4210,12 +4210,12 @@
       "listenOwed": true
     },
     "825": {
-      "box": 2,
+      "box": 1,
       "due": "2026-12-24",
-      "lapses": 19,
-      "reps": 45,
+      "lapses": 20,
+      "reps": 46,
       "introduced": true,
-      "lastReviewed": "2026-12-22"
+      "lastReviewed": "2026-12-24"
     },
     "826": {
       "box": 4,
@@ -5077,11 +5077,11 @@
     },
     "931": {
       "box": 8,
-      "due": "2027-11-25",
+      "due": "2027-12-24",
       "lapses": 0,
-      "reps": 8,
+      "reps": 9,
       "introduced": true,
-      "lastReviewed": "2026-11-25"
+      "lastReviewed": "2026-12-24"
     },
     "932": {
       "box": 6,
@@ -8116,12 +8116,12 @@
       "lastReviewed": "2026-11-02"
     },
     "instrumental#s4": {
-      "box": 2,
-      "due": "2026-12-08",
+      "box": 3,
+      "due": "2026-12-31",
       "lapses": 0,
-      "reps": 2,
+      "reps": 3,
       "introduced": true,
-      "lastReviewed": "2026-12-05"
+      "lastReviewed": "2026-12-24"
     },
     "meaning-prefixes#0": {
       "box": 0,
