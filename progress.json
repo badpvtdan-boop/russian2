@@ -8500,11 +8500,12 @@
       "introduced": true
     },
     "numbers#1": {
-      "box": 0,
-      "due": "2026-12-14",
+      "box": 1,
+      "due": "2026-12-26",
       "lapses": 0,
-      "reps": 0,
-      "introduced": true
+      "reps": 1,
+      "introduced": true,
+      "lastReviewed": "2026-12-25"
     },
     "numbers#2": {
       "box": 0,
