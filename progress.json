@@ -8270,12 +8270,12 @@
       "lastReviewed": "2026-11-22"
     },
     "meaning-prefixes-amount#4": {
-      "box": 1,
-      "due": "2026-12-20",
+      "box": 2,
+      "due": "2026-12-29",
       "lapses": 0,
-      "reps": 1,
+      "reps": 2,
       "introduced": true,
-      "lastReviewed": "2026-12-19"
+      "lastReviewed": "2026-12-26"
     },
     "meaning-prefixes-amount#5": {
       "box": 0,
@@ -8916,7 +8916,8 @@
     "2026-12-22": 100,
     "2026-12-23": 88,
     "2026-12-24": 63,
-    "2026-12-25": 88
+    "2026-12-25": 88,
+    "2026-12-26": 75
   },
   "talk": {
     "L-instrumental": {
