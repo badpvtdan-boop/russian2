@@ -5853,12 +5853,12 @@
       "lastReviewed": "2026-12-09"
     },
     "1026": {
-      "box": 1,
-      "due": "2026-12-24",
-      "lapses": 5,
-      "reps": 16,
+      "box": 0,
+      "due": "2026-12-26",
+      "lapses": 6,
+      "reps": 17,
       "introduced": true,
-      "lastReviewed": "2026-12-23"
+      "lastReviewed": "2026-12-26"
     },
     "1027": {
       "box": 7,
