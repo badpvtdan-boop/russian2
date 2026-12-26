@@ -7730,12 +7730,12 @@
       "lastReviewed": "2026-11-14"
     },
     "aspect#8": {
-      "box": 4,
-      "due": "2026-10-21",
-      "lapses": 0,
-      "reps": 4,
+      "box": 3,
+      "due": "2026-12-26",
+      "lapses": 1,
+      "reps": 5,
       "introduced": true,
-      "lastReviewed": "2026-10-05"
+      "lastReviewed": "2026-12-26"
     },
     "aspect#9": {
       "box": 0,
@@ -7850,11 +7850,12 @@
       "lastReviewed": "2026-11-02"
     },
     "case-map#1": {
-      "box": 1,
-      "due": "2026-07-21",
-      "lapses": 0,
-      "reps": 1,
-      "introduced": true
+      "box": 0,
+      "due": "2026-12-26",
+      "lapses": 1,
+      "reps": 2,
+      "introduced": true,
+      "lastReviewed": "2026-12-26"
     },
     "case-map#10": {
       "box": 6,
