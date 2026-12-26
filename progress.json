@@ -210,11 +210,11 @@
     },
     "27": {
       "box": 8,
-      "due": "2027-10-02",
+      "due": "2027-12-26",
       "lapses": 0,
-      "reps": 6,
+      "reps": 7,
       "introduced": true,
-      "lastReviewed": "2026-09-29"
+      "lastReviewed": "2026-12-26"
     },
     "28": {
       "box": 8,
@@ -1644,11 +1644,11 @@
     },
     "506": {
       "box": 8,
-      "due": "2027-10-28",
+      "due": "2027-12-26",
       "lapses": 0,
-      "reps": 4,
+      "reps": 5,
       "introduced": true,
-      "lastReviewed": "2026-10-26"
+      "lastReviewed": "2026-12-26"
     },
     "507": {
       "box": 8,
@@ -2180,11 +2180,11 @@
     },
     "573": {
       "box": 8,
-      "due": "2027-11-25",
+      "due": "2027-12-26",
       "lapses": 0,
-      "reps": 4,
+      "reps": 5,
       "introduced": true,
-      "lastReviewed": "2026-11-25"
+      "lastReviewed": "2026-12-26"
     },
     "574": {
       "box": 8,
@@ -3180,12 +3180,12 @@
       "lastReviewed": "2026-11-18"
     },
     "697": {
-      "box": 6,
-      "due": "2027-02-19",
+      "box": 7,
+      "due": "2027-06-04",
       "lapses": 4,
-      "reps": 13,
+      "reps": 14,
       "introduced": true,
-      "lastReviewed": "2026-12-03"
+      "lastReviewed": "2026-12-26"
     },
     "698": {
       "box": 4,
@@ -5587,12 +5587,12 @@
       "lastReviewed": "2026-12-14"
     },
     "993": {
-      "box": 5,
-      "due": "2027-01-18",
+      "box": 6,
+      "due": "2027-03-11",
       "lapses": 0,
-      "reps": 1,
+      "reps": 2,
       "introduced": true,
-      "lastReviewed": "2026-12-14"
+      "lastReviewed": "2026-12-26"
     },
     "994": {
       "box": 5,
@@ -6660,8 +6660,8 @@
       "lastReviewed": "2026-10-02"
     }
   },
-  "streak": 43,
-  "lastCompleted": "2026-12-25",
+  "streak": 44,
+  "lastCompleted": "2026-12-26",
   "dailyLog": {
     "2026-07-15": {
       "newDone": 99,
@@ -7443,6 +7443,11 @@
       "studied": true
     },
     "2026-12-25": {
+      "newDone": 0,
+      "reviewDone": 0,
+      "studied": true
+    },
+    "2026-12-26": {
       "newDone": 0,
       "reviewDone": 0,
       "studied": true
@@ -8897,7 +8902,7 @@
     "core",
     "emotion"
   ],
-  "lastPopQuiz": "2026-12-25",
+  "lastPopQuiz": "2026-12-26",
   "pqLog": {
     "2026-12-14": 100,
     "2026-12-15": 75,
