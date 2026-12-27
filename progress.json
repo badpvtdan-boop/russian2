@@ -7751,12 +7751,12 @@
       "lastReviewed": "2026-11-11"
     },
     "aspect-prefixes#0": {
-      "box": 3,
-      "due": "2026-12-30",
+      "box": 4,
+      "due": "2027-01-12",
       "lapses": 0,
-      "reps": 3,
+      "reps": 4,
       "introduced": true,
-      "lastReviewed": "2026-12-23"
+      "lastReviewed": "2026-12-27"
     },
     "aspect-prefixes#1": {
       "box": 3,
@@ -8031,12 +8031,12 @@
       "lastReviewed": "2026-09-28"
     },
     "genitive#9": {
-      "box": 2,
-      "due": "2026-12-19",
+      "box": 3,
+      "due": "2027-01-03",
       "lapses": 1,
-      "reps": 4,
+      "reps": 5,
       "introduced": true,
-      "lastReviewed": "2026-12-19"
+      "lastReviewed": "2026-12-27"
     },
     "instrumental#0": {
       "box": 1,
@@ -8922,7 +8922,8 @@
     "2026-12-23": 88,
     "2026-12-24": 63,
     "2026-12-25": 88,
-    "2026-12-26": 75
+    "2026-12-26": 75,
+    "2026-12-27": 100
   },
   "talk": {
     "L-instrumental": {
