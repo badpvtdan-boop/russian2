@@ -5546,12 +5546,12 @@
       "lastReviewed": "2026-12-17"
     },
     "988": {
-      "box": 3,
-      "due": "2026-12-27",
+      "box": 4,
+      "due": "2027-01-13",
       "lapses": 5,
-      "reps": 11,
+      "reps": 12,
       "introduced": true,
-      "lastReviewed": "2026-12-19"
+      "lastReviewed": "2026-12-28"
     },
     "989": {
       "box": 5,
@@ -8854,12 +8854,12 @@
       "lastReviewed": "2026-11-05"
     },
     "present-conj#5": {
-      "box": 3,
-      "due": "2026-10-26",
+      "box": 4,
+      "due": "2027-01-13",
       "lapses": 1,
-      "reps": 5,
+      "reps": 6,
       "introduced": true,
-      "lastReviewed": "2026-10-26"
+      "lastReviewed": "2026-12-28"
     },
     "present-conj#6": {
       "box": 6,
