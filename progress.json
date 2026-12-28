@@ -4266,12 +4266,13 @@
       "lastReviewed": "2026-12-12"
     },
     "831": {
-      "box": 3,
-      "due": "2026-12-25",
+      "box": 4,
+      "due": "2027-01-11",
       "lapses": 4,
-      "reps": 13,
+      "reps": 14,
       "introduced": true,
-      "lastReviewed": "2026-12-17"
+      "lastReviewed": "2026-12-28",
+      "listenOwed": true
     },
     "832": {
       "box": 5,
@@ -7460,7 +7461,7 @@
     },
     "2026-12-28": {
       "newDone": 0,
-      "reviewDone": 21,
+      "reviewDone": 22,
       "studied": true
     }
   },
