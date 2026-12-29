@@ -6636,12 +6636,12 @@
       "lastReviewed": "2026-11-28"
     },
     "1123": {
-      "box": 7,
-      "due": "2027-05-29",
+      "box": 8,
+      "due": "2027-12-29",
       "lapses": 0,
-      "reps": 7,
+      "reps": 8,
       "introduced": true,
-      "lastReviewed": "2026-12-22"
+      "lastReviewed": "2026-12-29"
     },
     "1124": {
       "box": 4,
@@ -8421,12 +8421,12 @@
       "introduced": true
     },
     "noun-gender#0": {
-      "box": 3,
-      "due": "2026-10-24",
+      "box": 4,
+      "due": "2027-01-14",
       "lapses": 0,
-      "reps": 3,
+      "reps": 4,
       "introduced": true,
-      "lastReviewed": "2026-10-17"
+      "lastReviewed": "2026-12-29"
     },
     "noun-gender#1": {
       "box": 3,
