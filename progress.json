@@ -1868,11 +1868,11 @@
     },
     "534": {
       "box": 8,
-      "due": "2027-10-05",
+      "due": "2027-12-29",
       "lapses": 0,
-      "reps": 3,
+      "reps": 4,
       "introduced": true,
-      "lastReviewed": "2026-10-05"
+      "lastReviewed": "2026-12-29"
     },
     "535": {
       "box": 8,
@@ -4945,12 +4945,13 @@
       "lastReviewed": "2026-11-25"
     },
     "914": {
-      "box": 6,
-      "due": "2026-12-25",
-      "lapses": 0,
-      "reps": 6,
+      "box": 0,
+      "due": "2026-12-29",
+      "lapses": 1,
+      "reps": 7,
       "introduced": true,
-      "lastReviewed": "2026-10-08"
+      "lastReviewed": "2026-12-29",
+      "listenOwed": true
     },
     "915": {
       "box": 6,
@@ -6611,12 +6612,12 @@
       "lastReviewed": "2026-11-29"
     },
     "1120": {
-      "box": 5,
-      "due": "2026-12-25",
-      "lapses": 5,
-      "reps": 19,
+      "box": 0,
+      "due": "2026-12-29",
+      "lapses": 6,
+      "reps": 20,
       "introduced": true,
-      "lastReviewed": "2026-11-18",
+      "lastReviewed": "2026-12-29",
       "listenOwed": true
     },
     "1121": {
@@ -8936,7 +8937,8 @@
     "2026-12-25": 88,
     "2026-12-26": 75,
     "2026-12-27": 100,
-    "2026-12-28": 100
+    "2026-12-28": 100,
+    "2026-12-29": 100
   },
   "talk": {
     "L-instrumental": {
