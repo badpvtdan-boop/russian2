@@ -1196,12 +1196,12 @@
       "lastReviewed": "2026-12-28"
     },
     "150": {
-      "box": 3,
-      "due": "2027-01-03",
+      "box": 4,
+      "due": "2027-01-15",
       "lapses": 0,
-      "reps": 3,
+      "reps": 4,
       "introduced": true,
-      "lastReviewed": "2026-12-28"
+      "lastReviewed": "2026-12-30"
     },
     "151": {
       "box": 3,
@@ -2025,11 +2025,11 @@
     },
     "554": {
       "box": 8,
-      "due": "2027-09-10",
+      "due": "2027-12-30",
       "lapses": 0,
-      "reps": 3,
+      "reps": 4,
       "introduced": true,
-      "lastReviewed": "2026-09-10"
+      "lastReviewed": "2026-12-30"
     },
     "555": {
       "box": 8,
@@ -4002,12 +4002,12 @@
       "lastReviewed": "2026-12-17"
     },
     "799": {
-      "box": 4,
-      "due": "2027-01-03",
+      "box": 5,
+      "due": "2027-02-03",
       "lapses": 1,
-      "reps": 10,
+      "reps": 11,
       "introduced": true,
-      "lastReviewed": "2026-12-16"
+      "lastReviewed": "2026-12-30"
     },
     "800": {
       "box": 6,
@@ -8414,10 +8414,11 @@
     },
     "meaning-prefixes-more#s4": {
       "box": 0,
-      "due": "2026-10-23",
-      "lapses": 0,
-      "reps": 0,
-      "introduced": true
+      "due": "2026-12-30",
+      "lapses": 1,
+      "reps": 1,
+      "introduced": true,
+      "lastReviewed": "2026-12-30"
     },
     "noun-gender#0": {
       "box": 4,
@@ -8936,7 +8937,8 @@
     "2026-12-26": 75,
     "2026-12-27": 100,
     "2026-12-28": 100,
-    "2026-12-29": 100
+    "2026-12-29": 100,
+    "2026-12-30": 75
   },
   "talk": {
     "L-instrumental": {
