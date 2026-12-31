@@ -3675,12 +3675,13 @@
       "lastReviewed": "2026-12-28"
     },
     "758": {
-      "box": 3,
-      "due": "2026-12-28",
-      "lapses": 3,
-      "reps": 12,
+      "box": 0,
+      "due": "2026-12-30",
+      "lapses": 4,
+      "reps": 13,
       "introduced": true,
-      "lastReviewed": "2026-12-20"
+      "lastReviewed": "2026-12-30",
+      "listenOwed": true
     },
     "759": {
       "box": 5,
@@ -3707,12 +3708,12 @@
       "lastReviewed": "2026-12-12"
     },
     "762": {
-      "box": 3,
-      "due": "2026-12-28",
-      "lapses": 5,
-      "reps": 13,
+      "box": 0,
+      "due": "2026-12-30",
+      "lapses": 6,
+      "reps": 14,
       "introduced": true,
-      "lastReviewed": "2026-12-21"
+      "lastReviewed": "2026-12-30"
     },
     "763": {
       "box": 5,
