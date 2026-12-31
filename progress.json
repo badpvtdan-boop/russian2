@@ -146,11 +146,11 @@
     },
     "19": {
       "box": 8,
-      "due": "2027-11-02",
+      "due": "2027-12-30",
       "lapses": 0,
-      "reps": 8,
+      "reps": 9,
       "introduced": true,
-      "lastReviewed": "2026-11-02"
+      "lastReviewed": "2026-12-30"
     },
     "20": {
       "box": 2,
@@ -4447,12 +4447,12 @@
       "lastReviewed": "2026-09-22"
     },
     "853": {
-      "box": 7,
-      "due": "2027-03-17",
+      "box": 8,
+      "due": "2027-12-30",
       "lapses": 0,
-      "reps": 7,
+      "reps": 8,
       "introduced": true,
-      "lastReviewed": "2026-10-08"
+      "lastReviewed": "2026-12-30"
     },
     "854": {
       "box": 7,
@@ -6654,8 +6654,8 @@
       "lastReviewed": "2026-10-02"
     }
   },
-  "streak": 47,
-  "lastCompleted": "2026-12-29",
+  "streak": 48,
+  "lastCompleted": "2026-12-30",
   "dailyLog": {
     "2026-07-15": {
       "newDone": 99,
@@ -7460,6 +7460,11 @@
       "newDone": 0,
       "reviewDone": 40,
       "studied": true
+    },
+    "2026-12-30": {
+      "newDone": 0,
+      "reviewDone": 0,
+      "studied": true
     }
   },
   "duoLevel": null,
@@ -7669,11 +7674,11 @@
     },
     "aspect#1": {
       "box": 8,
-      "due": "2027-12-22",
+      "due": "2027-12-30",
       "lapses": 1,
-      "reps": 10,
+      "reps": 11,
       "introduced": true,
-      "lastReviewed": "2026-12-22"
+      "lastReviewed": "2026-12-30"
     },
     "aspect#10": {
       "box": 1,
@@ -8886,11 +8891,11 @@
     },
     "present-conj#9": {
       "box": 0,
-      "due": "2026-12-17",
-      "lapses": 2,
-      "reps": 3,
+      "due": "2026-12-30",
+      "lapses": 3,
+      "reps": 4,
       "introduced": true,
-      "lastReviewed": "2026-12-17"
+      "lastReviewed": "2026-12-30"
     }
   },
   "activeThemes": [
