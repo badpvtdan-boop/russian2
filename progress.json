@@ -6206,12 +6206,12 @@
       "lastReviewed": "2026-12-28"
     },
     "1070": {
-      "box": 3,
-      "due": "2026-12-27",
+      "box": 4,
+      "due": "2027-01-17",
       "lapses": 17,
-      "reps": 37,
+      "reps": 38,
       "introduced": true,
-      "lastReviewed": "2026-12-20"
+      "lastReviewed": "2026-12-30"
     },
     "1071": {
       "box": 6,
@@ -7468,7 +7468,7 @@
     },
     "2026-12-30": {
       "newDone": 0,
-      "reviewDone": 6,
+      "reviewDone": 7,
       "studied": true
     }
   },
