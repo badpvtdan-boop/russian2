@@ -3926,20 +3926,20 @@
       "lastReviewed": "2026-11-30"
     },
     "787": {
-      "box": 1,
-      "due": "2026-12-30",
-      "lapses": 12,
-      "reps": 26,
+      "box": 0,
+      "due": "2026-12-31",
+      "lapses": 13,
+      "reps": 27,
       "introduced": true,
-      "lastReviewed": "2026-12-29"
+      "lastReviewed": "2026-12-31"
     },
     "788": {
-      "box": 1,
-      "due": "2026-12-30",
-      "lapses": 13,
-      "reps": 29,
+      "box": 0,
+      "due": "2026-12-31",
+      "lapses": 14,
+      "reps": 30,
       "introduced": true,
-      "lastReviewed": "2026-12-29"
+      "lastReviewed": "2026-12-31"
     },
     "789": {
       "box": 3,
