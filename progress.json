@@ -1256,12 +1256,12 @@
       "lastReviewed": "2026-12-31"
     },
     "157": {
-      "box": 1,
-      "due": "2026-12-30",
-      "lapses": 1,
-      "reps": 4,
+      "box": 0,
+      "due": "2026-12-31",
+      "lapses": 2,
+      "reps": 5,
       "introduced": true,
-      "lastReviewed": "2026-12-29"
+      "lastReviewed": "2026-12-31"
     },
     "158": {
       "box": 1,
